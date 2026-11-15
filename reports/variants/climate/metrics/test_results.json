@@ -1,0 +1,37 @@
+{
+  "random_forest": {
+    "accuracy": 0.9363636363636364,
+    "precision_macro": 0.9410320739866195,
+    "recall_macro": 0.9363636363636364,
+    "f1_macro": 0.9357105239755079,
+    "top3_accuracy": 0.9977272727272727
+  },
+  "xgboost": {
+    "accuracy": 0.9181818181818182,
+    "precision_macro": 0.9211458923389441,
+    "recall_macro": 0.9181818181818181,
+    "f1_macro": 0.9181901440035141,
+    "top3_accuracy": 0.9977272727272727
+  },
+  "decision_tree": {
+    "accuracy": 0.9318181818181818,
+    "precision_macro": 0.9339372881238911,
+    "recall_macro": 0.931818181818182,
+    "f1_macro": 0.9317738044427274,
+    "top3_accuracy": 0.9386363636363636
+  },
+  "svm": {
+    "accuracy": 0.8795454545454545,
+    "precision_macro": 0.8908549959621314,
+    "recall_macro": 0.8795454545454546,
+    "f1_macro": 0.8793233636371934,
+    "top3_accuracy": 0.9977272727272727
+  },
+  "naive_bayes": {
+    "accuracy": 0.9045454545454545,
+    "precision_macro": 0.9123630669579286,
+    "recall_macro": 0.9045454545454547,
+    "f1_macro": 0.9043179376827072,
+    "top3_accuracy": 1.0
+  }
+}

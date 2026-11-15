@@ -1,0 +1,1147 @@
+{
+ "_meta": {
+  "label": "TRANSLATION GLOSSARY - proper meanings, not word-for-word transliteration",
+  "policy": [
+   "Use the real native word wherever farmers and extension services use one (e.g. Hindi पलवार, not मल्चिंग; Kannada ಲಿಂಗಾಕರ್ಷಕ ಬಲೆ, not ಫೆರೋಮೋನ್ ಬಲೆ).",
+   "Keep an established loanword only when it IS the everyday word (compost, potash, coffee, browser, phone) - listed below as 'established loanword'.",
+   "Never leave a bare English acronym: expand it (IPM -> integrated pest management, FAO -> UN Food and Agriculture Organization).",
+   "Organism and product names (Rhizobium, Trichoderma, urea, DAP) stay as names, with a plain-language role next to them."
+  ],
+  "status": "Prepared for this project (AI-assisted). NOT verified by a native-speaking agricultural expert: every entry needs review before real-world use.",
+  "needs_native_review": true
+ },
+ "crops": [
+  {
+   "id": "apple",
+   "en": "Apple",
+   "kn": "ಸೇಬು",
+   "hi": "सेब",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "banana",
+   "en": "Banana",
+   "kn": "ಬಾಳೆ",
+   "hi": "केला",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "blackgram",
+   "en": "Black gram",
+   "kn": "ಉದ್ದು",
+   "hi": "उड़द",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "chickpea",
+   "en": "Chickpea",
+   "kn": "ಕಡಲೆ",
+   "hi": "चना",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "coconut",
+   "en": "Coconut",
+   "kn": "ತೆಂಗು",
+   "hi": "नारियल",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "coffee",
+   "en": "Coffee",
+   "kn": "ಕಾಫಿ",
+   "hi": "कॉफी",
+   "kind_kn": "loanword",
+   "kind_hi": "loanword",
+   "note": "Loanword used by everyone, including in coffee-growing districts."
+  },
+  {
+   "id": "cotton",
+   "en": "Cotton",
+   "kn": "ಹತ್ತಿ",
+   "hi": "कपास",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "grapes",
+   "en": "Grapes",
+   "kn": "ದ್ರಾಕ್ಷಿ",
+   "hi": "अंगूर",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "jute",
+   "en": "Jute",
+   "kn": "ಸೆಣಬು",
+   "hi": "जूट (पटसन)",
+   "kind_kn": "native / shared with sunn hemp",
+   "kind_hi": "native",
+   "note": "Kannada ಸೆಣಬು also names sunn hemp (a green manure); the context decides."
+  },
+  {
+   "id": "kidneybeans",
+   "en": "Kidney beans",
+   "kn": "ರಾಜ್ಮಾ",
+   "hi": "राजमा",
+   "kind_kn": "loanword",
+   "kind_hi": "native",
+   "note": "Kannada has no separate everyday name: ರಾಜ್ಮಾ is used."
+  },
+  {
+   "id": "lentil",
+   "en": "Lentil",
+   "kn": "ಮಸೂರ",
+   "hi": "मसूर",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "maize",
+   "en": "Maize",
+   "kn": "ಮೆಕ್ಕೆಜೋಳ",
+   "hi": "मक्का",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "mango",
+   "en": "Mango",
+   "kn": "ಮಾವು",
+   "hi": "आम",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "mothbeans",
+   "en": "Moth beans",
+   "kn": "ಮಡಕಿ ಕಾಳು",
+   "hi": "मोठ",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "Kannada: north-Karnataka name ಮಡಕಿ ಕಾಳು (matki)."
+  },
+  {
+   "id": "mungbean",
+   "en": "Mung bean",
+   "kn": "ಹೆಸರು ಕಾಳು",
+   "hi": "मूंग",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "muskmelon",
+   "en": "Muskmelon",
+   "kn": "ಕರಬೂಜ",
+   "hi": "खरबूजा",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "orange",
+   "en": "Orange",
+   "kn": "ಕಿತ್ತಳೆ",
+   "hi": "संतरा",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "papaya",
+   "en": "Papaya",
+   "kn": "ಪಪ್ಪಾಯಿ",
+   "hi": "पपीता",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "pigeonpeas",
+   "en": "Pigeon peas",
+   "kn": "ತೊಗರಿ",
+   "hi": "अरहर (तुअर)",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "pomegranate",
+   "en": "Pomegranate",
+   "kn": "ದಾಳಿಂಬೆ",
+   "hi": "अनार",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "rice",
+   "en": "Rice",
+   "kn": "ಭತ್ತ",
+   "hi": "धान (चावल)",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "watermelon",
+   "en": "Watermelon",
+   "kn": "ಕಲ್ಲಂಗಡಿ",
+   "hi": "तरबूज",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  }
+ ],
+ "terms": [
+  {
+   "en": "compost",
+   "kn": "ಕಾಂಪೋಸ್ಟ್",
+   "hi": "कम्पोस्ट",
+   "kind_kn": "established loanword",
+   "kind_hi": "established loanword",
+   "note": "Standard extension-service word in both languages; usually followed by 'gobbara' / 'khad' (manure) in speech.",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "vermicompost",
+   "kn": "ಎರೆಹುಳು ಗೊಬ್ಬರ",
+   "hi": "वर्मीकम्पोस्ट",
+   "kind_kn": "native",
+   "kind_hi": "established loanword",
+   "note": "Hindi alternative: केंचुआ खाद.",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "green manure",
+   "kn": "ಹಸಿರೆಲೆ ಗೊಬ್ಬರ",
+   "hi": "हरी खाद",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "farmyard manure",
+   "kn": "ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ",
+   "hi": "गोबर की खाद",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "bio-fertilizer",
+   "kn": "ಜೈವಿಕ ಗೊಬ್ಬರ",
+   "hi": "जैव उर्वरक",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "neem cake",
+   "kn": "ಬೇವಿನ ಹಿಂಡಿ",
+   "hi": "नीम की खली",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "mulching",
+   "kn": "ಹೊದಿಕೆ",
+   "hi": "पलवार",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "Hindi agricultural term is 'palwar'; 'मल्चिंग' is kept only inside brackets.",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "crop rotation",
+   "kn": "ಬೆಳೆ ಸರದಿ",
+   "hi": "फसल चक्र",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "intercropping",
+   "kn": "ಅಂತರ ಬೆಳೆ",
+   "hi": "अंतरफसल",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "cover crop",
+   "kn": "ಹೊದಿಕೆ ಬೆಳೆ",
+   "hi": "आवरण फसल",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "pheromone trap",
+   "kn": "ಲಿಂಗಾಕರ್ಷಕ",
+   "hi": "फेरोमोन जाल",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "Kannada extension term 'lingakarshaka' (sex-attractant) with the product word 'pheromone' in brackets; Hindi 'jaal' = trap.",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "sticky trap",
+   "kn": "ಅಂಟು ಬಲೆ",
+   "hi": "चिपचिपे जाल",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "integrated pest management",
+   "kn": "ಸಮಗ್ರ ಕೀಟ ನಿರ್ವಹಣೆ",
+   "hi": "समेकित कीट प्रबंधन",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "Replaces the bare acronym IPM.",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "fall armyworm",
+   "kn": "ಸೈನಿಕ ಹುಳು",
+   "hi": "सैनिक कीट",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "whitefly",
+   "kn": "ಬಿಳಿ ನೊಣ",
+   "hi": "सफेद मक्खी",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "aphid",
+   "kn": "ಹೇನು",
+   "hi": "माहू",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "pod borer",
+   "kn": "ಕಾಯಿ ಕೊರಕ",
+   "hi": "फली छेदक",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "fruit fly",
+   "kn": "ಹಣ್ಣಿನ ನೊಣ",
+   "hi": "फल मक्खी",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "powdery mildew",
+   "kn": "ಬೂದಿ ರೋಗ",
+   "hi": "चूर्णिल आसिता",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "wilt",
+   "kn": "ಬಾಡು ರೋಗ",
+   "hi": "उकठा",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "rust (disease)",
+   "kn": "ತುಕ್ಕು ರೋಗ",
+   "hi": "रतुआ",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "waterlogging",
+   "kn": "ನೀರು ನಿಲ್ಲು",
+   "hi": "जलभराव",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "rainfed",
+   "kn": "ಮಳೆಯಾಶ್ರಿತ",
+   "hi": "वर्षा",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "drip irrigation",
+   "kn": "ಹನಿ ನೀರಾವರಿ",
+   "hi": "ड्रिप सिंचाई",
+   "kind_kn": "native",
+   "kind_hi": "established loanword",
+   "note": "Hindi 'ड्रिप' is the everyday word.",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "nitrogen",
+   "kn": "ಸಾರಜನಕ",
+   "hi": "नाइट्रोजन",
+   "kind_kn": "native",
+   "kind_hi": "established loanword",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "phosphorus",
+   "kn": "ರಂಜಕ",
+   "hi": "फॉस्फोरस",
+   "kind_kn": "native",
+   "kind_hi": "established loanword",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "potash",
+   "kn": "ಪೊಟ್ಯಾಷ್",
+   "hi": "पोटाश",
+   "kind_kn": "established loanword",
+   "kind_hi": "established loanword",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "urea",
+   "kn": "ಯೂರಿಯಾ",
+   "hi": "यूरिया",
+   "kind_kn": "scientific / product name",
+   "kind_hi": "scientific / product name",
+   "note": "Product name.",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "lime",
+   "kn": "ಸುಣ್ಣ",
+   "hi": "चूना",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "soil erosion",
+   "kn": "ಮಣ್ಣಿನ ಸವಕಳಿ",
+   "hi": "मिट्टी का कटाव",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "terrace farming",
+   "kn": "ಮೆಟ್ಟಿಲು ಬೇಸಾಯ",
+   "hi": "सीढ़ीदार खेती",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "Kannada 'ತಾರಸಿ' is avoided: it usually means a ROOFTOP terrace. 'Mettillu' = step.",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "terrace (step plot)",
+   "kn": "ಮೆಟ್ಟಿಲು ಹಂತ",
+   "hi": "सीढ़ीदार खेत",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "contour",
+   "kn": "ಸಮಪಾತಳಿ",
+   "hi": "समोच्च रेखा",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "bund",
+   "kn": "ಬದು",
+   "hi": "मेड़",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "gully",
+   "kn": "ಕೊರಕಲು",
+   "hi": "गहरी नालियाँ",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "top soil",
+   "kn": "ಮೇಲ್ಮಣ್ಣು",
+   "hi": "ऊपरी उपजाऊ मिट्टी",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "silt",
+   "kn": "ಹೂಳು",
+   "hi": "गाद",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "fodder",
+   "kn": "ಮೇವು",
+   "hi": "चारा",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "slope",
+   "kn": "ಇಳಿಜಾರು",
+   "hi": "ढलान",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "strip cropping",
+   "kn": "ಪಟ್ಟಿ ಬೆಳೆ ಪದ್ಧತಿ",
+   "hi": "पट्टीदार खेती",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "kharif season",
+   "kn": "ಖಾರಿಫ್",
+   "hi": "खरीफ",
+   "kind_kn": "established loanword",
+   "kind_hi": "established loanword",
+   "note": "Kannada also: ಮುಂಗಾರು (monsoon season).",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "rabi season",
+   "kn": "ರಬಿ",
+   "hi": "रबी",
+   "kind_kn": "established loanword",
+   "kind_hi": "established loanword",
+   "note": "Kannada also: ಹಿಂಗಾರು.",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "zaid season",
+   "kn": "ಜಾಯಿದ್",
+   "hi": "जायद",
+   "kind_kn": "established loanword",
+   "kind_hi": "established loanword",
+   "note": "Kannada also: ಬೇಸಿಗೆ (summer).",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "model (simple screen)",
+   "kn": "ಕಂಪ್ಯೂಟರ್ ಮಾದರಿ",
+   "hi": "कंप्यूटर के अनुमान",
+   "kind_kn": "established loanword",
+   "kind_hi": "native",
+   "note": "For farmers Hindi says 'the computer's estimate'; the detailed screen keeps 'मॉडल'.",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "FAO",
+   "kn": "ಎಫ್‌ಎಒ",
+   "hi": "एफएओ",
+   "kind_kn": "proper noun",
+   "kind_hi": "proper noun",
+   "note": "Always expanded on first use: Food and Agriculture Organization of the United Nations.",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "terrace gardening (roof / balcony)",
+   "kn": "ತಾರಸಿ ತೋಟ",
+   "hi": "छत पर बागवानी",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "Kannada ತಾರಸಿ means a rooftop terrace - correct here, but NOT used for hillside terrace farming (ಮೆಟ್ಟಿಲು ಬೇಸಾಯ).",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "container / pot",
+   "kn": "ಕುಂಡ",
+   "hi": "गमला",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "grow bag",
+   "kn": "ಬೆಳೆಯುವ ಚೀಲ",
+   "hi": "ग्रो बैग",
+   "kind_kn": "native",
+   "kind_hi": "established loanword",
+   "note": "Kannada: ಗ್ರೋ ಬ್ಯಾಗ್ is also used.",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "coco peat",
+   "kn": "ಕೊಕೊಪೀಟ್",
+   "hi": "कोकोपीट",
+   "kind_kn": "established loanword",
+   "kind_hi": "established loanword",
+   "note": "Product name; explained as coconut-fibre powder (ತೆಂಗಿನ ನಾರಿನ ಪುಡಿ / नारियल का बुरादा).",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "trellis (support for climbers)",
+   "kn": "ಚಪ್ಪರ",
+   "hi": "जाली",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "parapet",
+   "kn": "ತಡೆಗೋಡೆ",
+   "hi": "मुंडेर",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "waterproof",
+   "kn": "ಜಲನಿರೋಧಕ",
+   "hi": "जलरोधी",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "shade net",
+   "kn": "ನೆರಳು ಬಲೆ",
+   "hi": "छाया जाली",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "drip kit",
+   "kn": "ಹನಿ ನೀರಾವರಿ",
+   "hi": "ड्रिप",
+   "kind_kn": "native",
+   "kind_hi": "established loanword",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "liquid manure",
+   "kn": "ದ್ರವ ಗೊಬ್ಬರ",
+   "hi": "तरल खाद",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "kitchen waste",
+   "kn": "ಅಡುಗೆಮನೆ ತ್ಯಾಜ್ಯ",
+   "hi": "रसोई के कचरे",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "snail",
+   "kn": "ಬಸವನ ಹುಳು",
+   "hi": "घोंघों",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": "Base form घोंघा; the guide uses the oblique plural (घोंघों पर नज़र रखें).",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  },
+  {
+   "en": "engineer",
+   "kn": "ಎಂಜಿನಿಯರ್",
+   "hi": "इंजीनियर",
+   "kind_kn": "established loanword",
+   "kind_hi": "established loanword",
+   "note": "Everyday word in both languages.",
+   "used_in_app": {
+    "kn": true,
+    "hi": true
+   }
+  }
+ ],
+ "plants": [
+  {
+   "id": "aloevera",
+   "en": "Aloe vera",
+   "kn": "ಲೋಳೆಸರ",
+   "hi": "घृतकुमारी (एलोवेरा)",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "amaranth",
+   "en": "Amaranth leaves",
+   "kn": "ದಂಟಿನ ಸೊಪ್ಪು",
+   "hi": "चौलाई",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "beetroot",
+   "en": "Beetroot",
+   "kn": "ಬೀಟ್‌ರೂಟ್",
+   "hi": "चुकंदर",
+   "kind_kn": "established loanword",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "bittergourd",
+   "en": "Bitter gourd",
+   "kn": "ಹಾಗಲಕಾಯಿ",
+   "hi": "करेला",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "bottlegourd",
+   "en": "Bottle gourd",
+   "kn": "ಸೋರೆಕಾಯಿ",
+   "hi": "लौकी",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "brinjal",
+   "en": "Brinjal (eggplant)",
+   "kn": "ಬದನೆಕಾಯಿ",
+   "hi": "बैंगन",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "capsicum",
+   "en": "Capsicum",
+   "kn": "ದೊಣ್ಣೆ ಮೆಣಸಿನಕಾಯಿ",
+   "hi": "शिमला मिर्च",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "carrot",
+   "en": "Carrot",
+   "kn": "ಕ್ಯಾರೆಟ್",
+   "hi": "गाजर",
+   "kind_kn": "established loanword",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "chilli",
+   "en": "Chilli",
+   "kn": "ಮೆಣಸಿನಕಾಯಿ",
+   "hi": "मिर्च",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "clusterbeans",
+   "en": "Cluster beans",
+   "kn": "ಗೋರಿಕಾಯಿ",
+   "hi": "ग्वार फली",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "coriander",
+   "en": "Coriander",
+   "kn": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು",
+   "hi": "धनिया",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "cucumber",
+   "en": "Cucumber",
+   "kn": "ಸೌತೆಕಾಯಿ",
+   "hi": "खीरा",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "curryleaf",
+   "en": "Curry leaf",
+   "kn": "ಕರಿಬೇವು",
+   "hi": "कढ़ी पत्ता",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "fenugreek",
+   "en": "Fenugreek (methi)",
+   "kn": "ಮೆಂತ್ಯ ಸೊಪ್ಪು",
+   "hi": "मेथी",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "jasmine",
+   "en": "Jasmine",
+   "kn": "ಮಲ್ಲಿಗೆ",
+   "hi": "चमेली",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "lemon",
+   "en": "Lemon",
+   "kn": "ನಿಂಬೆ",
+   "hi": "नींबू",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "marigold",
+   "en": "Marigold",
+   "kn": "ಚೆಂಡು ಹೂವು",
+   "hi": "गेंदा",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "mint",
+   "en": "Mint",
+   "kn": "ಪುದೀನ",
+   "hi": "पुदीना",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "okra",
+   "en": "Okra (ladies' finger)",
+   "kn": "ಬೆಂಡೆಕಾಯಿ",
+   "hi": "भिंडी",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "papaya",
+   "en": "Papaya",
+   "kn": "ಪಪ್ಪಾಯಿ",
+   "hi": "पपीता",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "pomegranate",
+   "en": "Pomegranate",
+   "kn": "ದಾಳಿಂಬೆ",
+   "hi": "अनार",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "radish",
+   "en": "Radish",
+   "kn": "ಮೂಲಂಗಿ",
+   "hi": "मूली",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "ridgegourd",
+   "en": "Ridge gourd",
+   "kn": "ಹೀರೆಕಾಯಿ",
+   "hi": "तोरई",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "spinach",
+   "en": "Spinach",
+   "kn": "ಪಾಲಕ್ ಸೊಪ್ಪು",
+   "hi": "पालक",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "tomato",
+   "en": "Tomato",
+   "kn": "ಟೊಮೆಟೊ",
+   "hi": "टमाटर",
+   "kind_kn": "established loanword",
+   "kind_hi": "native",
+   "note": ""
+  },
+  {
+   "id": "tulsi",
+   "en": "Holy basil (tulsi)",
+   "kn": "ತುಳಸಿ",
+   "hi": "तुलसी",
+   "kind_kn": "native",
+   "kind_hi": "native",
+   "note": ""
+  }
+ ]
+}

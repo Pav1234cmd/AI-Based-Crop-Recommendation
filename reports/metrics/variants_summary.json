@@ -1,0 +1,50 @@
+{
+  "full": {
+    "features": [
+      "N",
+      "P",
+      "K",
+      "temperature",
+      "humidity",
+      "ph",
+      "rainfall"
+    ],
+    "selected_model": "naive_bayes",
+    "test_accuracy": 0.9931818181818182,
+    "test_top3_accuracy": 1.0
+  },
+  "climate_npk": {
+    "features": [
+      "N",
+      "P",
+      "K",
+      "temperature",
+      "humidity",
+      "rainfall"
+    ],
+    "selected_model": "random_forest",
+    "test_accuracy": 0.9886363636363636,
+    "test_top3_accuracy": 1.0
+  },
+  "climate_ph": {
+    "features": [
+      "ph",
+      "temperature",
+      "humidity",
+      "rainfall"
+    ],
+    "selected_model": "random_forest",
+    "test_accuracy": 0.9659090909090909,
+    "test_top3_accuracy": 1.0
+  },
+  "climate": {
+    "features": [
+      "temperature",
+      "humidity",
+      "rainfall"
+    ],
+    "selected_model": "naive_bayes",
+    "test_accuracy": 0.9045454545454545,
+    "test_top3_accuracy": 1.0
+  }
+}

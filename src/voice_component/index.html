@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>crop_voice</title>
+<style>
+  body { margin: 0; padding: 2px; font-family: system-ui, "Segoe UI", "Noto Sans", "Nirmala UI", sans-serif; background: transparent; color: #1c2b1c; }
+  .row { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; }
+  button { font-size: 1.15rem; padding: .7rem 1.3rem; min-height: 48px; border-radius: 999px; border: 2px solid #2e7d32; background: #2e7d32; color: #fff; cursor: pointer; }
+  button:focus-visible { outline: 3px solid #f9a825; outline-offset: 2px; }
+  button.listening { background: #c62828; border-color: #c62828; animation: pulse 1s infinite; }
+  button.secondary { background: #fff; color: #2e7d32; }
+  button[hidden] { display: none; }
+  #msg { margin-top: .45rem; font-size: .98rem; min-height: 1.2em; }
+  #msg.err { color: #b71c1c; font-weight: 600; }
+  @keyframes pulse { 50% { opacity: .7; } }
+  @media (prefers-color-scheme: dark) { body { color: #eaf3e1; } button.secondary { background: transparent; color: #a5d6a7; border-color: #a5d6a7; } #msg.err { color: #ef9a9a; } }
+</style>
+</head>
+<body>
+<div class="row">
+  <button id="main" type="button"></button>
+  <button id="stop" type="button" class="secondary" hidden></button>
+</div>
+<div id="msg" role="status" aria-live="polite"></div>
+<script>
+/* Voice component for the crop app (no build step; talks to Streamlit with the documented postMessage protocol).
+   mode "listen": microphone -> text using the browser's SpeechRecognition (Chrome/Edge; needs internet; mic permission).
+   mode "speak" : reads `text` aloud with the browser's speechSynthesis in `lang` (needs an installed voice for that language).
+   Everything shown comes from Python-supplied labels and is written with textContent (never innerHTML). */
+(function () {
+  "use strict";
+  var args = { mode: "listen", lang: "en-IN", labels: {}, text: "" };
+  var counter = Date.now() % 1000000000;      // ids only ever increase, even after a page reload
+  var rec = null, listening = false, speaking = false;
+  function $(id) { return document.getElementById(id); }
+  function post(type, data) { window.parent.postMessage(Object.assign({ isStreamlitMessage: true, type: type }, data || {}), "*"); }
+  function send(value) { post("streamlit:setComponentValue", { value: value, dataType: "json" }); }
+  function resize() { post("streamlit:setFrameHeight", { height: Math.max(64, document.body.scrollHeight + 8) }); }
+  function label(key, fallback) { return (args.labels && args.labels[key]) || fallback; }
+  function say(text, isError) { var m = $("msg"); m.textContent = text || ""; m.className = isError ? "err" : ""; resize(); }
+
+  function paint() {
+    var main = $("main"), stop = $("stop");
+    if (args.mode === "speak") {
+      main.textContent = label("listen", "Listen");
+      stop.textContent = label("stop", "Stop");
+      stop.hidden = !speaking;
+      main.classList.toggle("listening", speaking);
+    } else {
+      main.textContent = listening ? label("listening", "Listening...") : label("tap", "Tap and speak");
+      stop.hidden = true;
+      main.classList.toggle("listening", listening);
+    }
+    resize();
+  }
+
+  /* ------------------------------ listen ------------------------------ */
+  function recognitionCtor() { return window.SpeechRecognition || window.webkitSpeechRecognition || null; }
+  function startListening() {
+    var SR = recognitionCtor();
+    if (!SR) { say(label("unsupported", "Voice input is not supported in this browser."), true); return; }
+    if (listening && rec) { try { rec.stop(); } catch (e) {} return; }
+    var gotResult = false, failed = false;
+    rec = new SR();
+    rec.lang = args.lang; rec.interimResults = false; rec.maxAlternatives = 1; rec.continuous = false;
+    rec.onstart = function () { listening = true; say(label("listening", "Listening..."), false); paint(); };
+    rec.onresult = function (e) {
+      var text = "";
+      try { text = String(e.results[0][0].transcript || "").trim(); } catch (err) { text = ""; }
+      gotResult = true;
+      if (text) { say("\u201C" + text + "\u201D", false); send({ id: ++counter, text: text, error: null, lang: args.lang }); }
+      else { say(label("no_speech", "I did not hear anything."), true); }
+    };
+    rec.onerror = function (e) {
+      failed = true;
+      var code = (e && e.error) || "error";
+      var key = (code === "not-allowed" || code === "service-not-allowed") ? "denied" : code === "no-speech" ? "no_speech" : code === "network" ? "network" : "error";
+      say(label(key, "Voice problem. Please try again."), true);
+    };
+    rec.onend = function () { listening = false; if (!gotResult && !failed) { say(label("no_speech", "I did not hear anything."), true); } paint(); };
+    try { rec.start(); } catch (err) { listening = false; say(label("error", "Voice problem. Please try again."), true); paint(); }
+  }
+
+  /* ------------------------------- speak ------------------------------- */
+  function sentences(text) {
+    var out = [], buf = "", ends = ".!?\u0964";
+    for (var i = 0; i < text.length; i++) { buf += text.charAt(i); if (ends.indexOf(text.charAt(i)) >= 0) { out.push(buf.trim()); buf = ""; } }
+    if (buf.trim()) { out.push(buf.trim()); }
+    return out.filter(function (s) { return s.length > 0; });
+  }
+  function pickVoice(lang) {
+    var list = (window.speechSynthesis && window.speechSynthesis.getVoices && window.speechSynthesis.getVoices()) || [];
+    var want = String(lang).toLowerCase().replace("_", "-"), base = want.split("-")[0];
+    var exact = null, same = null;
+    for (var i = 0; i < list.length; i++) {
+      var vl = String(list[i].lang || "").toLowerCase().replace("_", "-");
+      if (vl === want && !exact) { exact = list[i]; }
+      if (vl.indexOf(base) === 0 && !same) { same = list[i]; }
+    }
+    return { voice: exact || same, total: list.length };
+  }
+  function speak() {
+    var synth = window.speechSynthesis;
+    if (!synth || !window.SpeechSynthesisUtterance) { say(label("unsupported", "Reading aloud is not supported in this browser."), true); return; }
+    synth.cancel();
+    var found = pickVoice(args.lang);
+    if (!found.voice && found.total > 0) { say(label("no_voice", "No voice for this language is installed."), true); return; }   // never read Kannada/Hindi with an English voice
+    var parts = sentences(String(args.text || ""));
+    if (!parts.length) { return; }
+    speaking = true; say(label("speaking", "Reading aloud..."), false); paint();
+    parts.forEach(function (s, i) {
+      var u = new window.SpeechSynthesisUtterance(s);
+      u.lang = args.lang; u.rate = 0.9;
+      if (found.voice) { u.voice = found.voice; }
+      if (i === parts.length - 1) { u.onend = function () { speaking = false; say("", false); paint(); }; }
+      u.onerror = function () { speaking = false; paint(); };
+      synth.speak(u);
+    });
+  }
+  function stopSpeaking() { if (window.speechSynthesis) { window.speechSynthesis.cancel(); } speaking = false; say("", false); paint(); }
+
+  /* ------------------------------ wiring ------------------------------- */
+  $("main").addEventListener("click", function () { if (args.mode === "speak") { speak(); } else { startListening(); } });
+  $("stop").addEventListener("click", stopSpeaking);
+  window.addEventListener("message", function (event) {
+    var d = event && event.data;
+    if (d && d.type === "streamlit:render") { args = Object.assign({ mode: "listen", lang: "en-IN", labels: {}, text: "" }, d.args || {}); paint(); }
+  });
+  post("streamlit:componentReady", { apiVersion: 1 });
+  paint();
+})();
+</script>
+</body>
+</html>

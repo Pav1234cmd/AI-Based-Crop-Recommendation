@@ -1,0 +1,14 @@
+[theme]
+primaryColor = "#2e7d32"
+backgroundColor = "#fbfcf7"
+secondaryBackgroundColor = "#eaf3e1"
+textColor = "#1c2b1c"
+
+[server]
+headless = false          # false = Streamlit opens the browser automatically
+
+[browser]
+gatherUsageStats = false
+
+[runner]
+magicEnabled = false     # never auto-display bare expressions on the page

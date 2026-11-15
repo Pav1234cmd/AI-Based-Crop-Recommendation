@@ -1,0 +1,291 @@
+{
+  "_meta": {
+    "label": "QUALITATIVE KNOWLEDGE BASE - NOT A PRESCRIPTION",
+    "status": "Written for this project from general agronomic knowledge. NOT yet reviewed by an agronomist. The organisations listed under 'sources' are general references for the topics; content was not copied from them and no page-level citation is claimed. Verify with local extension (KVK / state agriculture university) before use.",
+    "no_quantities": "By design this file gives no application rates, ratios or dosages. Rates depend on soil tests, crop, region and the specific product label."
+  },
+  "practices": {
+    "soil_preparation": {
+      "summary": "Prepare a well-aerated, well-drained seedbed and add organic matter before sowing.",
+      "key_points": [
+        "Ploughing/tilling suited to the crop and soil; avoid working very wet soil",
+        "Incorporate well-decomposed compost/FYM or a green manure",
+        "Level the field and plan drainage"
+      ],
+      "precautions": [
+        "Avoid over-tillage, which dries soil and speeds loss of organic matter"
+      ]
+    },
+    "crop_rotation": {
+      "summary": "Rotating crop families breaks pest/disease cycles and balances nutrient use.",
+      "key_points": [
+        "Alternate cereals with legumes (pulses, green manure)",
+        "Avoid repeating the same crop family on the same field year after year",
+        "Include deep-rooted and shallow-rooted crops in sequence"
+      ],
+      "precautions": [
+        "Plan rotations around local markets, season and water availability"
+      ]
+    },
+    "organic_matter_management": {
+      "summary": "Soil organic matter is the base of organic nutrient management.",
+      "key_points": [
+        "Return crop residues instead of burning them",
+        "Apply compost/manure regularly",
+        "Grow cover crops or green manures"
+      ],
+      "precautions": [
+        "Residues carrying disease should be removed or composted properly"
+      ]
+    },
+    "mulching": {
+      "summary": "A layer of straw, leaves or residues on the soil surface.",
+      "key_points": [
+        "Conserves soil moisture",
+        "Suppresses weeds",
+        "Moderates soil temperature and adds organic matter as it breaks down"
+      ],
+      "precautions": [
+        "Keep mulch slightly away from plant stems to reduce rot",
+        "Do not use mulch carrying weed seeds or disease"
+      ]
+    },
+    "water_management": {
+      "summary": "Use water efficiently and avoid both stress and waterlogging.",
+      "key_points": [
+        "Prefer methods that put water at the root zone (drip, furrow) where feasible",
+        "Mulch and organic matter improve water-holding capacity",
+        "Water at critical growth stages for the crop"
+      ],
+      "precautions": [
+        "Poorly drained soils increase root diseases for many crops"
+      ]
+    },
+    "weed_management": {
+      "summary": "Prevent, then remove, weeds without synthetic herbicides.",
+      "key_points": [
+        "Clean seed and timely sowing",
+        "Early hand/mechanical weeding while weeds are small",
+        "Mulching, cover crops, close spacing and intercropping",
+        "Crop rotation to disrupt weed cycles"
+      ],
+      "precautions": [
+        "Remove weeds before they set seed"
+      ]
+    },
+    "pest_management": {
+      "summary": "Integrated pest management (IPM): prevention first, intervention only when needed.",
+      "key_points": [
+        "Preventive: resistant/tolerant varieties, healthy seed or planting material, field sanitation, balanced nutrition",
+        "Cultural/mechanical: crop rotation, timely sowing, hand-picking, traps (light, sticky, pheromone)",
+        "Biological: natural enemies such as Trichogramma (egg parasitoid), predators, and microbial agents such as Bacillus thuringiensis (Bt), NPV, Trichoderma",
+        "Botanical: neem-based products and similar plant extracts",
+        "Regular field scouting to decide whether treatment is needed"
+      ],
+      "precautions": [
+        "Even botanical or biological products must be used as per label and be permitted under your organic standard",
+        "Avoid broad-spectrum products that kill natural enemies"
+      ]
+    },
+    "soil_ph_management": {
+      "summary": "Soil pH affects nutrient availability; manage it with a soil test.",
+      "key_points": [
+        "Very acidic soils: liming materials may be considered if permitted by the standard and indicated by a soil test",
+        "Alkaline soils: organic matter, good drainage and suitable crop choice help; gypsum is for sodic soils if tested",
+        "Retest after changes - pH changes slowly"
+      ],
+      "precautions": [
+        "Do not apply lime, sulphur or gypsum without a soil test",
+        "Rates are not given here because they depend on soil type and test results"
+      ]
+    },
+    "nutrient_management": {
+      "summary": "Build fertility through organic matter, legumes and recycling.",
+      "key_points": [
+        "Compost, vermicompost, FYM and green manure",
+        "Legumes in rotation/intercropping and Rhizobium for pulses",
+        "Bio-fertilizers for nitrogen and phosphorus availability",
+        "Soil testing every few years to track trends"
+      ],
+      "precautions": [
+        "Organic sources release nutrients more slowly; plan applications ahead of the season"
+      ]
+    },
+    "sustainable_water_and_soil": {
+      "summary": "Protect the resources that production depends on.",
+      "key_points": [
+        "Contour planting or bunds on slopes",
+        "Avoid burning residues",
+        "Integrate trees and diverse crops where possible"
+      ],
+      "precautions": []
+    }
+  },
+  "organic_vs_conventional": {
+    "disclaimer": "Educational, general comparison. Neither approach is universally better; outcomes depend on crop, region, management skill, market and the specific practices used.",
+    "rows": [
+      {
+        "aspect": "Nutrient management",
+        "organic": "Compost, manure, green manure, legumes and bio-fertilizers; slower, soil-biology-based nutrient supply",
+        "conventional": "Mineral/synthetic fertilisers; fast, targeted nutrient supply based on soil tests"
+      },
+      {
+        "aspect": "Soil management",
+        "organic": "Strong emphasis on organic matter, rotation and soil life",
+        "conventional": "Soil health depends on whether organic matter and rotation are also managed; can be good or poor"
+      },
+      {
+        "aspect": "Pest management",
+        "organic": "Prevention and IPM with biological, cultural and permitted botanical/microbial products; synthetic pesticides avoided",
+        "conventional": "May use synthetic pesticides, ideally within IPM thresholds"
+      },
+      {
+        "aspect": "Chemical inputs",
+        "organic": "Synthetic fertilisers and pesticides not used (in certified systems)",
+        "conventional": "Synthetic fertilisers and pesticides commonly used"
+      },
+      {
+        "aspect": "Sustainability",
+        "organic": "Can reduce synthetic input use and support biodiversity and soil carbon, depending on management",
+        "conventional": "Can be efficient per unit area; environmental effects depend on input use (e.g. run-off, over-application)"
+      },
+      {
+        "aspect": "Labour considerations",
+        "organic": "Often more labour for composting, weeding and scouting",
+        "conventional": "Often less manual labour; more cash spent on inputs"
+      },
+      {
+        "aspect": "Limitations",
+        "organic": "Possible yield gap in some crops/regions especially during transition; input availability; certification effort and cost",
+        "conventional": "Input costs, dependence on purchased inputs, potential resistance and environmental concerns if misused"
+      }
+    ]
+  },
+  "advantages_limitations_of_organic_farming": {
+    "advantages": [
+      "Builds soil organic matter and soil biology over time",
+      "Reduces dependence on purchased synthetic inputs",
+      "Can use on-farm resources (residues, manure, legumes)",
+      "May access organic/premium markets where certification exists"
+    ],
+    "limitations": [
+      "Yields can be lower than conventional in some crops/regions, especially in the transition years",
+      "Nutrient release is slower and harder to match to crop demand",
+      "Labour- and knowledge-intensive",
+      "Quality organic inputs may be hard to source",
+      "Certification takes time and cost; permitted inputs are restricted"
+    ]
+  },
+  "nutrient_context": {
+    "intro": "Compared with what the training dataset typically shows for the recommended crop (NOT an absolute soil-test rating - the dataset's N/P/K units are not established).",
+    "low": {
+      "N": [
+        "Legume green manure or rotation with pulses",
+        "Compost / vermicompost / well-decomposed FYM",
+        "Rhizobium (for legumes) or Azotobacter / Azospirillum (for non-legumes)"
+      ],
+      "P": [
+        "Compost and FYM (organic matter helps keep phosphorus available)",
+        "Phosphate-solubilising bacteria (PSB) and mycorrhiza",
+        "Rock phosphate only if a soil test shows a need and your standard permits it"
+      ],
+      "K": [
+        "Compost, FYM and crop residues (many residues return potassium)",
+        "Mulching with crop residues",
+        "Potassium-bearing natural minerals only if a soil test shows a need and your standard permits it"
+      ]
+    },
+    "high": {
+      "N": [
+        "Avoid additional nitrogen-rich inputs; consider a crop that uses residual nitrogen",
+        "Include crops that scavenge nutrients in the rotation"
+      ],
+      "P": [
+        "Avoid further phosphorus-rich inputs such as additional manure/rock phosphate",
+        "Rely on organic matter management only"
+      ],
+      "K": [
+        "Avoid additional potassium-rich inputs; monitor soil tests"
+      ]
+    }
+  },
+  "ph_bands": [
+    {
+      "max": 5.5,
+      "label": "acidic",
+      "note": "Acidic range. Some nutrients (e.g. phosphorus, calcium, magnesium) can be less available. Consider a soil test and, if indicated and permitted by your standard, liming material; organic matter additions help buffer pH."
+    },
+    {
+      "max": 7.5,
+      "label": "near-neutral",
+      "note": "Within the broad near-neutral range suitable for many crops; keep adding organic matter and re-test periodically."
+    },
+    {
+      "max": 14.1,
+      "label": "alkaline",
+      "note": "Alkaline range. Some micronutrients (e.g. iron, zinc) can be less available. Organic matter, good drainage and suitable crop choice help; use gypsum or other amendments only if a soil test indicates sodicity or another specific problem."
+    }
+  ],
+  "ph_band_note": "Bands are broad approximations for orientation, not a classification standard.",
+  "sources": [
+    {
+      "name": "FAO - Organic agriculture",
+      "where": "https://www.fao.org/organic-agriculture",
+      "use": "general principles of organic production"
+    },
+    {
+      "name": "National Centre of Organic and Natural Farming (NCONF), Govt. of India",
+      "where": "https://ncof.dacnet.nic.in",
+      "use": "organic inputs, bio-fertilizers, composting practices in India"
+    },
+    {
+      "name": "ICAR / Krishi Vigyan Kendras (KVK) and State Agricultural Universities",
+      "where": "https://icar.org.in",
+      "use": "crop- and region-specific package of practices"
+    },
+    {
+      "name": "NPOP - National Programme for Organic Production (APEDA)",
+      "where": "https://apeda.gov.in",
+      "use": "which inputs are permitted for certified organic production in India"
+    },
+    {
+      "name": "IFOAM - Organics International",
+      "where": "https://www.ifoam.bio",
+      "use": "principles of organic agriculture"
+    }
+  ],
+  "conventional_fertilizer_glossary": {
+    "disclaimer": "Plain-language descriptions only; no application rates. Follow a soil test, the product label and local recommendations.",
+    "items": [
+      {
+        "name": "Urea",
+        "role": "Concentrated nitrogen source for leafy growth; easily lost by leaching/volatilisation, so timing and splitting matter."
+      },
+      {
+        "name": "DAP (diammonium phosphate)",
+        "role": "Provides phosphorus plus some nitrogen; commonly used as a basal fertilizer."
+      },
+      {
+        "name": "SSP (single super phosphate)",
+        "role": "Provides phosphorus together with sulphur and calcium; useful for pulses and oilseeds."
+      },
+      {
+        "name": "MOP (muriate of potash)",
+        "role": "Potassium source; supports water balance, fruit quality and stress tolerance. Contains chloride."
+      },
+      {
+        "name": "SOP (sulphate of potash)",
+        "role": "Potassium source without chloride, used for chloride-sensitive crops."
+      },
+      {
+        "name": "NPK complex fertilizers",
+        "role": "Mixed N-P-K products for convenience; choose the grade that matches the soil test and crop stage."
+      },
+      {
+        "name": "Zinc sulphate and other micronutrients",
+        "role": "Correct specific deficiencies (e.g. zinc in rice soils); use only where deficiency is shown."
+      }
+    ],
+    "inm_note": "Integrated nutrient management (INM) combines organic sources with mineral fertilizers; fully organic systems use only the organic side and must follow the permitted-input list of the certification standard."
+  }
+}

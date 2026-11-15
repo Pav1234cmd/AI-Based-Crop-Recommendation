@@ -1,0 +1,680 @@
+{
+  "_meta": {
+    "label": "QUALITATIVE KNOWLEDGE BASE - NOT A PRESCRIPTION",
+    "status": "Written for this project from general agronomic knowledge. NOT yet reviewed by an agronomist. The organisations listed under 'sources' are general references for the topics; content was not copied from them and no page-level citation is claimed. Verify with local extension (KVK / state agriculture university) before use.",
+    "no_quantities": "By design this file gives no application rates, ratios or dosages. Rates depend on soil tests, crop, region and the specific product label."
+  },
+  "general_disclaimer": "General, qualitative guidance. Confirm with local agricultural extension (KVK/state agricultural university) and the organic standard you follow (e.g. NPOP / PGS-India).",
+  "crops": {
+    "rice": {
+      "soil_preparation": "Level the field and plan water control; incorporate compost/FYM or a green manure (sunhemp, dhaincha) before transplanting.",
+      "nutrient_management": "Green manure, compost/FYM, Azolla or blue-green algae and Azospirillum are commonly used organic options.",
+      "rotation_or_intercropping": "Follow rice with a pulse or other non-rice crop where water allows, to break pest/disease and weed cycles.",
+      "water_management": "Where suitable, avoid keeping fields continuously flooded (e.g. alternate wetting and drying); keep water control at critical stages.",
+      "weed_management": "Timely transplanting, healthy vigorous seedlings, mechanical/hand weeding (e.g. cono-weeder) and water management.",
+      "pest_disease_management": "Resistant varieties; field sanitation; pheromone and light traps; Trichogramma egg parasitoids against stem borer/leaf folder; neem-based products where permitted.",
+      "notes": "Check which varieties and inputs suit your region.",
+      "fertilizer_guidance": {
+        "organic": [
+          "Green manure (dhaincha / sunhemp) before transplanting",
+          "Compost or well-decomposed farmyard manure (FYM)",
+          "Azolla or blue-green algae in flooded fields",
+          "Azospirillum and phosphate-solubilising bacteria (PSB)",
+          "Neem cake as a slow nitrogen source"
+        ],
+        "conventional": [
+          "Urea (nitrogen)",
+          "DAP or SSP (phosphorus; SSP also supplies sulphur)",
+          "MOP (potassium)",
+          "Zinc sulphate where zinc deficiency is known"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Rice tolerates standing water but needs drainage control: drain excess water, keep bunds in repair, avoid applying fertilizer just before heavy rain (it washes out), and use submergence-tolerant varieties in flood-prone fields. Watch for blast and leaf-blight after long wet spells.",
+        "low_rainfall": "This is a high-water crop: if rainfall or irrigation is short, prioritise critical growth stages, mulch heavily, or consider a lower-water crop for this season.",
+        "high_temperature": "Irrigate at critical stages (flowering and grain filling), mulch to cool the soil, and choose heat-tolerant varieties or adjust sowing time next season.",
+        "high_humidity": "Humid weather favours fungal diseases: use resistant varieties, allow air flow, practise field sanitation and avoid excess nitrogen."
+      }
+    },
+    "maize": {
+      "soil_preparation": "Deep tillage and good drainage - maize is sensitive to waterlogging.",
+      "nutrient_management": "Compost/FYM; Azotobacter/Azospirillum; follow a legume crop where possible.",
+      "rotation_or_intercropping": "Intercrop with legumes (e.g. cowpea, beans) and rotate with pulses.",
+      "water_management": "Avoid water stress around tasselling and silking.",
+      "weed_management": "Early weeding, intercropping and mulching.",
+      "pest_disease_management": "Regular scouting for fall armyworm; hand-pick egg masses/larvae early, use pheromone traps, and permitted neem- or Bt-based products as per label.",
+      "notes": "",
+      "fertilizer_guidance": {
+        "organic": [
+          "Compost / well-decomposed FYM",
+          "Vermicompost in the row",
+          "Azotobacter or Azospirillum + PSB",
+          "Legume intercrop or legume green manure in rotation"
+        ],
+        "conventional": [
+          "Urea (nitrogen)",
+          "DAP or SSP (phosphorus)",
+          "MOP (potassium)",
+          "Zinc sulphate where deficiency is known"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Maize is sensitive to waterlogging, especially when young: use raised beds/ridges and open drainage furrows, split any nitrogen so it is not washed out, earth up for stability, and scout for leaf blights.",
+        "low_rainfall": "Mulch, add organic matter to hold water, irrigate at critical growth stages and avoid water stress at flowering/fruit set; consider a lower-water crop if shortage persists.",
+        "high_temperature": "Irrigate at critical stages (flowering and grain filling), mulch to cool the soil, and choose heat-tolerant varieties or adjust sowing time next season.",
+        "high_humidity": "Humid weather favours fungal diseases: use resistant varieties, allow air flow, practise field sanitation and avoid excess nitrogen."
+      }
+    },
+    "chickpea": {
+      "soil_preparation": "Well-drained soil; avoid waterlogged fields.",
+      "nutrient_management": "Seed treatment with the matching Rhizobium culture (and PSB) as per label; compost/FYM; pulses leave residual nitrogen for the next crop.",
+      "rotation_or_intercropping": "Rotate with cereals; avoid growing chickpea repeatedly on the same field (wilt and other soil-borne diseases build up).",
+      "water_management": "Often grown on stored soil moisture; over-irrigation is harmful.",
+      "weed_management": "Early weeding while the crop is small.",
+      "pest_disease_management": "Pod borer: pheromone traps, bird perches, HaNPV and neem products where permitted. Wilt: resistant varieties, Trichoderma seed treatment, rotation.",
+      "notes": "",
+      "fertilizer_guidance": {
+        "organic": [
+          "Rhizobium culture + PSB as seed treatment",
+          "Compost / well-decomposed FYM",
+          "Rock phosphate only if a soil test shows low phosphorus and your organic standard allows it",
+          "Crop residues returned to the soil"
+        ],
+        "conventional": [
+          "SSP or DAP as a basal phosphorus source (SSP also gives sulphur)",
+          "Only a small starter nitrogen dose, if any - pulses fix their own nitrogen",
+          "MOP where potassium is low",
+          "Sulphur / zinc where deficiency is shown"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Chickpea is very sensitive to waterlogging and wet-weather diseases (wilt, blight): sow on raised beds/ridges and keep drainage open. It is normally a dry-season (rabi) crop, so persistent heavy rain suggests reconsidering the crop or season.",
+        "low_rainfall": "This crop usually copes with limited water better than most: mulch, build organic matter, and irrigate at the critical stages if water exists.",
+        "high_temperature": "Heat at flowering reduces pod set: sow on time, give light irrigation at flowering if available, mulch, and choose heat-tolerant varieties.",
+        "high_humidity": "Fungal and rust risk rises: sow on ridges, use clean seed, keep spacing and remove infected plants."
+      }
+    },
+    "kidneybeans": {
+      "soil_preparation": "Well-drained, friable soil; avoid waterlogging and frost-prone sites.",
+      "nutrient_management": "Seed treatment with the matching Rhizobium culture (and PSB) as per label; compost/FYM; pulses leave residual nitrogen for the next crop.",
+      "rotation_or_intercropping": "Rotate with cereals; do not follow other beans on the same field.",
+      "water_management": "Regular but moderate moisture; avoid waterlogging.",
+      "weed_management": "Shallow, early weeding to avoid root damage; mulching.",
+      "pest_disease_management": "Aphids/whitefly: yellow sticky traps, neem products where permitted. Use clean seed, good spacing and rotation to limit rust/anthracnose.",
+      "notes": "Season differs between hills and plains.",
+      "fertilizer_guidance": {
+        "organic": [
+          "Rhizobium culture + PSB as seed treatment",
+          "Compost / well-decomposed FYM",
+          "Rock phosphate only if a soil test shows low phosphorus and your organic standard allows it",
+          "Crop residues returned to the soil"
+        ],
+        "conventional": [
+          "SSP or DAP as a basal phosphorus source (SSP also gives sulphur)",
+          "Only a small starter nitrogen dose, if any - pulses fix their own nitrogen",
+          "MOP where potassium is low",
+          "Sulphur / zinc where deficiency is shown"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Waterlogging causes root rot: use raised beds, keep drainage open, mulch to limit soil splash, and remove infected plants early.",
+        "low_rainfall": "Mulch, add organic matter to hold water, irrigate at critical growth stages and avoid water stress at flowering/fruit set; consider a lower-water crop if shortage persists.",
+        "high_temperature": "Heat at flowering reduces pod set: sow on time, give light irrigation at flowering if available, mulch, and choose heat-tolerant varieties.",
+        "high_humidity": "Fungal and rust risk rises: sow on ridges, use clean seed, keep spacing and remove infected plants."
+      }
+    },
+    "pigeonpeas": {
+      "soil_preparation": "Deep ploughing; avoid waterlogging.",
+      "nutrient_management": "Seed treatment with the matching Rhizobium culture (and PSB) as per label; compost/FYM; pulses leave residual nitrogen for the next crop.",
+      "rotation_or_intercropping": "Often intercropped with cereals/millets or short-duration pulses; rotate with cereals.",
+      "water_management": "Relatively drought-tolerant; protect from waterlogging, especially when young.",
+      "weed_management": "Weed during early growth; intercropping helps suppress weeds.",
+      "pest_disease_management": "Pod borer: pheromone traps, HaNPV, neem where permitted. Wilt: resistant varieties, Trichoderma, rotation.",
+      "notes": "Long-duration crop - plan the cropping calendar.",
+      "fertilizer_guidance": {
+        "organic": [
+          "Rhizobium culture + PSB as seed treatment",
+          "Compost / well-decomposed FYM",
+          "Rock phosphate only if a soil test shows low phosphorus and your organic standard allows it",
+          "Crop residues returned to the soil"
+        ],
+        "conventional": [
+          "SSP or DAP as a basal phosphorus source (SSP also gives sulphur)",
+          "Only a small starter nitrogen dose, if any - pulses fix their own nitrogen",
+          "MOP where potassium is low",
+          "Sulphur / zinc where deficiency is shown"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Young plants are waterlogging-sensitive and Phytophthora blight increases in waterlogged soil: sow on ridges, keep drainage channels open.",
+        "low_rainfall": "This crop usually copes with limited water better than most: mulch, build organic matter, and irrigate at the critical stages if water exists.",
+        "high_temperature": "Heat at flowering reduces pod set: sow on time, give light irrigation at flowering if available, mulch, and choose heat-tolerant varieties.",
+        "high_humidity": "Fungal and rust risk rises: sow on ridges, use clean seed, keep spacing and remove infected plants."
+      }
+    },
+    "mothbeans": {
+      "soil_preparation": "Light, well-drained soils; minimal tillage is often enough.",
+      "nutrient_management": "Seed treatment with the matching Rhizobium culture (and PSB) as per label; compost/FYM; pulses leave residual nitrogen for the next crop.",
+      "rotation_or_intercropping": "Fits dry-land rotations with cereals/millets.",
+      "water_management": "Very drought-hardy; usually rain-fed.",
+      "weed_management": "Early weeding.",
+      "pest_disease_management": "Scouting; neem-based products where permitted; field sanitation.",
+      "notes": "Suited to dry regions.",
+      "fertilizer_guidance": {
+        "organic": [
+          "Rhizobium culture + PSB as seed treatment",
+          "Compost / well-decomposed FYM",
+          "Rock phosphate only if a soil test shows low phosphorus and your organic standard allows it",
+          "Crop residues returned to the soil"
+        ],
+        "conventional": [
+          "SSP or DAP as a basal phosphorus source (SSP also gives sulphur)",
+          "Only a small starter nitrogen dose, if any - pulses fix their own nitrogen",
+          "MOP where potassium is low",
+          "Sulphur / zinc where deficiency is shown"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "A crop of dry regions and poorly suited to heavy rain (waterlogging, fungal disease): use well-drained sandy fields, or choose a more rain-tolerant crop.",
+        "low_rainfall": "This crop usually copes with limited water better than most: mulch, build organic matter, and irrigate at the critical stages if water exists.",
+        "high_temperature": "Heat at flowering reduces pod set: sow on time, give light irrigation at flowering if available, mulch, and choose heat-tolerant varieties.",
+        "high_humidity": "Fungal and rust risk rises: sow on ridges, use clean seed, keep spacing and remove infected plants."
+      }
+    },
+    "mungbean": {
+      "soil_preparation": "Fine, well-drained seedbed; avoid waterlogging.",
+      "nutrient_management": "Seed treatment with the matching Rhizobium culture (and PSB) as per label; compost/FYM; pulses leave residual nitrogen for the next crop.",
+      "rotation_or_intercropping": "Short duration - can be fitted between cereal crops to improve the rotation.",
+      "water_management": "Light irrigation if needed; avoid waterlogging.",
+      "weed_management": "Early weeding.",
+      "pest_disease_management": "Whitefly spreads Yellow Mosaic Virus: use resistant varieties, yellow sticky traps, remove infected plants early, neem where permitted.",
+      "notes": "",
+      "fertilizer_guidance": {
+        "organic": [
+          "Rhizobium culture + PSB as seed treatment",
+          "Compost / well-decomposed FYM",
+          "Rock phosphate only if a soil test shows low phosphorus and your organic standard allows it",
+          "Crop residues returned to the soil"
+        ],
+        "conventional": [
+          "SSP or DAP as a basal phosphorus source (SSP also gives sulphur)",
+          "Only a small starter nitrogen dose, if any - pulses fix their own nitrogen",
+          "MOP where potassium is low",
+          "Sulphur / zinc where deficiency is shown"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Waterlogging and rain at maturity damage pods: sow on ridges, keep drainage open, harvest pods promptly when mature. Yellow mosaic risk remains.",
+        "low_rainfall": "This crop usually copes with limited water better than most: mulch, build organic matter, and irrigate at the critical stages if water exists.",
+        "high_temperature": "Heat at flowering reduces pod set: sow on time, give light irrigation at flowering if available, mulch, and choose heat-tolerant varieties.",
+        "high_humidity": "Fungal and rust risk rises: sow on ridges, use clean seed, keep spacing and remove infected plants."
+      }
+    },
+    "blackgram": {
+      "soil_preparation": "Well-drained seedbed; avoid waterlogging.",
+      "nutrient_management": "Seed treatment with the matching Rhizobium culture (and PSB) as per label; compost/FYM; pulses leave residual nitrogen for the next crop.",
+      "rotation_or_intercropping": "Short duration; rotate with cereals.",
+      "water_management": "Light irrigation if needed; avoid waterlogging.",
+      "weed_management": "Early weeding.",
+      "pest_disease_management": "Whitefly and Yellow Mosaic Virus: resistant varieties, yellow sticky traps, remove infected plants early.",
+      "notes": "",
+      "fertilizer_guidance": {
+        "organic": [
+          "Rhizobium culture + PSB as seed treatment",
+          "Compost / well-decomposed FYM",
+          "Rock phosphate only if a soil test shows low phosphorus and your organic standard allows it",
+          "Crop residues returned to the soil"
+        ],
+        "conventional": [
+          "SSP or DAP as a basal phosphorus source (SSP also gives sulphur)",
+          "Only a small starter nitrogen dose, if any - pulses fix their own nitrogen",
+          "MOP where potassium is low",
+          "Sulphur / zinc where deficiency is shown"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Waterlogging and rain at maturity damage pods: sow on ridges, keep drainage open, harvest promptly when mature. Yellow mosaic risk remains.",
+        "low_rainfall": "This crop usually copes with limited water better than most: mulch, build organic matter, and irrigate at the critical stages if water exists.",
+        "high_temperature": "Heat at flowering reduces pod set: sow on time, give light irrigation at flowering if available, mulch, and choose heat-tolerant varieties.",
+        "high_humidity": "Fungal and rust risk rises: sow on ridges, use clean seed, keep spacing and remove infected plants."
+      }
+    },
+    "lentil": {
+      "soil_preparation": "Fine, well-drained seedbed.",
+      "nutrient_management": "Seed treatment with the matching Rhizobium culture (and PSB) as per label; compost/FYM; pulses leave residual nitrogen for the next crop.",
+      "rotation_or_intercropping": "Rotate with cereals.",
+      "water_management": "Usually on stored soil moisture; avoid over-irrigation.",
+      "weed_management": "Early weeding.",
+      "pest_disease_management": "Aphids: neem products and sticky traps where appropriate. Wilt/rust: resistant varieties, Trichoderma seed treatment, rotation.",
+      "notes": "",
+      "fertilizer_guidance": {
+        "organic": [
+          "Rhizobium culture + PSB as seed treatment",
+          "Compost / well-decomposed FYM",
+          "Rock phosphate only if a soil test shows low phosphorus and your organic standard allows it",
+          "Crop residues returned to the soil"
+        ],
+        "conventional": [
+          "SSP or DAP as a basal phosphorus source (SSP also gives sulphur)",
+          "Only a small starter nitrogen dose, if any - pulses fix their own nitrogen",
+          "MOP where potassium is low",
+          "Sulphur / zinc where deficiency is shown"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Lentil is waterlogging-sensitive and wet weather increases rust/blight: use well-drained beds and resistant varieties.",
+        "low_rainfall": "This crop usually copes with limited water better than most: mulch, build organic matter, and irrigate at the critical stages if water exists.",
+        "high_temperature": "Heat at flowering reduces pod set: sow on time, give light irrigation at flowering if available, mulch, and choose heat-tolerant varieties.",
+        "high_humidity": "Fungal and rust risk rises: sow on ridges, use clean seed, keep spacing and remove infected plants."
+      }
+    },
+    "pomegranate": {
+      "soil_preparation": "Prepare planting pits with compost/FYM; ensure drainage.",
+      "nutrient_management": "Compost/FYM and vermicompost around the root zone; bio-fertilizers (PSB, mycorrhiza); mulching.",
+      "rotation_or_intercropping": "Legume cover crop or intercrop in young orchards.",
+      "water_management": "Drip irrigation and mulching help; avoid waterlogging.",
+      "weed_management": "Mulching and basin weeding.",
+      "pest_disease_management": "Orchard sanitation; prune and destroy diseased parts; use healthy planting material (bacterial blight is a concern); fruit bagging against borers; neem-based products where permitted.",
+      "notes": "Perennial - orchard planning needed.",
+      "fertilizer_guidance": {
+        "organic": [
+          "Compost / FYM in the tree basin",
+          "Vermicompost",
+          "Neem cake or other oil cakes",
+          "Azospirillum, PSB and mycorrhiza",
+          "Mulch of crop residues or leaves"
+        ],
+        "conventional": [
+          "Urea (nitrogen), SSP/DAP (phosphorus) and MOP (potassium), split over the growth stages",
+          "Micronutrients (zinc, boron, iron) only where deficiency symptoms or tests show a need"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Rain around flowering and fruiting increases fruit cracking and bacterial/fungal disease: keep drainage good, practise sanitation, avoid big swings in soil moisture, mulch, and bag fruits.",
+        "low_rainfall": "Mulch, add organic matter to hold water, irrigate at critical growth stages and avoid water stress at flowering/fruit set; consider a lower-water crop if shortage persists.",
+        "high_temperature": "Mulch the basin, irrigate regularly, protect young plants and trunks from sun scorch, and avoid heavy pruning in hot spells.",
+        "high_humidity": "Prune for air flow, remove infected parts and avoid overhead irrigation."
+      }
+    },
+    "banana": {
+      "soil_preparation": "Use healthy/tissue-culture planting material; prepare planting pits with generous compost/FYM.",
+      "nutrient_management": "Heavy organic matter (compost, vermicompost, mulch); Azospirillum, PSB and mycorrhiza.",
+      "rotation_or_intercropping": "Rotate with non-banana crops before replanting an infested field.",
+      "water_management": "Drip irrigation and mulching.",
+      "weed_management": "Mulching; hand weeding.",
+      "pest_disease_management": "Fusarium wilt (Panama): avoid infested fields, resistant varieties, clean planting material, Trichoderma/Pseudomonas where permitted. Remove dry leaves; use clean rhizomes against weevil.",
+      "notes": "Long-duration, heavy-feeding crop.",
+      "fertilizer_guidance": {
+        "organic": [
+          "Generous compost / FYM and vermicompost",
+          "Heavy mulching with crop residues",
+          "Azospirillum, PSB and mycorrhiza",
+          "Potassium-rich organic material (e.g. banana residues, compost); wood ash only in small amounts"
+        ],
+        "conventional": [
+          "Urea (nitrogen), SSP/DAP (phosphorus)",
+          "MOP or SOP (potassium) - banana has a high potassium demand",
+          "Applied in several splits through the crop cycle"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Waterlogging and wind are the risks: dig drainage channels, prop or stake plants, remove damaged leaves, and avoid fertilizer just before heavy rain.",
+        "low_rainfall": "This is a high-water crop: if rainfall or irrigation is short, prioritise critical growth stages, mulch heavily, or consider a lower-water crop for this season.",
+        "high_temperature": "Mulch heavily, irrigate regularly and protect from wind-driven drying; leaf scorch increases under heat stress.",
+        "high_humidity": "Remove diseased leaves promptly and keep plantation sanitation good; avoid overcrowding."
+      }
+    },
+    "mango": {
+      "soil_preparation": "Pit planting with compost/FYM; good drainage.",
+      "nutrient_management": "Compost/FYM and mulch each year; bio-fertilizers.",
+      "rotation_or_intercropping": "Cover crops/legumes between young trees.",
+      "water_management": "Mulch and basin irrigation, especially in dry spells for young trees.",
+      "weed_management": "Mulching and basin weeding.",
+      "pest_disease_management": "Fruit fly: methyl-eugenol traps and fallen-fruit sanitation. Canopy pruning for air flow; neem products where permitted.",
+      "notes": "Perennial - orchard planning needed.",
+      "fertilizer_guidance": {
+        "organic": [
+          "Compost / FYM in the tree basin",
+          "Vermicompost",
+          "Neem cake or other oil cakes",
+          "Azospirillum, PSB and mycorrhiza",
+          "Mulch of crop residues or leaves"
+        ],
+        "conventional": [
+          "Urea (nitrogen), SSP/DAP (phosphorus) and MOP (potassium), split over the growth stages",
+          "Micronutrients (zinc, boron, iron) only where deficiency symptoms or tests show a need"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Rain at flowering reduces fruit set and encourages anthracnose and powdery mildew: improve drainage, prune for air flow and practise orchard sanitation.",
+        "low_rainfall": "Mulch, add organic matter to hold water, irrigate at critical growth stages and avoid water stress at flowering/fruit set; consider a lower-water crop if shortage persists.",
+        "high_temperature": "Mulch the basin, irrigate regularly, protect young plants and trunks from sun scorch, and avoid heavy pruning in hot spells.",
+        "high_humidity": "Prune for air flow, remove infected parts and avoid overhead irrigation."
+      }
+    },
+    "grapes": {
+      "soil_preparation": "Plan trellis, rows and drainage before planting; add compost.",
+      "nutrient_management": "Compost/FYM and mulch; bio-fertilizers.",
+      "rotation_or_intercropping": "Cover crop between rows.",
+      "water_management": "Drip irrigation; avoid wetting foliage.",
+      "weed_management": "Mulching; row cover crops cut and used as mulch.",
+      "pest_disease_management": "Canopy management and pruning for air flow; remove infected parts; some mineral/biological products are permitted under certain organic standards - check yours.",
+      "notes": "Humidity increases disease pressure.",
+      "fertilizer_guidance": {
+        "organic": [
+          "Compost / FYM in the tree basin",
+          "Vermicompost",
+          "Neem cake or other oil cakes",
+          "Azospirillum, PSB and mycorrhiza",
+          "Mulch of crop residues or leaves"
+        ],
+        "conventional": [
+          "Urea (nitrogen), SSP/DAP (phosphorus) and MOP (potassium), split over the growth stages",
+          "Micronutrients (zinc, boron, iron) only where deficiency symptoms or tests show a need"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Wet weather raises downy mildew and berry cracking: manage the canopy for air flow, keep drainage good, use rain protection where practised, and avoid overhead irrigation.",
+        "low_rainfall": "Mulch, add organic matter to hold water, irrigate at critical growth stages and avoid water stress at flowering/fruit set; consider a lower-water crop if shortage persists.",
+        "high_temperature": "Mulch the basin, irrigate regularly, protect young plants and trunks from sun scorch, and avoid heavy pruning in hot spells.",
+        "high_humidity": "Prune for air flow, remove infected parts and avoid overhead irrigation."
+      }
+    },
+    "watermelon": {
+      "soil_preparation": "Sandy loam, well-drained; raised beds or ridges; compost in planting pits/rows.",
+      "nutrient_management": "Compost/vermicompost in the row; bio-fertilizers.",
+      "rotation_or_intercropping": "Rotate with non-cucurbit crops.",
+      "water_management": "Drip/furrow irrigation; avoid wetting foliage and over-watering near fruit maturity.",
+      "weed_management": "Straw mulch; hand weeding.",
+      "pest_disease_management": "Fruit fly: cue-lure traps, fruit bagging, remove damaged fruits. Powdery/downy mildew: spacing and airflow, rotation.",
+      "notes": "",
+      "fertilizer_guidance": {
+        "organic": [
+          "Compost / vermicompost placed in rows or planting pits",
+          "Neem cake",
+          "Azotobacter / PSB bio-fertilizers",
+          "Straw mulch"
+        ],
+        "conventional": [
+          "Urea, SSP/DAP and MOP",
+          "Avoid excess nitrogen - it favours vines over fruit; potassium supports fruit quality"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Wet soil rots fruits: use raised beds, straw mulch to keep fruits off wet soil, and keep drainage open. Fungal diseases rise in wet weather.",
+        "low_rainfall": "Mulch, add organic matter to hold water, irrigate at critical growth stages and avoid water stress at flowering/fruit set; consider a lower-water crop if shortage persists.",
+        "high_temperature": "Mulch, irrigate regularly, shade young plants and avoid water stress at fruiting.",
+        "high_humidity": "Mildews increase: avoid wetting foliage, keep spacing and use trellising for air flow where possible."
+      }
+    },
+    "muskmelon": {
+      "soil_preparation": "Well-drained, warm soil; ridges; compost in rows.",
+      "nutrient_management": "Compost/vermicompost; bio-fertilizers.",
+      "rotation_or_intercropping": "Rotate with non-cucurbit crops.",
+      "water_management": "Drip/furrow irrigation; avoid wetting foliage.",
+      "weed_management": "Straw mulch; hand weeding.",
+      "pest_disease_management": "Fruit fly: cue-lure traps and sanitation. Mildews: spacing, airflow and rotation.",
+      "notes": "",
+      "fertilizer_guidance": {
+        "organic": [
+          "Compost / vermicompost placed in rows or planting pits",
+          "Neem cake",
+          "Azotobacter / PSB bio-fertilizers",
+          "Straw mulch"
+        ],
+        "conventional": [
+          "Urea, SSP/DAP and MOP",
+          "Avoid excess nitrogen - it favours vines over fruit; potassium supports fruit quality"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Wet soil rots fruits: use raised beds, straw mulch to keep fruits off wet soil, and keep drainage open. Fungal diseases rise in wet weather.",
+        "low_rainfall": "Mulch, add organic matter to hold water, irrigate at critical growth stages and avoid water stress at flowering/fruit set; consider a lower-water crop if shortage persists.",
+        "high_temperature": "Mulch, irrigate regularly, shade young plants and avoid water stress at fruiting.",
+        "high_humidity": "Mildews increase: avoid wetting foliage, keep spacing and use trellising for air flow where possible."
+      }
+    },
+    "apple": {
+      "soil_preparation": "Prepare basins/pits with compost; slope and drainage management in hill orchards.",
+      "nutrient_management": "Compost/FYM, mulch and cover crops.",
+      "rotation_or_intercropping": "Cover crops/legume strips in the alleys.",
+      "water_management": "Basin/drip irrigation and mulch in dry periods.",
+      "weed_management": "Mulching; cover crop management.",
+      "pest_disease_management": "Orchard sanitation (collect and destroy fallen leaves/fruit); pruning for light and air; resistant varieties against scab; pheromone traps for moths; woolly aphid has natural enemies that can be conserved.",
+      "notes": "Hill/temperate crop.",
+      "fertilizer_guidance": {
+        "organic": [
+          "Compost / FYM in the tree basin",
+          "Vermicompost",
+          "Neem cake or other oil cakes",
+          "Azospirillum, PSB and mycorrhiza",
+          "Mulch of crop residues or leaves"
+        ],
+        "conventional": [
+          "Urea (nitrogen), SSP/DAP (phosphorus) and MOP (potassium), split over the growth stages",
+          "Micronutrients (zinc, boron, iron) only where deficiency symptoms or tests show a need"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Wet weather favours scab: collect and destroy fallen leaves, prune for air flow, use resistant varieties, keep basins drained and control soil erosion on slopes.",
+        "low_rainfall": "Mulch, add organic matter to hold water, irrigate at critical growth stages and avoid water stress at flowering/fruit set; consider a lower-water crop if shortage persists.",
+        "high_temperature": "Mulch the basin, irrigate regularly, protect young plants and trunks from sun scorch, and avoid heavy pruning in hot spells.",
+        "high_humidity": "Prune for air flow, remove infected parts and avoid overhead irrigation."
+      }
+    },
+    "orange": {
+      "soil_preparation": "Pit planting with compost; good drainage is essential.",
+      "nutrient_management": "Compost/FYM, mulch and bio-fertilizers.",
+      "rotation_or_intercropping": "Legume cover crop between rows.",
+      "water_management": "Drip/basin irrigation; keep water away from the trunk.",
+      "weed_management": "Mulching and basin weeding.",
+      "pest_disease_management": "Healthy certified planting material; prune and burn/compost diseased twigs; yellow sticky traps and neem products for psylla/leaf miner where permitted; avoid waterlogging (gummosis).",
+      "notes": "Citrus canker and greening are serious: follow local advisories.",
+      "fertilizer_guidance": {
+        "organic": [
+          "Compost / FYM in the tree basin",
+          "Vermicompost",
+          "Neem cake or other oil cakes",
+          "Azospirillum, PSB and mycorrhiza",
+          "Mulch of crop residues or leaves"
+        ],
+        "conventional": [
+          "Urea (nitrogen), SSP/DAP (phosphorus) and MOP (potassium), split over the growth stages",
+          "Micronutrients (zinc, boron, iron) only where deficiency symptoms or tests show a need"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Waterlogging promotes gummosis and root rot: keep drainage good, keep water away from the trunk, use raised basins and practise sanitation.",
+        "low_rainfall": "Mulch, add organic matter to hold water, irrigate at critical growth stages and avoid water stress at flowering/fruit set; consider a lower-water crop if shortage persists.",
+        "high_temperature": "Mulch the basin, irrigate regularly, protect young plants and trunks from sun scorch, and avoid heavy pruning in hot spells.",
+        "high_humidity": "Prune for air flow, remove infected parts and avoid overhead irrigation."
+      }
+    },
+    "papaya": {
+      "soil_preparation": "Raised beds/mounds - papaya does not tolerate waterlogging.",
+      "nutrient_management": "Compost/vermicompost and mulch; regular small additions.",
+      "rotation_or_intercropping": "Rotate with non-host crops; avoid replanting in the same spot.",
+      "water_management": "Light, frequent irrigation with good drainage.",
+      "weed_management": "Mulching; hand weeding.",
+      "pest_disease_management": "Aphid-spread viruses: use healthy seedlings, rogue infected plants early; mealybugs: conserve natural enemies, neem where permitted.",
+      "notes": "",
+      "fertilizer_guidance": {
+        "organic": [
+          "Compost / FYM in the tree basin",
+          "Vermicompost",
+          "Neem cake or other oil cakes",
+          "Azospirillum, PSB and mycorrhiza",
+          "Mulch of crop residues or leaves"
+        ],
+        "conventional": [
+          "Urea (nitrogen), SSP/DAP (phosphorus) and MOP (potassium), split over the growth stages",
+          "Micronutrients (zinc, boron, iron) only where deficiency symptoms or tests show a need"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Papaya is very sensitive to waterlogging - plants can die within days: plant on raised mounds and keep drainage channels open.",
+        "low_rainfall": "Mulch, add organic matter to hold water, irrigate at critical growth stages and avoid water stress at flowering/fruit set; consider a lower-water crop if shortage persists.",
+        "high_temperature": "Mulch the basin, irrigate regularly, protect young plants and trunks from sun scorch, and avoid heavy pruning in hot spells.",
+        "high_humidity": "Prune for air flow, remove infected parts and avoid overhead irrigation."
+      }
+    },
+    "coconut": {
+      "soil_preparation": "Planting pits with compost/FYM; good drainage.",
+      "nutrient_management": "Recycle coconut husk, leaves and compost around the palm basin; green manure/cover crops in inter-rows.",
+      "rotation_or_intercropping": "Intercrop in the inter-space with suitable crops.",
+      "water_management": "Basin or drip irrigation in dry months; husk mulching.",
+      "weed_management": "Basin mulching; cover crops.",
+      "pest_disease_management": "Rhinoceros beetle: pheromone traps and sanitation of breeding sites (decaying organic piles); red palm weevil: pheromone traps and avoid wounding the trunk; microbial agents such as Metarhizium where permitted.",
+      "notes": "Perennial plantation crop.",
+      "fertilizer_guidance": {
+        "organic": [
+          "Recycling of coconut husk, leaves and other palm waste around the basin",
+          "Compost / FYM",
+          "Green manure or cover crops in the inter-rows",
+          "Neem cake and bio-fertilizers"
+        ],
+        "conventional": [
+          "Urea, SSP and MOP (potassium is important for palms)",
+          "Magnesium or other micronutrients where deficiency is shown"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Coconut tolerates high rainfall, but low-lying fields need drainage. Mulch and organic recycling reduce nutrient loss; practise sanitation against bud rot in wet weather.",
+        "low_rainfall": "This is a high-water crop: if rainfall or irrigation is short, prioritise critical growth stages, mulch heavily, or consider a lower-water crop for this season.",
+        "high_temperature": "Irrigate in dry months, mulch the basin and protect young palms.",
+        "high_humidity": "Practise sanitation (remove diseased material) and keep the crown clean in wet, humid weather."
+      }
+    },
+    "cotton": {
+      "soil_preparation": "Deep tillage, good drainage; incorporate residues/compost.",
+      "nutrient_management": "Compost/FYM; Azotobacter and PSB; rotate with legumes.",
+      "rotation_or_intercropping": "Rotate with pulses/cereals; intercrop with legumes; use border/trap crops (e.g. marigold) as part of IPM.",
+      "water_management": "Avoid water stress at flowering and boll formation; avoid waterlogging.",
+      "weed_management": "Early inter-cultivation, mulching and intercropping.",
+      "pest_disease_management": "Pheromone traps, Trichogramma egg parasitoids, neem and Bt-based sprays where permitted; destroy crop residues to limit pink bollworm carry-over.",
+      "notes": "Certified organic production does not permit genetically modified seed.",
+      "fertilizer_guidance": {
+        "organic": [
+          "Compost / FYM",
+          "Azotobacter + PSB",
+          "Green manure or legume rotation",
+          "Neem cake"
+        ],
+        "conventional": [
+          "Urea (nitrogen) in splits",
+          "SSP/DAP (phosphorus) and MOP (potassium)",
+          "Micronutrients where deficiency is shown"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Waterlogging causes shedding and root problems: use drainage furrows or raised beds, delay fertilizer before heavy rain, and scout for boll rot and leaf diseases in wet weather.",
+        "low_rainfall": "Mulch, add organic matter to hold water, irrigate at critical growth stages and avoid water stress at flowering/fruit set; consider a lower-water crop if shortage persists.",
+        "high_temperature": "Avoid moisture stress at flowering and boll stage, mulch, and sow on time.",
+        "high_humidity": "Scout for leaf spots and boll rots; keep spacing for air flow."
+      }
+    },
+    "jute": {
+      "soil_preparation": "Fine, well-prepared seedbed in loamy soils.",
+      "nutrient_management": "Compost/FYM; rotate with rice or pulses.",
+      "rotation_or_intercropping": "Rotate with rice or pulses to improve soil.",
+      "water_management": "Needs regular moisture; manage retting water responsibly.",
+      "weed_management": "Early thinning and weeding.",
+      "pest_disease_management": "Hand-picking of caterpillars and neem products where permitted; healthy seed.",
+      "notes": "Retting in clean, slow water; avoid polluting water bodies.",
+      "fertilizer_guidance": {
+        "organic": [
+          "Compost / FYM",
+          "Green manure or rice-pulse rotation",
+          "Azotobacter / PSB"
+        ],
+        "conventional": [
+          "Urea (nitrogen)",
+          "SSP/DAP (phosphorus)",
+          "MOP (potassium)"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Jute benefits from rain more than most crops, but young seedlings suffer in waterlogging: drain excess water. Rain at harvest affects fibre quality, so plan harvesting and retting carefully.",
+        "low_rainfall": "This is a high-water crop: if rainfall or irrigation is short, prioritise critical growth stages, mulch heavily, or consider a lower-water crop for this season.",
+        "high_temperature": "Keep soil moist and time sowing with reliable moisture.",
+        "high_humidity": "High humidity suits jute; scout for stem and leaf diseases and keep fields weed-free."
+      }
+    },
+    "coffee": {
+      "soil_preparation": "Establish shade trees (legume shade trees are common) and plan soil conservation (terraces/contours on slopes).",
+      "nutrient_management": "Compost, coffee-pulp compost, leaf-litter mulch and bio-fertilizers.",
+      "rotation_or_intercropping": "Shade-tree and intercrop systems.",
+      "water_management": "Mulch to conserve moisture; irrigation practices follow local recommendations.",
+      "weed_management": "Mulching; slashing weeds rather than clean bare tillage on slopes.",
+      "pest_disease_management": "Shade and pruning management; manual removal of stem-borer-affected plants; sanitation (collect fallen berries against berry borer); resistant varieties for leaf rust.",
+      "notes": "Perennial plantation crop of humid hills; follow local board recommendations.",
+      "fertilizer_guidance": {
+        "organic": [
+          "Coffee-pulp compost and leaf-litter mulch",
+          "FYM / compost",
+          "Shade-tree leaf fall (legume shade trees add nitrogen)",
+          "Azospirillum and PSB"
+        ],
+        "conventional": [
+          "Urea, rock phosphate or SSP, and MOP",
+          "Agricultural lime only where the soil is acidic and a test shows a need"
+        ],
+        "note": "No doses are given: rates depend on a soil test, the crop stage and local (KVK / state agriculture university) recommendations. Combining organic and mineral sources (integrated nutrient management) is common practice."
+      },
+      "weather_condition_advice": {
+        "heavy_rainfall": "Coffee needs well-distributed rain, but long wet spells increase leaf rust and berry disease: manage shade and pruning for air flow, use contours/terraces and mulch against erosion, and practise sanitation.",
+        "low_rainfall": "This is a high-water crop: if rainfall or irrigation is short, prioritise critical growth stages, mulch heavily, or consider a lower-water crop for this season.",
+        "high_temperature": "Maintain shade trees and mulch; irrigate young plants during hot dry spells.",
+        "high_humidity": "Regulate shade and prune for air flow; practise sanitation against leaf rust and berry diseases."
+      }
+    }
+  },
+  "sources": [
+    {
+      "name": "FAO - Organic agriculture",
+      "where": "https://www.fao.org/organic-agriculture",
+      "use": "general principles of organic production"
+    },
+    {
+      "name": "National Centre of Organic and Natural Farming (NCONF), Govt. of India",
+      "where": "https://ncof.dacnet.nic.in",
+      "use": "organic inputs, bio-fertilizers, composting practices in India"
+    },
+    {
+      "name": "ICAR / Krishi Vigyan Kendras (KVK) and State Agricultural Universities",
+      "where": "https://icar.org.in",
+      "use": "crop- and region-specific package of practices"
+    },
+    {
+      "name": "NPOP - National Programme for Organic Production (APEDA)",
+      "where": "https://apeda.gov.in",
+      "use": "which inputs are permitted for certified organic production in India"
+    },
+    {
+      "name": "IFOAM - Organics International",
+      "where": "https://www.ifoam.bio",
+      "use": "principles of organic agriculture"
+    }
+  ]
+}

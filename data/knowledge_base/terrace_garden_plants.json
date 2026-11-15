@@ -1,0 +1,363 @@
+{
+ "_meta": {
+  "label": "TERRACE-GARDEN PLANTS - GENERAL-KNOWLEDGE ASSUMPTIONS",
+  "status": "Qualitative attributes (sun need, container size class, water need, usual sowing seasons, time to harvest, difficulty) written from general home-gardening knowledge for Indian conditions. They are configurable assumptions, NOT measured facts and NOT reviewed by an expert; local climate and variety change them.",
+  "sun": "full = needs most of the day in sun; partial = copes with part-day sun",
+  "container": "small < medium < large < very_large (qualitative size classes, no dimensions given)",
+  "seasons": "seasons in which sowing/starting usually works (kharif, rabi, zaid) or all_year"
+ },
+ "plants": [
+  {
+   "id": "spinach",
+   "category": "leafy",
+   "sun": "partial",
+   "container": "small",
+   "water": "medium",
+   "seasons": [
+    "rabi",
+    "kharif"
+   ],
+   "harvest": "quick",
+   "difficulty": "easy",
+   "emoji": "🥬"
+  },
+  {
+   "id": "coriander",
+   "category": "leafy",
+   "sun": "partial",
+   "container": "small",
+   "water": "medium",
+   "seasons": [
+    "rabi",
+    "kharif"
+   ],
+   "harvest": "quick",
+   "difficulty": "easy",
+   "emoji": "🌿"
+  },
+  {
+   "id": "fenugreek",
+   "category": "leafy",
+   "sun": "partial",
+   "container": "small",
+   "water": "medium",
+   "seasons": [
+    "rabi"
+   ],
+   "harvest": "quick",
+   "difficulty": "easy",
+   "emoji": "🌿"
+  },
+  {
+   "id": "amaranth",
+   "category": "leafy",
+   "sun": "full",
+   "container": "small",
+   "water": "medium",
+   "seasons": [
+    "zaid",
+    "kharif"
+   ],
+   "harvest": "quick",
+   "difficulty": "easy",
+   "emoji": "🥬"
+  },
+  {
+   "id": "mint",
+   "category": "herb",
+   "sun": "partial",
+   "container": "small",
+   "water": "high",
+   "seasons": [
+    "all_year"
+   ],
+   "harvest": "quick",
+   "difficulty": "easy",
+   "emoji": "🌿"
+  },
+  {
+   "id": "tulsi",
+   "category": "herb",
+   "sun": "full",
+   "container": "small",
+   "water": "medium",
+   "seasons": [
+    "all_year"
+   ],
+   "harvest": "medium",
+   "difficulty": "easy",
+   "emoji": "🌿"
+  },
+  {
+   "id": "curryleaf",
+   "category": "herb",
+   "sun": "full",
+   "container": "large",
+   "water": "medium",
+   "seasons": [
+    "all_year"
+   ],
+   "harvest": "long",
+   "difficulty": "medium",
+   "emoji": "🌿"
+  },
+  {
+   "id": "aloevera",
+   "category": "herb",
+   "sun": "full",
+   "container": "small",
+   "water": "low",
+   "seasons": [
+    "all_year"
+   ],
+   "harvest": "long",
+   "difficulty": "easy",
+   "emoji": "🌿"
+  },
+  {
+   "id": "tomato",
+   "category": "fruit_veg",
+   "sun": "full",
+   "container": "large",
+   "water": "high",
+   "seasons": [
+    "rabi",
+    "kharif"
+   ],
+   "harvest": "medium",
+   "difficulty": "medium",
+   "emoji": "🍅"
+  },
+  {
+   "id": "chilli",
+   "category": "fruit_veg",
+   "sun": "full",
+   "container": "medium",
+   "water": "medium",
+   "seasons": [
+    "kharif",
+    "rabi"
+   ],
+   "harvest": "medium",
+   "difficulty": "easy",
+   "emoji": "🌶️"
+  },
+  {
+   "id": "brinjal",
+   "category": "fruit_veg",
+   "sun": "full",
+   "container": "large",
+   "water": "medium",
+   "seasons": [
+    "kharif",
+    "rabi",
+    "zaid"
+   ],
+   "harvest": "medium",
+   "difficulty": "medium",
+   "emoji": "🍆"
+  },
+  {
+   "id": "okra",
+   "category": "fruit_veg",
+   "sun": "full",
+   "container": "large",
+   "water": "medium",
+   "seasons": [
+    "zaid",
+    "kharif"
+   ],
+   "harvest": "medium",
+   "difficulty": "easy",
+   "emoji": "🌱"
+  },
+  {
+   "id": "capsicum",
+   "category": "fruit_veg",
+   "sun": "full",
+   "container": "large",
+   "water": "high",
+   "seasons": [
+    "rabi"
+   ],
+   "harvest": "medium",
+   "difficulty": "hard",
+   "emoji": "🫑"
+  },
+  {
+   "id": "cucumber",
+   "category": "climber",
+   "sun": "full",
+   "container": "large",
+   "water": "high",
+   "seasons": [
+    "zaid",
+    "kharif"
+   ],
+   "harvest": "medium",
+   "difficulty": "medium",
+   "emoji": "🥒"
+  },
+  {
+   "id": "clusterbeans",
+   "category": "climber",
+   "sun": "full",
+   "container": "medium",
+   "water": "low",
+   "seasons": [
+    "kharif",
+    "zaid"
+   ],
+   "harvest": "medium",
+   "difficulty": "easy",
+   "emoji": "🫛"
+  },
+  {
+   "id": "ridgegourd",
+   "category": "climber",
+   "sun": "full",
+   "container": "large",
+   "water": "medium",
+   "seasons": [
+    "zaid",
+    "kharif"
+   ],
+   "harvest": "medium",
+   "difficulty": "medium",
+   "emoji": "🥒"
+  },
+  {
+   "id": "bottlegourd",
+   "category": "climber",
+   "sun": "full",
+   "container": "very_large",
+   "water": "high",
+   "seasons": [
+    "zaid",
+    "kharif"
+   ],
+   "harvest": "medium",
+   "difficulty": "medium",
+   "emoji": "🥒"
+  },
+  {
+   "id": "bittergourd",
+   "category": "climber",
+   "sun": "full",
+   "container": "large",
+   "water": "medium",
+   "seasons": [
+    "zaid",
+    "kharif"
+   ],
+   "harvest": "medium",
+   "difficulty": "medium",
+   "emoji": "🥒"
+  },
+  {
+   "id": "radish",
+   "category": "root",
+   "sun": "partial",
+   "container": "medium",
+   "water": "medium",
+   "seasons": [
+    "rabi"
+   ],
+   "harvest": "quick",
+   "difficulty": "easy",
+   "emoji": "🌱"
+  },
+  {
+   "id": "beetroot",
+   "category": "root",
+   "sun": "partial",
+   "container": "medium",
+   "water": "medium",
+   "seasons": [
+    "rabi"
+   ],
+   "harvest": "medium",
+   "difficulty": "easy",
+   "emoji": "🌱"
+  },
+  {
+   "id": "carrot",
+   "category": "root",
+   "sun": "partial",
+   "container": "large",
+   "water": "medium",
+   "seasons": [
+    "rabi"
+   ],
+   "harvest": "medium",
+   "difficulty": "medium",
+   "emoji": "🥕"
+  },
+  {
+   "id": "lemon",
+   "category": "fruit",
+   "sun": "full",
+   "container": "very_large",
+   "water": "medium",
+   "seasons": [
+    "all_year"
+   ],
+   "harvest": "long",
+   "difficulty": "medium",
+   "emoji": "🍋"
+  },
+  {
+   "id": "pomegranate",
+   "category": "fruit",
+   "sun": "full",
+   "container": "very_large",
+   "water": "low",
+   "seasons": [
+    "all_year"
+   ],
+   "harvest": "long",
+   "difficulty": "medium",
+   "emoji": "🔴"
+  },
+  {
+   "id": "papaya",
+   "category": "fruit",
+   "sun": "full",
+   "container": "very_large",
+   "water": "medium",
+   "seasons": [
+    "all_year"
+   ],
+   "harvest": "long",
+   "difficulty": "medium",
+   "emoji": "🍈"
+  },
+  {
+   "id": "marigold",
+   "category": "flower",
+   "sun": "full",
+   "container": "small",
+   "water": "medium",
+   "seasons": [
+    "kharif",
+    "rabi"
+   ],
+   "harvest": "quick",
+   "difficulty": "easy",
+   "emoji": "🌼"
+  },
+  {
+   "id": "jasmine",
+   "category": "flower",
+   "sun": "full",
+   "container": "large",
+   "water": "medium",
+   "seasons": [
+    "all_year"
+   ],
+   "harvest": "long",
+   "difficulty": "medium",
+   "emoji": "🌸"
+  }
+ ]
+}

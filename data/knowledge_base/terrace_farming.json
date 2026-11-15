@@ -1,0 +1,140 @@
+{
+  "_meta": {
+    "label": "QUALITATIVE TERRACE-FARMING GUIDE - NOT A DESIGN",
+    "status": "Written for this project from general soil- and water-conservation knowledge; not reviewed by an expert. It deliberately gives NO slope percentages, spacings, dimensions or costs: design depends on slope, soil, rainfall and local rules. Ask the local agriculture / soil-conservation officer (KVK, state agriculture department) before building or changing terraces.",
+    "crop_classes_note": "The three crop classes (data/knowledge_base/crop_traits.json -> slope_class) are configurable domain assumptions, not measured facts: many 'sensitive' crops are grown successfully on terraces in practice."
+  },
+  "intro": {
+    "what": "Terrace farming means shaping a sloping hillside into level or nearly level steps (terraces) so that crops can be grown on them. Each step holds soil and rainwater instead of letting them run downhill.",
+    "why": "On steep land, rain washes away the fertile top soil and the water runs off quickly. Terraces slow the water, let more of it soak into the soil, reduce soil loss, and make ploughing, sowing and irrigation easier."
+  },
+  "types": [
+    {
+      "name": "Bench terraces",
+      "what": "Steps cut into the hillside, each with a flat bed and a sloping or stone-supported side wall. Used on steeper land. They take the most work to build but give the best control of water and soil."
+    },
+    {
+      "name": "Contour bunds and ridges",
+      "what": "Low earth banks built across the slope at the same height (along the contour) that slow the running water and hold it behind them. Used on gentle to moderate slopes; quicker and cheaper than bench terraces."
+    },
+    {
+      "name": "Sowing along the contour and strip cropping",
+      "what": "Ploughing, sowing and planting in rows across the slope, with strips of grass or close-growing crops between the row-crop strips, so that rain water is slowed again and again."
+    },
+    {
+      "name": "Grass and shrubs on bunds and side walls",
+      "what": "Grasses, shrubs or fodder trees planted on the bunds and side walls hold them together with their roots and also give fodder or fuel."
+    },
+    {
+      "name": "Drains and safe outlets",
+      "what": "A safe path for the extra water to leave the field without cutting gullies: diversion drains above the field and grassed waterways at the sides, ending in a stable outlet such as a stream, pond or tank."
+    }
+  ],
+  "principles": [
+    "Plough, sow and build along the contour - never straight up and down the slope.",
+    "Keep the soil covered with mulch, cover crops or a standing crop so that rain does not wash it away.",
+    "Plan the water outlet before you build: every terrace needs a safe way for heavy rain to leave.",
+    "Protect the land above your terraces: do not leave it bare, burnt or overgrazed.",
+    "When levelling, set the top soil aside and put it back on the new bed; otherwise the bed will be infertile.",
+    "Keep the side walls and bunds covered with grass or stones and do not plough their edges.",
+    "Ask your local agriculture or soil-conservation officer for the design: a wrong design can cause collapse or gullies."
+  ],
+  "land_levels": {
+    "flat": "No terrace is needed. Still plough across any small slope and keep the soil covered.",
+    "gentle": "Contour bunds or ridges, ploughing along the contour and strip cropping are usually enough. Keep the soil covered during the rains.",
+    "steep_terraced": "Your terraces are your most valuable asset: repair walls and bunds before the rains, keep drains clear, keep grass or shrubs on the side walls, and avoid ploughing the edges.",
+    "steep": "Steep land without terraces loses soil quickly. Before growing row crops, build terraces - or at least contour bunds and drains - with local expert advice. Until then prefer permanent tree or plantation crops with ground cover, and never plough up and down the slope."
+  },
+  "crop_classes": {
+    "slope_tolerant": {
+      "label": "Tree and plantation crops (for example coffee, apple, orange, mango)",
+      "text": "Plant along the contour or on separate planting platforms (basins) across the slope. Keep ground cover or mulch under the trees and leave natural drainage lines under grass."
+    },
+    "terrace_friendly": {
+      "label": "Crops that suit terraced beds (for example rice, banana, grapes, pomegranate, pigeon pea, kidney beans, papaya, coconut)",
+      "text": "Grow them on the level bed of the terrace. Keep the bunds strong and the water outlets clear. On paddy terraces, control the water from one terrace to the next so that no bund breaks."
+    },
+    "slope_sensitive": {
+      "label": "Annual row crops that lose much soil on slopes (for example maize, cotton, pulses, melons, jute, lentil)",
+      "text": "Grow them only on level terrace beds or gentle slopes. Sow along the contour, leave crop residue as mulch, and keep strips of grass or close-growing crops between the rows on slopes."
+    }
+  },
+  "seasonal": {
+    "before_rains": [
+      "Repair broken walls, bunds and side walls.",
+      "Clear drains, outlets and waterways of silt and weeds.",
+      "Keep compost, mulch or a cover crop ready for the beds."
+    ],
+    "heavy_rain": [
+      "Check the bunds and drains during and after heavy rain, and open blocked drains at once.",
+      "Do not plough wet soil on slopes.",
+      "Watch for cracks, slumping soil or new gullies and repair them early; keep people and animals away from the foot of weak walls."
+    ],
+    "after_rains": [
+      "Repair the damage while the soil is still moist.",
+      "Sow a cover crop or a post-rainy-season crop on the bed.",
+      "Cut grass from the bunds for fodder or mulch but leave the roots in place."
+    ],
+    "dry_season": [
+      "Mulch the beds to hold moisture.",
+      "Do not burn crop residue on slopes.",
+      "Collect extra rain water in ponds or pits where local rules allow, and use it for the dry months."
+    ]
+  },
+  "organic": [
+    "Mulch with crop residue, leaves or grass cuttings: it is the cheapest protection against rain splash.",
+    "Grow green manure or legume cover crops on the bed and then work them into the soil.",
+    "Put well-decomposed compost or manure on the level bed, and cover it with mulch so that rain does not wash it away.",
+    "Plant legume shrubs or fodder grasses on the bunds and side walls: they hold the soil and give fodder.",
+    "Never put fresh manure on a slope: it washes into streams."
+  ],
+  "mistakes": [
+    "Ploughing straight up and down the slope.",
+    "Building terraces without a safe outlet for extra rain water.",
+    "Burying the top soil under poor soil when levelling.",
+    "Leaving the side walls bare.",
+    "Growing row crops on steep land with no terraces."
+  ],
+  "advantages": [
+    "Less soil and nutrient loss.",
+    "More rain water soaks in, which helps the crop in dry spells.",
+    "Easier ploughing, sowing and irrigation on level beds.",
+    "Makes hill land usable for more crops.",
+    "Can reduce floods and silt downstream."
+  ],
+  "limitations": [
+    "Building and repairing terraces needs much labour or money.",
+    "A poor design can cause collapse or gullies.",
+    "Small beds can limit the use of machines.",
+    "Walls and drains need repair every year.",
+    "Not every slope or soil is suitable: get local expert advice."
+  ],
+  "disclaimer": "General guidance only. Terrace design depends on slope, soil, rainfall and local rules; ask your local agriculture or soil-conservation officer before building or changing terraces.",
+  "sources": [
+    {
+      "name": "FAO - Organic agriculture",
+      "where": "https://www.fao.org/organic-agriculture",
+      "use": "general principles of organic production"
+    },
+    {
+      "name": "National Centre of Organic and Natural Farming (NCONF), Govt. of India",
+      "where": "https://ncof.dacnet.nic.in",
+      "use": "organic inputs, bio-fertilizers, composting practices in India"
+    },
+    {
+      "name": "ICAR / Krishi Vigyan Kendras (KVK) and State Agricultural Universities",
+      "where": "https://icar.org.in",
+      "use": "crop- and region-specific package of practices"
+    },
+    {
+      "name": "NPOP - National Programme for Organic Production (APEDA)",
+      "where": "https://apeda.gov.in",
+      "use": "which inputs are permitted for certified organic production in India"
+    },
+    {
+      "name": "IFOAM - Organics International",
+      "where": "https://www.ifoam.bio",
+      "use": "principles of organic agriculture"
+    }
+  ]
+}

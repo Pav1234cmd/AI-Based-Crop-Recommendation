@@ -1,0 +1,184 @@
+{
+  "_meta": {
+    "label": "QUALITATIVE KNOWLEDGE BASE - NOT A PRESCRIPTION",
+    "status": "Written for this project from general agronomic knowledge. NOT yet reviewed by an agronomist. The organisations listed under 'sources' are general references for the topics; content was not copied from them and no page-level citation is claimed. Verify with local extension (KVK / state agriculture university) before use.",
+    "no_quantities": "By design this file gives no application rates, ratios or dosages. Rates depend on soil tests, crop, region and the specific product label."
+  },
+  "methods": {
+    "compost": {
+      "title": "Compost",
+      "materials": [
+        "Crop residues and farm waste (dry/brown material)",
+        "Green leaves, weeds (before seed set), kitchen/farm green waste",
+        "Animal dung (cattle) as a starter",
+        "Water; a little soil or old compost as inoculum"
+      ],
+      "preparation": [
+        "Choose a shaded, well-drained spot (pit, heap or bin).",
+        "Layer dry material and green material with dung, keeping the mix moist like a squeezed sponge.",
+        "Turn or aerate periodically so it does not become foul-smelling.",
+        "Let it mature until it is dark, crumbly and earthy-smelling; the original materials should no longer be recognisable."
+      ],
+      "general_use": "Applied to the soil before sowing/planting as a soil conditioner and slow nutrient source; improves soil organic matter and water-holding capacity.",
+      "precautions": [
+        "Do not apply fresh or half-decomposed material - it can lock up nitrogen, carry pathogens and weed seeds.",
+        "Avoid diseased plant material and persistent weed seeds in the pile.",
+        "Keep heaps away from wells and water bodies to prevent run-off."
+      ],
+      "advantages": [
+        "Uses farm waste",
+        "Improves soil structure and organic matter",
+        "Low cash cost"
+      ],
+      "limitations": [
+        "Slow, bulky; nutrient content varies and is usually modest",
+        "Needs labour, space and time",
+        "Quality depends on the materials and management"
+      ]
+    },
+    "vermicompost": {
+      "title": "Vermicompost",
+      "materials": [
+        "Epigeic composting earthworms (e.g. Eisenia fetida / Eudrilus eugeniae)",
+        "Partly pre-decomposed cattle dung and crop/kitchen residues",
+        "Shaded bed, tank or pit with drainage; moisture"
+      ],
+      "preparation": [
+        "Pre-decompose the feed material for a short period so it is not hot when worms are added.",
+        "Prepare a shaded bed and add a bedding layer, then the feed and the worms.",
+        "Keep the bed moist (not waterlogged), shaded and protected from ants, birds and extreme heat.",
+        "Harvest the dark, granular castings once the feed has been converted; separate the worms for reuse."
+      ],
+      "general_use": "Mixed into soil or planting pits/nursery mixes as a nutrient-rich soil conditioner; also used in potting media.",
+      "precautions": [
+        "Avoid fresh dung, salty, oily, spicy, or chemically treated waste - it can harm worms.",
+        "Protect the bed from waterlogging, direct sun and predators.",
+        "Use only worm species suited to composting, not soil-dwelling field species."
+      ],
+      "advantages": [
+        "Fine, easy-to-handle product",
+        "Good for nurseries, pots and high-value crops",
+        "Faster than ordinary compost in suitable conditions"
+      ],
+      "limitations": [
+        "Needs steady moisture, shade and temperature management",
+        "Small-scale production per bed",
+        "Not suitable if feed supply is unreliable"
+      ]
+    },
+    "green_manure": {
+      "title": "Green manure",
+      "materials": [
+        "Fast-growing, preferably leguminous crops such as sunhemp (Crotalaria juncea), dhaincha (Sesbania), cowpea or cluster bean",
+        "Seed; moisture or irrigation at establishment"
+      ],
+      "preparation": [
+        "Sow the green-manure crop in the off-season or before the main crop.",
+        "Let it grow until it is leafy and before it becomes woody (commonly around early flowering).",
+        "Cut and incorporate it into moist soil, then allow time for it to decompose before sowing the main crop."
+      ],
+      "general_use": "Adds organic matter; leguminous species also add biologically fixed nitrogen to the following crop; helps suppress weeds and protect soil.",
+      "precautions": [
+        "Do not sow the main crop immediately - decomposition can temporarily tie up nutrients and harm seedlings.",
+        "Needs enough moisture to establish and decompose; not suited to completely dry situations.",
+        "Check that the gap in the cropping calendar allows for it."
+      ],
+      "advantages": [
+        "Cheap on-farm source of organic matter and (with legumes) nitrogen",
+        "Improves soil structure and weed control"
+      ],
+      "limitations": [
+        "Uses land and water for a period without a cash crop (unless fitted into a fallow)",
+        "Benefits depend on biomass produced and soil moisture"
+      ]
+    },
+    "bio_fertilizers": {
+      "title": "Bio-fertilizers (microbial inoculants)",
+      "materials": [
+        "Rhizobium - for legumes",
+        "Azotobacter / Azospirillum - for cereals, vegetables, cotton and others",
+        "Phosphate-solubilising bacteria (PSB)",
+        "Mycorrhizal fungi (e.g. VAM) - for many crops and orchard plants",
+        "Azolla and blue-green algae - for flooded rice"
+      ],
+      "preparation": [
+        "Buy a quality-checked, in-date product from a reliable source (carrier-based or liquid).",
+        "Follow the label for seed treatment, seedling-root dip or soil application; mix with a sticking agent such as jaggery solution where the label says so."
+      ],
+      "general_use": "Used with compost/manure to support nitrogen supply and phosphorus availability by living microorganisms; match the culture to the crop.",
+      "precautions": [
+        "Check expiry date and storage conditions (keep cool and shaded).",
+        "Do not mix with chemical fungicides, strong chemicals or expose to direct sun.",
+        "The organism must suit the crop (e.g. Rhizobium is crop-group specific).",
+        "Follow the product label - dosages differ between products and are not given here."
+      ],
+      "advantages": [
+        "Low-cost, low-input",
+        "Support nutrient cycling and reduce reliance on purchased fertiliser"
+      ],
+      "limitations": [
+        "Results vary with soil, moisture, temperature and strain quality",
+        "Not a complete substitute for organic matter and balanced nutrition",
+        "Short shelf life"
+      ]
+    },
+    "organic_amendments": {
+      "title": "Organic soil amendments",
+      "materials": [
+        "Farmyard manure (FYM) - well decomposed",
+        "Oil cakes (e.g. neem cake, groundnut cake)",
+        "Mulch of crop residues, straw or leaves",
+        "Naturally occurring minerals where a soil test shows a need and the organic standard allows them - e.g. agricultural lime, gypsum, rock phosphate",
+        "Wood ash (in small, cautious amounts - it is alkaline)"
+      ],
+      "preparation": [
+        "Use well-decomposed manure; keep heaps covered to limit nutrient loss.",
+        "Oil cakes are applied as a soil input and should be ground/spread evenly as per product guidance.",
+        "Base the use of lime, gypsum or rock phosphate on a soil test, not on guesswork."
+      ],
+      "general_use": "Used to build organic matter, supply slow-release nutrients, correct acidity (lime) or sodicity (gypsum) when a soil test justifies it.",
+      "precautions": [
+        "Fresh manure can burn plants and carry pathogens.",
+        "If certifying as organic, confirm each input is permitted under NPOP / PGS-India or the relevant standard.",
+        "Over-use of any amendment, including ash and lime, can shift pH and nutrient balance.",
+        "Quantities are not given here: they depend on soil tests and local recommendations."
+      ],
+      "advantages": [
+        "Locally available",
+        "Feed soil life and improve structure"
+      ],
+      "limitations": [
+        "Nutrient content is variable and relatively low",
+        "Bulky to transport and apply",
+        "Slower acting than mineral fertiliser"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "name": "FAO - Organic agriculture",
+      "where": "https://www.fao.org/organic-agriculture",
+      "use": "general principles of organic production"
+    },
+    {
+      "name": "National Centre of Organic and Natural Farming (NCONF), Govt. of India",
+      "where": "https://ncof.dacnet.nic.in",
+      "use": "organic inputs, bio-fertilizers, composting practices in India"
+    },
+    {
+      "name": "ICAR / Krishi Vigyan Kendras (KVK) and State Agricultural Universities",
+      "where": "https://icar.org.in",
+      "use": "crop- and region-specific package of practices"
+    },
+    {
+      "name": "NPOP - National Programme for Organic Production (APEDA)",
+      "where": "https://apeda.gov.in",
+      "use": "which inputs are permitted for certified organic production in India"
+    },
+    {
+      "name": "IFOAM - Organics International",
+      "where": "https://www.ifoam.bio",
+      "use": "principles of organic agriculture"
+    }
+  ]
+}

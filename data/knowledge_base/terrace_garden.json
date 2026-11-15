@@ -1,0 +1,135 @@
+{
+  "_meta": {
+    "label": "QUALITATIVE TERRACE-GARDEN (ROOF / BALCONY) GUIDE - NOT AN ENGINEERING DESIGN",
+    "status": "Written for this project from general home-gardening knowledge; not reviewed by an expert. It deliberately gives NO weights, container dimensions, soil ratios, doses or spacings: they depend on the roof, the plant and the product. Ask a qualified engineer about roof strength and waterproofing, and the local horticulture department or university for plants and methods."
+  },
+  "intro": {
+    "what": "Terrace gardening means growing plants in containers or small raised beds on the roof, terrace or balcony of a building. You can grow leafy greens, vegetables, herbs, flowers and even a few fruit plants in a small space.",
+    "why": "It gives fresh home-grown food and flowers, uses space that is otherwise empty, lets you control what goes on your plants, and is a pleasant hobby. Success depends on sunlight, water, safe weight and regular care."
+  },
+  "difference": "Terrace gardening (roof and balcony gardens) is different from terrace farming (steps cut into hillsides to grow field crops). This screen is about roofs and balconies.",
+  "safety": [
+    "Safety first: wet soil, water and containers are heavy. If you are not sure that your roof can carry the load, ask a qualified engineer before you start.",
+    "Spread the weight: use many light containers instead of a few very heavy ones, and place the heavy ones where an engineer advises, usually near walls or pillars.",
+    "Protect the roof: check that it is waterproof and repair cracks before placing containers.",
+    "Keep the roof drain clear: never let soil, leaves or containers block the water outlets.",
+    "Lift containers off the floor on stands or bricks so that water can flow away and the roof does not stay wet.",
+    "Make the edge safe: keep a strong parapet or railing, tie down tall pots against strong wind, and keep children away from the edges."
+  ],
+  "containers": [
+    "Almost anything can be a container - pots, grow bags, crates, drums, buckets or tubs - if it has holes at the bottom for extra water to flow out.",
+    "Match the size to the plant: leafy greens and herbs grow in small containers; chillies, root crops and beans need medium ones; tomatoes, brinjal and gourds need large ones; fruit plants need the biggest.",
+    "Grow bags are light and cheap and suit a roof where weight matters.",
+    "Light-coloured containers stay cooler in hot sun than dark ones.",
+    "Raised beds need a waterproof lining and a drainage layer so that water does not damage the roof.",
+    "Climbers (cucumber, beans, gourds) need a trellis, net or string to climb on."
+  ],
+  "medium": [
+    "Do not fill containers with heavy garden soil alone: it packs down and drains badly.",
+    "Use a light, loose mix of soil, well-decomposed compost and a material that holds water but stays light, such as coco peat or leaf mould.",
+    "Fill containers to a little below the rim so that water does not overflow when you water.",
+    "Refresh the top of the mix with compost every season and replace tired mix between crops."
+  ],
+  "watering": [
+    "Check the soil with your finger: water when the top feels dry, not by fixed habit.",
+    "Water in the early morning or in the evening, slowly, until a little comes out of the bottom.",
+    "Mulch the top with dry leaves, straw or coconut husk to keep the moisture in.",
+    "Roofs are hot and windy, so containers dry out faster than ground soil, especially in summer.",
+    "For holidays use a simple drip kit or a bottle with a small hole as a slow dripper; never leave plants standing in water."
+  ],
+  "feeding": [
+    "Feed with organic matter: well-decomposed compost, vermicompost and leaf mould.",
+    "Many gardeners also use liquid manures made by fermenting cow dung, leaves or kitchen waste; use only well-fermented, diluted liquids.",
+    "Fruiting plants (tomato, chilli, brinjal) need regular feeding while they flower and fruit.",
+    "Add compost little and often rather than a lot at once.",
+    "Kitchen waste can be composted in a covered bin; keep it covered so that it does not attract pests."
+  ],
+  "pests": [
+    "Look at your plants every few days: early notice makes control easy.",
+    "Pick off pests by hand and remove sick leaves.",
+    "Wash small soft insects off with a strong spray of water.",
+    "A neem-based spray, used as directed on the product, is a common organic option.",
+    "Yellow sticky traps catch small flying insects.",
+    "Healthy soil, enough sun, good air flow between plants and changing what you grow in a container prevent most problems."
+  ],
+  "seasonal": {
+    "summer": [
+      "Give more water, and use a shade net or cloth during the hottest hours.",
+      "Mulch the containers and move small pots out of the hot sun.",
+      "Grow heat-loving plants such as okra, amaranth, gourds and cucumber."
+    ],
+    "monsoon": [
+      "Make sure water can drain; never let containers stand in water.",
+      "Watch for fungus and snails in damp weather and remove affected leaves.",
+      "Protect small plants from heavy rain and strong wind."
+    ],
+    "winter": [
+      "Cool-season plants such as spinach, coriander, fenugreek, radish and beetroot grow well.",
+      "Water less often because the soil dries more slowly.",
+      "Start seedlings early for the cool-season crops."
+    ]
+  },
+  "category_tips": {
+    "leafy": "Leafy greens grow fast in small containers; sow a little every few weeks and cut the outer leaves.",
+    "fruit_veg": "Fruiting vegetables need full sun, big containers, regular water and regular feeding; support tall plants with sticks.",
+    "climber": "Climbers need a strong support and plenty of sun; train the vines upward to save space.",
+    "root": "Root crops need a loose, deep mix without stones; thin the seedlings so the roots have room.",
+    "herb": "Herbs are easy and useful: pinch the tips often to get more leaves.",
+    "flower": "Flowers attract helpful insects; remove faded flowers to get more.",
+    "fruit": "Fruit plants need the largest containers, patience and a strong roof; place them where an engineer advises."
+  },
+  "start_steps": [
+    "Check that the roof is safe and waterproof.",
+    "Find the sunniest place and see how much sun it really gets.",
+    "Start with a few easy plants in small or medium containers.",
+    "Use containers with drainage holes and a light growing mix with compost.",
+    "Water when the soil is dry and feed with compost.",
+    "Look at the plants every few days and remove pests early."
+  ],
+  "mistakes": [
+    "Making the roof too heavy.",
+    "Containers without drainage holes.",
+    "Watering too much or too little.",
+    "Putting sun-loving plants in the shade.",
+    "Using a tiny container for a big plant.",
+    "Planting too many plants too close together.",
+    "Filling containers with heavy garden soil only."
+  ],
+  "advantages": [
+    "Fresh vegetables, herbs and flowers close to the kitchen.",
+    "Uses space that is otherwise empty.",
+    "You know exactly what goes on your plants.",
+    "Green plants can make the roof area more pleasant.",
+    "A relaxing hobby that children and elders can share."
+  ],
+  "limitations": [
+    "Roof load and waterproofing must be checked.",
+    "Containers dry out fast and need regular watering.",
+    "Space limits the number and size of plants.",
+    "Hot sun and strong wind are hard on plants.",
+    "Harvests are usually smaller than from a field."
+  ],
+  "disclaimer": "General guidance only. Ask a qualified engineer about the roof's strength and waterproofing, and your local horticulture department or horticulture university for plants and methods that suit your area.",
+  "sources": [
+    {
+      "name": "ICAR - Indian Institute of Horticultural Research (IIHR), Bengaluru",
+      "where": "https://iihr.res.in",
+      "use": "horticulture and home-garden practices"
+    },
+    {
+      "name": "FAO - urban and peri-urban horticulture (general)",
+      "where": "https://www.fao.org",
+      "use": "principles of growing food in cities"
+    },
+    {
+      "name": "State horticulture department and horticulture university",
+      "where": "your state's official website",
+      "use": "plants and methods that suit your area"
+    },
+    {
+      "name": "Krishi Vigyan Kendra (KVK) / ICAR",
+      "where": "https://icar.org.in",
+      "use": "local advice and training"
+    }
+  ]
+}

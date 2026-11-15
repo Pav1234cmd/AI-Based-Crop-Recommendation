@@ -1,0 +1,44 @@
+{
+  "n_crops": 22,
+  "mean_share_in_possible_range": {
+    "temperature_c": 0.985909090909091,
+    "annual_rainfall_mm": 0.9295454545454546,
+    "ph": 0.9586363636363636
+  },
+  "mean_share_in_optimal_range": {
+    "temperature_c": 0.8181818181818182,
+    "annual_rainfall_mm": 0.6177272727272728,
+    "ph": 0.6649999999999999
+  },
+  "rainfall_reading": "dataset rainfall x 12 compared with FAO ANNUAL rainfall (monthly-scale hypothesis)",
+  "rainfall_read_as_annual_share_in_possible": 0.0,
+  "largest_gaps": {
+    "possible_range_lt_0.9": {
+      "mothbeans": {
+        "ph": 0.44
+      },
+      "mungbean": {
+        "annual_rainfall_mm": 0.8
+      },
+      "blackgram": {
+        "ph": 0.8
+      },
+      "pomegranate": {
+        "ph": 0.85
+      },
+      "grapes": {
+        "temperature_c": 0.82
+      },
+      "muskmelon": {
+        "annual_rainfall_mm": 0.0
+      },
+      "orange": {
+        "temperature_c": 0.87
+      },
+      "papaya": {
+        "annual_rainfall_mm": 0.74
+      }
+    }
+  },
+  "caveat": "FAO EcoCrop values are expert opinion; disagreement can come from either side (dataset or reference)."
+}

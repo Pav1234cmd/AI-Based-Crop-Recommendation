@@ -1,0 +1,80 @@
+# =====================================================================================================
+# Farmer-specific ranking configuration
+# -----------------------------------------------------------------------------------------------------
+# EVERYTHING in this file is a *configurable domain assumption*. None of these numbers was learned from
+# data or taken from a scientific reference, and none is "scientifically optimal" or universal.
+# Change them to match local agronomic advice. The ranking score is a transparent weighted average of
+# component scores in [0, 1]. It is NOT a probability and is never mixed into the ML model.
+# =====================================================================================================
+
+# Relative importance of each component (normalised to sum to 1 at runtime, so only ratios matter).
+weights:
+  ml_suitability: 0.50   # Rationale: the data-driven soil/climate suitability should dominate.
+  water:          0.20   # Rationale: water availability is often the binding constraint for a farm.
+  season:         0.15   # Rationale: sowing in the wrong season is costly, but regional calendars vary.
+  preference:     0.10   # Rationale: respect the farmer's own wishes without overriding agronomy.
+  land:           0.05   # Rationale: land size matters least for a seasonal crop; mainly affects long-duration crops.
+  slope:          0.10   # Rationale: on sloping land erosion risk can decide whether a crop is sensible; on flat land every crop scores 1.0 so it changes nothing.
+
+# How the ML component is taken from the model:
+#   raw              = the calibrated model probability itself
+#   relative_to_best = probability divided by the highest probability among the candidates
+ml_score_mode: raw
+
+water:
+  levels: [low, medium, high]            # ordering used for both the crop's need and the farmer's supply
+  # score by shortfall = (crop need level) - (farmer water level), clipped at 0. Surplus water is not penalised here.
+  shortfall_scores:
+    0: 1.0      # supply meets the crop's need
+    1: 0.5      # one level short (e.g. medium supply for a high-need crop)
+    2: 0.0      # two levels short (e.g. low supply for a high-need crop)
+
+season:
+  primary: 1.0        # crop's usual season in India (data/knowledge_base/crop_traits.json)
+  secondary: 0.5      # crop is also grown in this season in some regions / with irrigation
+  not_suited: 0.0
+  perennial: 1.0      # perennial/plantation crops: a single season does not apply, so no penalty
+
+preference:
+  preferred_crop: 1.0
+  preferred_category: 0.5               # crop belongs to a crop type the farmer prefers (cereal, pulse, ...)
+  not_preferred: 0.0
+  neutral_when_no_preference: 0.5       # if the farmer states no preference, every crop gets this (no effect on order)
+
+slope:                                # terrace-farming support (configurable domain assumptions; see data/knowledge_base/terrace_farming.json)
+  levels: [flat, gentle, steep_terraced, steep]
+  scores:                             # crop class (crop_traits.json -> slope_class) x land type
+    slope_tolerant:   {flat: 1.0, gentle: 1.0, steep_terraced: 1.0, steep: 0.8}   # tree / plantation crops with permanent cover
+    terrace_friendly: {flat: 1.0, gentle: 1.0, steep_terraced: 0.9, steep: 0.4}   # crops that suit level terrace beds (paddy, banana, ...)
+    slope_sensitive:  {flat: 1.0, gentle: 0.7, steep_terraced: 0.6, steep: 0.2}   # annual row crops that lose much soil on slopes
+
+land:
+  marginal_max_hectares: 1.0            # Agricultural Census convention: marginal holding < 1 ha
+  perennial_on_marginal: 0.5            # a multi-year crop would occupy a large share of a very small holding
+  default: 1.0
+
+# =====================================================================================================
+# FAO-style suitability engine and the SIMPLE-screen combination (all configurable domain assumptions)
+# =====================================================================================================
+suitability:
+  irrigation_rain_compensation:   # share of a rainfall DEFICIT that the farmer's water supply is assumed to make up
+    low: 0.0                      # rain only
+    medium: 0.5                   # some irrigation
+    high: 1.0                     # plenty of water
+  best_month_tolerance: 0.05      # sowing months within this of the best score are all reported as "best"
+
+combined:                         # how the two independent methods are merged on the SIMPLE screen
+  ml: 0.5                         # weight of the machine-learning probability
+  fao: 0.5                        # weight of the FAO-style suitability score
+  veto_below: 0.1                 # if FAO suitability is below this the crop is penalised ...
+  veto_factor: 0.5                # ... by multiplying its combined score with this
+  agreement:
+    ml_top_n: 5                   # "ML supports a crop" = it is within the model's top N of 22
+    fao_good: 0.6                 # "FAO supports a crop" = suitability at least this
+  verdict:                        # wording of the verdict for a crop the farmer asked about
+    good_fao: 0.6
+    good_ml_rank: 5
+    possible_fao: 0.3
+    possible_ml_rank: 10
+    good_ml_rank_without_fao: 3
+    possible_ml_rank_without_fao: 8

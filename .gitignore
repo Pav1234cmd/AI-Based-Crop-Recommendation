@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+# Model binaries are reproducible: run  python -m src.train_models
+models/trained_models/*.joblib
+tests/js/node_modules/

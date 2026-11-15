@@ -1,0 +1,610 @@
+{
+  "_meta": {
+    "label": "INDEPENDENT REFERENCE RANGES (FAO EcoCrop) - used only to cross-check, never to train",
+    "source": "FAO ECOCROP database via the R package Recocrop (cropmodels/Recocrop, inst/parameters/ecocrop.rds, 1710 taxa)",
+    "caveats": [
+      "Recocrop's documentation states: 'These parameters are expert opinion and not necessarily optimal.'",
+      "Temperatures are average growing temperatures (deg C); rainfall is ANNUAL total (mm); pH is soil pH in water.",
+      "One EcoCrop entry per crop was chosen (see mapping_note); other varieties/species of the same crop have different ranges.",
+      "Ranges: abs_min..abs_max = survivable/possible; opt_min..opt_max = optimal.",
+      "growing_days = length of the growing cycle (GMIN..GMAX) from EcoCrop; perennial crops list very long cycles."
+    ],
+    "licence_note": "EcoCrop is FAO data; the Recocrop package is GPL (>= 3). Confirm reuse terms before publishing."
+  },
+  "crops": {
+    "rice": {
+      "ecocrop_name": "Rice, paddy (Indica)",
+      "scientific_name": "Oryza sativa L. s. indica",
+      "mapping_note": "indica paddy rice (NAME 'Rice, paddy (Indica)')",
+      "growing_days": {
+        "min": 80.0,
+        "max": 200.0
+      },
+      "temperature_c": {
+        "abs_min": 16.0,
+        "opt_min": 25.0,
+        "opt_max": 35.0,
+        "abs_max": 38.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 1000.0,
+        "opt_min": 1500.0,
+        "opt_max": 2000.0,
+        "abs_max": 4000.0
+      },
+      "ph": {
+        "abs_min": 3.5,
+        "opt_min": 5.0,
+        "opt_max": 8.0,
+        "abs_max": 9.0
+      }
+    },
+    "maize": {
+      "ecocrop_name": "Maize",
+      "scientific_name": "Zea mays L. s. mays",
+      "mapping_note": "maize",
+      "growing_days": {
+        "min": 65.0,
+        "max": 365.0
+      },
+      "temperature_c": {
+        "abs_min": 10.0,
+        "opt_min": 18.0,
+        "opt_max": 33.0,
+        "abs_max": 47.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 400.0,
+        "opt_min": 600.0,
+        "opt_max": 1200.0,
+        "abs_max": 1800.0
+      },
+      "ph": {
+        "abs_min": 4.5,
+        "opt_min": 5.0,
+        "opt_max": 7.0,
+        "abs_max": 8.5
+      }
+    },
+    "chickpea": {
+      "ecocrop_name": "Chick pea",
+      "scientific_name": "Cicer arietinum L.",
+      "mapping_note": "chickpea",
+      "growing_days": {
+        "min": 90.0,
+        "max": 180.0
+      },
+      "temperature_c": {
+        "abs_min": 7.0,
+        "opt_min": 15.0,
+        "opt_max": 29.0,
+        "abs_max": 35.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 300.0,
+        "opt_min": 600.0,
+        "opt_max": 1000.0,
+        "abs_max": 1800.0
+      },
+      "ph": {
+        "abs_min": 4.7,
+        "opt_min": 6.0,
+        "opt_max": 8.5,
+        "abs_max": 9.5
+      }
+    },
+    "kidneybeans": {
+      "ecocrop_name": "Bean, Common",
+      "scientific_name": "Phaseolus vulgaris L.",
+      "mapping_note": "common bean",
+      "growing_days": {
+        "min": 50.0,
+        "max": 270.0
+      },
+      "temperature_c": {
+        "abs_min": 7.0,
+        "opt_min": 16.0,
+        "opt_max": 25.0,
+        "abs_max": 32.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 300.0,
+        "opt_min": 500.0,
+        "opt_max": 2000.0,
+        "abs_max": 4300.0
+      },
+      "ph": {
+        "abs_min": 4.0,
+        "opt_min": 5.5,
+        "opt_max": 7.5,
+        "abs_max": 9.0
+      }
+    },
+    "pigeonpeas": {
+      "ecocrop_name": "Pigeon Pea",
+      "scientific_name": "Cajanus cajan (L.) Mill ssp",
+      "mapping_note": "pigeon pea",
+      "growing_days": {
+        "min": 90.0,
+        "max": 365.0
+      },
+      "temperature_c": {
+        "abs_min": 10.0,
+        "opt_min": 18.0,
+        "opt_max": 38.0,
+        "abs_max": 45.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 400.0,
+        "opt_min": 600.0,
+        "opt_max": 1500.0,
+        "abs_max": 4000.0
+      },
+      "ph": {
+        "abs_min": 4.5,
+        "opt_min": 5.0,
+        "opt_max": 7.0,
+        "abs_max": 8.4
+      }
+    },
+    "mothbeans": {
+      "ecocrop_name": "Moth bean",
+      "scientific_name": "Vigna aconitifolia (Jacq.)",
+      "mapping_note": "moth bean",
+      "growing_days": {
+        "min": 60.0,
+        "max": 90.0
+      },
+      "temperature_c": {
+        "abs_min": 13.0,
+        "opt_min": 24.0,
+        "opt_max": 32.0,
+        "abs_max": 45.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 400.0,
+        "opt_min": 750.0,
+        "opt_max": 1000.0,
+        "abs_max": 2500.0
+      },
+      "ph": {
+        "abs_min": 5.0,
+        "opt_min": 6.5,
+        "opt_max": 7.5,
+        "abs_max": 8.0
+      }
+    },
+    "mungbean": {
+      "ecocrop_name": "Mung bean",
+      "scientific_name": "Vigna radiata (L.) Wilczek",
+      "mapping_note": "mung bean",
+      "growing_days": {
+        "min": 50.0,
+        "max": 120.0
+      },
+      "temperature_c": {
+        "abs_min": 8.0,
+        "opt_min": 21.0,
+        "opt_max": 36.0,
+        "abs_max": 40.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 500.0,
+        "opt_min": 650.0,
+        "opt_max": 900.0,
+        "abs_max": 1250.0
+      },
+      "ph": {
+        "abs_min": 4.3,
+        "opt_min": 5.5,
+        "opt_max": 6.2,
+        "abs_max": 8.3
+      }
+    },
+    "blackgram": {
+      "ecocrop_name": "Urd bean",
+      "scientific_name": "Vigna mungo (L.) Hepper",
+      "mapping_note": "urd bean = black gram",
+      "growing_days": {
+        "min": 60.0,
+        "max": 130.0
+      },
+      "temperature_c": {
+        "abs_min": 8.0,
+        "opt_min": 22.0,
+        "opt_max": 35.0,
+        "abs_max": 40.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 530.0,
+        "opt_min": 650.0,
+        "opt_max": 900.0,
+        "abs_max": 2430.0
+      },
+      "ph": {
+        "abs_min": 4.5,
+        "opt_min": 5.5,
+        "opt_max": 6.5,
+        "abs_max": 7.5
+      }
+    },
+    "lentil": {
+      "ecocrop_name": "Lentil",
+      "scientific_name": "Lens culinaris Medikus",
+      "mapping_note": "lentil",
+      "growing_days": {
+        "min": 70.0,
+        "max": 240.0
+      },
+      "temperature_c": {
+        "abs_min": 5.0,
+        "opt_min": 15.0,
+        "opt_max": 29.0,
+        "abs_max": 32.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 250.0,
+        "opt_min": 600.0,
+        "opt_max": 1000.0,
+        "abs_max": 2500.0
+      },
+      "ph": {
+        "abs_min": 4.5,
+        "opt_min": 5.5,
+        "opt_max": 7.5,
+        "abs_max": 8.2
+      }
+    },
+    "pomegranate": {
+      "ecocrop_name": "Pomegranate *",
+      "scientific_name": "Punica granatum L.",
+      "mapping_note": "pomegranate",
+      "growing_days": {
+        "min": 180.0,
+        "max": 365.0
+      },
+      "temperature_c": {
+        "abs_min": 8.0,
+        "opt_min": 23.0,
+        "opt_max": 32.0,
+        "abs_max": 40.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 400.0,
+        "opt_min": 900.0,
+        "opt_max": 1200.0,
+        "abs_max": 4200.0
+      },
+      "ph": {
+        "abs_min": 5.8,
+        "opt_min": 6.5,
+        "opt_max": 7.5,
+        "abs_max": 8.5
+      }
+    },
+    "banana": {
+      "ecocrop_name": "Banana",
+      "scientific_name": "Musa acuminata Colla",
+      "mapping_note": "banana (M. acuminata)",
+      "growing_days": {
+        "min": 180.0,
+        "max": 365.0
+      },
+      "temperature_c": {
+        "abs_min": 12.0,
+        "opt_min": 23.0,
+        "opt_max": 33.0,
+        "abs_max": 42.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 650.0,
+        "opt_min": 1200.0,
+        "opt_max": 3600.0,
+        "abs_max": 5000.0
+      },
+      "ph": {
+        "abs_min": 4.0,
+        "opt_min": 5.5,
+        "opt_max": 7.5,
+        "abs_max": 8.4
+      }
+    },
+    "mango": {
+      "ecocrop_name": "Mango",
+      "scientific_name": "Mangifera indica L.",
+      "mapping_note": "mango",
+      "growing_days": {
+        "min": 150.0,
+        "max": 365.0
+      },
+      "temperature_c": {
+        "abs_min": 8.0,
+        "opt_min": 24.0,
+        "opt_max": 30.0,
+        "abs_max": 48.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 300.0,
+        "opt_min": 600.0,
+        "opt_max": 1500.0,
+        "abs_max": 2600.0
+      },
+      "ph": {
+        "abs_min": 4.3,
+        "opt_min": 5.5,
+        "opt_max": 7.5,
+        "abs_max": 8.5
+      }
+    },
+    "grapes": {
+      "ecocrop_name": "European wine grape",
+      "scientific_name": "Vitis vinifera L.",
+      "mapping_note": "European grape",
+      "growing_days": {
+        "min": 160.0,
+        "max": 270.0
+      },
+      "temperature_c": {
+        "abs_min": 10.0,
+        "opt_min": 18.0,
+        "opt_max": 30.0,
+        "abs_max": 38.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 400.0,
+        "opt_min": 700.0,
+        "opt_max": 850.0,
+        "abs_max": 1200.0
+      },
+      "ph": {
+        "abs_min": 4.5,
+        "opt_min": 5.5,
+        "opt_max": 7.5,
+        "abs_max": 8.5
+      }
+    },
+    "watermelon": {
+      "ecocrop_name": "Watermelon",
+      "scientific_name": "Citrullus lanatus (T) Mansf",
+      "mapping_note": "watermelon",
+      "growing_days": {
+        "min": 80.0,
+        "max": 160.0
+      },
+      "temperature_c": {
+        "abs_min": 15.0,
+        "opt_min": 20.0,
+        "opt_max": 30.0,
+        "abs_max": 35.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 400.0,
+        "opt_min": 500.0,
+        "opt_max": 750.0,
+        "abs_max": 1800.0
+      },
+      "ph": {
+        "abs_min": 5.5,
+        "opt_min": 6.0,
+        "opt_max": 7.0,
+        "abs_max": 7.5
+      }
+    },
+    "muskmelon": {
+      "ecocrop_name": "Musk melon",
+      "scientific_name": "Cucumis melo L.",
+      "mapping_note": "musk melon",
+      "growing_days": {
+        "min": 50.0,
+        "max": 120.0
+      },
+      "temperature_c": {
+        "abs_min": 9.0,
+        "opt_min": 18.0,
+        "opt_max": 30.0,
+        "abs_max": 35.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 900.0,
+        "opt_min": 1000.0,
+        "opt_max": 1300.0,
+        "abs_max": 2500.0
+      },
+      "ph": {
+        "abs_min": 5.0,
+        "opt_min": 6.0,
+        "opt_max": 7.5,
+        "abs_max": 8.7
+      }
+    },
+    "apple": {
+      "ecocrop_name": "Apple",
+      "scientific_name": "Malus domestica Borkh.",
+      "mapping_note": "apple",
+      "growing_days": {
+        "min": 180.0,
+        "max": 320.0
+      },
+      "temperature_c": {
+        "abs_min": 8.0,
+        "opt_min": 14.0,
+        "opt_max": 27.0,
+        "abs_max": 33.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 500.0,
+        "opt_min": 700.0,
+        "opt_max": 2500.0,
+        "abs_max": 3200.0
+      },
+      "ph": {
+        "abs_min": 4.5,
+        "opt_min": 6.0,
+        "opt_max": 7.0,
+        "abs_max": 8.0
+      }
+    },
+    "orange": {
+      "ecocrop_name": "Sweet orange",
+      "scientific_name": "Citrus sinensis (L.) Osbeck",
+      "mapping_note": "sweet orange",
+      "growing_days": {
+        "min": 180.0,
+        "max": 365.0
+      },
+      "temperature_c": {
+        "abs_min": 13.0,
+        "opt_min": 20.0,
+        "opt_max": 30.0,
+        "abs_max": 38.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 450.0,
+        "opt_min": 1200.0,
+        "opt_max": 2000.0,
+        "abs_max": 2700.0
+      },
+      "ph": {
+        "abs_min": 4.0,
+        "opt_min": 5.0,
+        "opt_max": 6.0,
+        "abs_max": 8.3
+      }
+    },
+    "papaya": {
+      "ecocrop_name": "Papaya",
+      "scientific_name": "Carica papaya L.",
+      "mapping_note": "papaya",
+      "growing_days": {
+        "min": 330.0,
+        "max": 365.0
+      },
+      "temperature_c": {
+        "abs_min": 12.0,
+        "opt_min": 21.0,
+        "opt_max": 30.0,
+        "abs_max": 44.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 1000.0,
+        "opt_min": 1500.0,
+        "opt_max": 2500.0,
+        "abs_max": 3000.0
+      },
+      "ph": {
+        "abs_min": 4.5,
+        "opt_min": 5.5,
+        "opt_max": 7.0,
+        "abs_max": 8.0
+      }
+    },
+    "coconut": {
+      "ecocrop_name": "Coconut",
+      "scientific_name": "Cocos nucifera L.",
+      "mapping_note": "coconut",
+      "growing_days": {
+        "min": 270.0,
+        "max": 365.0
+      },
+      "temperature_c": {
+        "abs_min": 14.0,
+        "opt_min": 22.0,
+        "opt_max": 34.0,
+        "abs_max": 38.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 650.0,
+        "opt_min": 1200.0,
+        "opt_max": 2400.0,
+        "abs_max": 4000.0
+      },
+      "ph": {
+        "abs_min": 4.3,
+        "opt_min": 5.0,
+        "opt_max": 8.0,
+        "abs_max": 8.7
+      }
+    },
+    "cotton": {
+      "ecocrop_name": "Cotton, American upland",
+      "scientific_name": "Gossypium hirsutum L.",
+      "mapping_note": "American upland cotton",
+      "growing_days": {
+        "min": 150.0,
+        "max": 200.0
+      },
+      "temperature_c": {
+        "abs_min": 15.0,
+        "opt_min": 22.0,
+        "opt_max": 36.0,
+        "abs_max": 42.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 450.0,
+        "opt_min": 750.0,
+        "opt_max": 1200.0,
+        "abs_max": 1500.0
+      },
+      "ph": {
+        "abs_min": 5.0,
+        "opt_min": 6.0,
+        "opt_max": 7.5,
+        "abs_max": 9.5
+      }
+    },
+    "jute": {
+      "ecocrop_name": "White Jute",
+      "scientific_name": "Corchorus capsularis L.",
+      "mapping_note": "white jute (C. olitorius not used)",
+      "growing_days": {
+        "min": 80.0,
+        "max": 150.0
+      },
+      "temperature_c": {
+        "abs_min": 13.0,
+        "opt_min": 20.0,
+        "opt_max": 37.0,
+        "abs_max": 45.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 900.0,
+        "opt_min": 1500.0,
+        "opt_max": 3000.0,
+        "abs_max": 3600.0
+      },
+      "ph": {
+        "abs_min": 5.0,
+        "opt_min": 6.5,
+        "opt_max": 7.0,
+        "abs_max": 8.6
+      }
+    },
+    "coffee": {
+      "ecocrop_name": "Coffee arabica",
+      "scientific_name": "Coffea arabica L.",
+      "mapping_note": "arabica (robusta, C. canephora, has different ranges)",
+      "growing_days": {
+        "min": 210.0,
+        "max": 330.0
+      },
+      "temperature_c": {
+        "abs_min": 10.0,
+        "opt_min": 14.0,
+        "opt_max": 28.0,
+        "abs_max": 34.0
+      },
+      "annual_rainfall_mm": {
+        "abs_min": 750.0,
+        "opt_min": 1400.0,
+        "opt_max": 2300.0,
+        "abs_max": 4200.0
+      },
+      "ph": {
+        "abs_min": 4.3,
+        "opt_min": 5.5,
+        "opt_max": 7.0,
+        "abs_max": 8.4
+      }
+    }
+  }
+}

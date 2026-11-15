@@ -1,0 +1,268 @@
+{
+  "_meta": {
+    "label": "DOMAIN KNOWLEDGE / CONFIGURABLE ASSUMPTIONS",
+    "description": "Coarse, general-knowledge crop descriptors used ONLY by the farmer-specific ranking layer (ranking.py). They are NOT ML features and NOT learned from the dataset.",
+    "caveats": [
+      "Seasons are typical Indian seasons (kharif, rabi, zaid) and differ by region, variety and irrigation.",
+      "Water requirement categories (low/medium/high) are coarse relative classes, not mm figures.",
+      "Entries have not been verified against a specific agronomic source - verify with local agricultural extension (KVK / state agriculture university) before relying on them.",
+      "slope_class (slope_tolerant / terrace_friendly / slope_sensitive) is a configurable assumption about erosion risk and suitability on sloping land - see terrace_farming.json; local practice can differ."
+    ],
+    "water_levels": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "categories": [
+      "cereal",
+      "fibre",
+      "fruit",
+      "plantation",
+      "pulse"
+    ]
+  },
+  "crops": {
+    "rice": {
+      "category": "cereal",
+      "seasons_primary": [
+        "kharif"
+      ],
+      "seasons_secondary": [
+        "rabi",
+        "zaid"
+      ],
+      "perennial": false,
+      "water_requirement": "high",
+      "notes": "Main crop in the monsoon (kharif); irrigated winter/summer rice is grown in some regions.",
+      "slope_class": "terrace_friendly"
+    },
+    "maize": {
+      "category": "cereal",
+      "seasons_primary": [
+        "kharif"
+      ],
+      "seasons_secondary": [
+        "rabi",
+        "zaid"
+      ],
+      "perennial": false,
+      "water_requirement": "medium",
+      "notes": "Grown in more than one season depending on region and irrigation.",
+      "slope_class": "slope_sensitive"
+    },
+    "chickpea": {
+      "category": "pulse",
+      "seasons_primary": [
+        "rabi"
+      ],
+      "seasons_secondary": [],
+      "perennial": false,
+      "water_requirement": "low",
+      "notes": "Cool-season pulse, commonly grown on stored soil moisture.",
+      "slope_class": "slope_sensitive"
+    },
+    "kidneybeans": {
+      "category": "pulse",
+      "seasons_primary": [
+        "rabi"
+      ],
+      "seasons_secondary": [
+        "kharif"
+      ],
+      "perennial": false,
+      "water_requirement": "medium",
+      "notes": "Season is strongly region-dependent (hills vs plains).",
+      "slope_class": "terrace_friendly"
+    },
+    "pigeonpeas": {
+      "category": "pulse",
+      "seasons_primary": [
+        "kharif"
+      ],
+      "seasons_secondary": [],
+      "perennial": false,
+      "water_requirement": "low",
+      "notes": "Long-duration, relatively drought-tolerant pulse.",
+      "slope_class": "terrace_friendly"
+    },
+    "mothbeans": {
+      "category": "pulse",
+      "seasons_primary": [
+        "kharif"
+      ],
+      "seasons_secondary": [],
+      "perennial": false,
+      "water_requirement": "low",
+      "notes": "Drought-hardy pulse of dry regions.",
+      "slope_class": "slope_sensitive"
+    },
+    "mungbean": {
+      "category": "pulse",
+      "seasons_primary": [
+        "kharif",
+        "zaid"
+      ],
+      "seasons_secondary": [
+        "rabi"
+      ],
+      "perennial": false,
+      "water_requirement": "low",
+      "notes": "Short-duration pulse; also a summer (zaid) crop where irrigation exists.",
+      "slope_class": "slope_sensitive"
+    },
+    "blackgram": {
+      "category": "pulse",
+      "seasons_primary": [
+        "kharif"
+      ],
+      "seasons_secondary": [
+        "rabi",
+        "zaid"
+      ],
+      "perennial": false,
+      "water_requirement": "low",
+      "notes": "Short-duration pulse grown in several seasons depending on region.",
+      "slope_class": "slope_sensitive"
+    },
+    "lentil": {
+      "category": "pulse",
+      "seasons_primary": [
+        "rabi"
+      ],
+      "seasons_secondary": [],
+      "perennial": false,
+      "water_requirement": "low",
+      "notes": "Cool-season pulse.",
+      "slope_class": "slope_sensitive"
+    },
+    "pomegranate": {
+      "category": "fruit",
+      "seasons_primary": [],
+      "seasons_secondary": [],
+      "perennial": true,
+      "water_requirement": "medium",
+      "notes": "Perennial orchard crop.",
+      "slope_class": "terrace_friendly"
+    },
+    "banana": {
+      "category": "fruit",
+      "seasons_primary": [],
+      "seasons_secondary": [],
+      "perennial": true,
+      "water_requirement": "high",
+      "notes": "Long-duration plantation crop with high water demand.",
+      "slope_class": "terrace_friendly"
+    },
+    "mango": {
+      "category": "fruit",
+      "seasons_primary": [],
+      "seasons_secondary": [],
+      "perennial": true,
+      "water_requirement": "medium",
+      "notes": "Perennial orchard crop.",
+      "slope_class": "slope_tolerant"
+    },
+    "grapes": {
+      "category": "fruit",
+      "seasons_primary": [],
+      "seasons_secondary": [],
+      "perennial": true,
+      "water_requirement": "medium",
+      "notes": "Perennial vine crop needing trellising and management.",
+      "slope_class": "terrace_friendly"
+    },
+    "watermelon": {
+      "category": "fruit",
+      "seasons_primary": [
+        "zaid"
+      ],
+      "seasons_secondary": [
+        "rabi"
+      ],
+      "perennial": false,
+      "water_requirement": "medium",
+      "notes": "Mainly a summer (zaid) crop.",
+      "slope_class": "slope_sensitive"
+    },
+    "muskmelon": {
+      "category": "fruit",
+      "seasons_primary": [
+        "zaid"
+      ],
+      "seasons_secondary": [
+        "rabi"
+      ],
+      "perennial": false,
+      "water_requirement": "medium",
+      "notes": "Mainly a summer (zaid) crop.",
+      "slope_class": "slope_sensitive"
+    },
+    "apple": {
+      "category": "fruit",
+      "seasons_primary": [],
+      "seasons_secondary": [],
+      "perennial": true,
+      "water_requirement": "medium",
+      "notes": "Perennial temperate orchard crop (cool hill regions).",
+      "slope_class": "slope_tolerant"
+    },
+    "orange": {
+      "category": "fruit",
+      "seasons_primary": [],
+      "seasons_secondary": [],
+      "perennial": true,
+      "water_requirement": "medium",
+      "notes": "Perennial citrus orchard crop.",
+      "slope_class": "slope_tolerant"
+    },
+    "papaya": {
+      "category": "fruit",
+      "seasons_primary": [],
+      "seasons_secondary": [],
+      "perennial": true,
+      "water_requirement": "medium",
+      "notes": "Fast-growing, short-lived perennial; sensitive to waterlogging.",
+      "slope_class": "terrace_friendly"
+    },
+    "coconut": {
+      "category": "plantation",
+      "seasons_primary": [],
+      "seasons_secondary": [],
+      "perennial": true,
+      "water_requirement": "high",
+      "notes": "Perennial plantation palm.",
+      "slope_class": "terrace_friendly"
+    },
+    "cotton": {
+      "category": "fibre",
+      "seasons_primary": [
+        "kharif"
+      ],
+      "seasons_secondary": [],
+      "perennial": false,
+      "water_requirement": "medium",
+      "notes": "Main season is kharif.",
+      "slope_class": "slope_sensitive"
+    },
+    "jute": {
+      "category": "fibre",
+      "seasons_primary": [
+        "kharif"
+      ],
+      "seasons_secondary": [],
+      "perennial": false,
+      "water_requirement": "high",
+      "notes": "Warm, humid kharif fibre crop.",
+      "slope_class": "slope_sensitive"
+    },
+    "coffee": {
+      "category": "plantation",
+      "seasons_primary": [],
+      "seasons_secondary": [],
+      "perennial": true,
+      "water_requirement": "high",
+      "notes": "Perennial shade-grown plantation crop of humid hill regions.",
+      "slope_class": "slope_tolerant"
+    }
+  }
+}

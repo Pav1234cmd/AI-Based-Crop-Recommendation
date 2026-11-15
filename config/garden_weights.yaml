@@ -1,0 +1,31 @@
+# =====================================================================================================================
+# Terrace-garden plant-fit model - ALL values are configurable domain assumptions (general home-gardening knowledge),
+# not measured facts and not reviewed by an expert. Every component score is 0..1; the plant score is their weighted average.
+# =====================================================================================================================
+weights:                 # relative importance (normalised at run time)
+  sun: 0.25              # sunlight is the hardest thing to fix on a roof
+  container: 0.20        # does the plant fit the largest container you can use / your roof can carry
+  water: 0.15            # can you water as often as the plant needs
+  season: 0.15           # is it a good time to start this plant
+  goal: 0.15             # is it what you want to grow
+  difficulty: 0.10       # is it too hard for your experience
+thresholds:
+  good: 0.80             # score >= good  -> "Best to start with"
+  possible: 0.55         # score >= possible -> "Possible"; below -> "Not now"
+  veto_below: 0.15       # if sun, container or water score is this low or lower the plant is "Not now" whatever the total
+sun:                     # plant need (rows) x sunlight you have (columns)
+  full:    {full: 1.0, partial: 0.5, shade: 0.1}
+  partial: {full: 0.8, partial: 1.0, shade: 0.6}
+container_steps: {0: 1.0, 1: 0.4, 2: 0.0}      # how many size classes BIGGER than yours the plant needs
+water_shortfall: {0: 1.0, 1: 0.5, 2: 0.1}      # how many levels (low < medium < high) the plant needs MORE than you supply
+season: {in_season: 1.0, out_of_season: 0.3}
+goal: {match: 1.0, no_preference: 0.5, other: 0.3}
+difficulty:
+  beginner:    {easy: 1.0, medium: 0.6, hard: 0.2}
+  some:        {easy: 1.0, medium: 1.0, hard: 0.6}
+  experienced: {easy: 1.0, medium: 1.0, hard: 1.0}
+watering_supply: {daily: high, some: medium, rare: low}     # how often you can water -> the water level you can supply
+roof_caps:               # the roof limits the largest container you should use (an engineer may allow more)
+  strong: very_large
+  unsure: large
+  weak: medium

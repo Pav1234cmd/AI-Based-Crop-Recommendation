@@ -1,0 +1,755 @@
+{
+ "_meta": {
+  "label": "APPROXIMATE place coordinates for voice input (Karnataka district HQs + major cities)",
+  "caveat": "Rounded to ~0.01 deg from well-known city/district-HQ positions; good enough for ~50 km climate grids, NOT for survey or navigation. Used so that Kannada/Hindi place names spoken to the microphone resolve reliably offline; anything else goes to the online geocoder.",
+  "extend": "Add entries as {en: [...], kn: [...], hi: [...], lat, lon, state}."
+ },
+ "places": [
+  {
+   "en": [
+    "Bengaluru",
+    "Bangalore"
+   ],
+   "kn": [
+    "ಬೆಂಗಳೂರು"
+   ],
+   "hi": [
+    "बेंगलुरु",
+    "बेंगलूरु",
+    "बैंगलोर"
+   ],
+   "lat": 12.9716,
+   "lon": 77.5946,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Mysuru",
+    "Mysore"
+   ],
+   "kn": [
+    "ಮೈಸೂರು"
+   ],
+   "hi": [
+    "मैसूरु",
+    "मैसूर"
+   ],
+   "lat": 12.2958,
+   "lon": 76.6394,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Tumakuru",
+    "Tumkur"
+   ],
+   "kn": [
+    "ತುಮಕೂರು"
+   ],
+   "hi": [
+    "तुमकुरु",
+    "तुमकूर"
+   ],
+   "lat": 13.3379,
+   "lon": 77.1173,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Mandya"
+   ],
+   "kn": [
+    "ಮಂಡ್ಯ"
+   ],
+   "hi": [
+    "मांड्या",
+    "मण्डया"
+   ],
+   "lat": 12.5218,
+   "lon": 76.8951,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Hassan"
+   ],
+   "kn": [
+    "ಹಾಸನ"
+   ],
+   "hi": [
+    "हासन"
+   ],
+   "lat": 13.0072,
+   "lon": 76.1004,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Shivamogga",
+    "Shimoga"
+   ],
+   "kn": [
+    "ಶಿವಮೊಗ್ಗ"
+   ],
+   "hi": [
+    "शिवमोग्गा",
+    "शिमोगा"
+   ],
+   "lat": 13.9299,
+   "lon": 75.5681,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Davanagere",
+    "Davangere"
+   ],
+   "kn": [
+    "ದಾವಣಗೆರೆ"
+   ],
+   "hi": [
+    "दावणगेरे",
+    "दावनगेरे"
+   ],
+   "lat": 14.4644,
+   "lon": 75.9218,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Ballari",
+    "Bellary"
+   ],
+   "kn": [
+    "ಬಳ್ಳಾರಿ"
+   ],
+   "hi": [
+    "बल्लारी",
+    "बेल्लारी"
+   ],
+   "lat": 15.1394,
+   "lon": 76.9214,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Belagavi",
+    "Belgaum"
+   ],
+   "kn": [
+    "ಬೆಳಗಾವಿ"
+   ],
+   "hi": [
+    "बेलगावी",
+    "बेलगाम"
+   ],
+   "lat": 15.8497,
+   "lon": 74.4977,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Dharwad"
+   ],
+   "kn": [
+    "ಧಾರವಾಡ"
+   ],
+   "hi": [
+    "धारवाड़",
+    "धारवाड"
+   ],
+   "lat": 15.4589,
+   "lon": 75.0078,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Hubballi",
+    "Hubli"
+   ],
+   "kn": [
+    "ಹುಬ್ಬಳ್ಳಿ"
+   ],
+   "hi": [
+    "हुबली",
+    "हुब्बल्ली"
+   ],
+   "lat": 15.3647,
+   "lon": 75.124,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Kalaburagi",
+    "Gulbarga"
+   ],
+   "kn": [
+    "ಕಲಬುರಗಿ",
+    "ಗುಲ್ಬರ್ಗ"
+   ],
+   "hi": [
+    "कलबुर्गी",
+    "गुलबर्गा"
+   ],
+   "lat": 17.3297,
+   "lon": 76.8343,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Vijayapura",
+    "Bijapur"
+   ],
+   "kn": [
+    "ವಿಜಯಪುರ"
+   ],
+   "hi": [
+    "विजयपुरा",
+    "बीजापुर"
+   ],
+   "lat": 16.8302,
+   "lon": 75.71,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Bidar"
+   ],
+   "kn": [
+    "ಬೀದರ್"
+   ],
+   "hi": [
+    "बीदर"
+   ],
+   "lat": 17.9104,
+   "lon": 77.5199,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Raichur"
+   ],
+   "kn": [
+    "ರಾಯಚೂರು"
+   ],
+   "hi": [
+    "रायचूर"
+   ],
+   "lat": 16.212,
+   "lon": 77.3439,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Koppal"
+   ],
+   "kn": [
+    "ಕೊಪ್ಪಳ"
+   ],
+   "hi": [
+    "कोप्पल"
+   ],
+   "lat": 15.3547,
+   "lon": 76.1548,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Gadag"
+   ],
+   "kn": [
+    "ಗದಗ"
+   ],
+   "hi": [
+    "गदग"
+   ],
+   "lat": 15.4166,
+   "lon": 75.627,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Haveri"
+   ],
+   "kn": [
+    "ಹಾವೇರಿ"
+   ],
+   "hi": [
+    "हावेरी"
+   ],
+   "lat": 14.7951,
+   "lon": 75.4047,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Chitradurga"
+   ],
+   "kn": [
+    "ಚಿತ್ರದುರ್ಗ"
+   ],
+   "hi": [
+    "चित्रदुर्ग"
+   ],
+   "lat": 14.2251,
+   "lon": 76.398,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Chikkamagaluru",
+    "Chikmagalur"
+   ],
+   "kn": [
+    "ಚಿಕ್ಕಮಗಳೂರು"
+   ],
+   "hi": [
+    "चिकमगलूर",
+    "चिक्कमगलुरु"
+   ],
+   "lat": 13.3161,
+   "lon": 75.772,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Udupi"
+   ],
+   "kn": [
+    "ಉಡುಪಿ"
+   ],
+   "hi": [
+    "उडुपी"
+   ],
+   "lat": 13.3409,
+   "lon": 74.7421,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Mangaluru",
+    "Mangalore"
+   ],
+   "kn": [
+    "ಮಂಗಳೂರು"
+   ],
+   "hi": [
+    "मंगलुरु",
+    "मंगलौर"
+   ],
+   "lat": 12.9141,
+   "lon": 74.856,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Madikeri",
+    "Kodagu",
+    "Coorg"
+   ],
+   "kn": [
+    "ಮಡಿಕೇರಿ",
+    "ಕೊಡಗು"
+   ],
+   "hi": [
+    "मडिकेरी",
+    "कोडागु",
+    "कुर्ग"
+   ],
+   "lat": 12.4244,
+   "lon": 75.7382,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Chamarajanagar"
+   ],
+   "kn": [
+    "ಚಾಮರಾಜನಗರ"
+   ],
+   "hi": [
+    "चामराजनगर"
+   ],
+   "lat": 11.9261,
+   "lon": 76.9437,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Ramanagara"
+   ],
+   "kn": [
+    "ರಾಮನಗರ"
+   ],
+   "hi": [
+    "रामनगर"
+   ],
+   "lat": 12.7157,
+   "lon": 77.2815,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Kolar"
+   ],
+   "kn": [
+    "ಕೋಲಾರ"
+   ],
+   "hi": [
+    "कोलार"
+   ],
+   "lat": 13.1362,
+   "lon": 78.1291,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Chikkaballapur"
+   ],
+   "kn": [
+    "ಚಿಕ್ಕಬಳ್ಳಾಪುರ"
+   ],
+   "hi": [
+    "चिक्कबल्लापुर"
+   ],
+   "lat": 13.4355,
+   "lon": 77.7315,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Yadgir"
+   ],
+   "kn": [
+    "ಯಾದಗಿರಿ"
+   ],
+   "hi": [
+    "यादगीर"
+   ],
+   "lat": 16.7625,
+   "lon": 77.1376,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Karwar",
+    "Uttara Kannada"
+   ],
+   "kn": [
+    "ಕಾರವಾರ",
+    "ಉತ್ತರ ಕನ್ನಡ"
+   ],
+   "hi": [
+    "कारवार",
+    "उत्तर कन्नड़"
+   ],
+   "lat": 14.8137,
+   "lon": 74.129,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Bagalkot"
+   ],
+   "kn": [
+    "ಬಾಗಲಕೋಟೆ"
+   ],
+   "hi": [
+    "बागलकोट"
+   ],
+   "lat": 16.1817,
+   "lon": 75.6958,
+   "state": "Karnataka"
+  },
+  {
+   "en": [
+    "Hyderabad"
+   ],
+   "kn": [
+    "ಹೈದರಾಬಾದ್"
+   ],
+   "hi": [
+    "हैदराबाद"
+   ],
+   "lat": 17.385,
+   "lon": 78.4867,
+   "state": "Telangana"
+  },
+  {
+   "en": [
+    "Chennai",
+    "Madras"
+   ],
+   "kn": [
+    "ಚೆನ್ನೈ"
+   ],
+   "hi": [
+    "चेन्नई"
+   ],
+   "lat": 13.0827,
+   "lon": 80.2707,
+   "state": "Tamil Nadu"
+  },
+  {
+   "en": [
+    "Coimbatore"
+   ],
+   "kn": [
+    "ಕೊಯಮತ್ತೂರು"
+   ],
+   "hi": [
+    "कोयंबटूर",
+    "कोयम्बटूर"
+   ],
+   "lat": 11.0168,
+   "lon": 76.9558,
+   "state": "Tamil Nadu"
+  },
+  {
+   "en": [
+    "Madurai"
+   ],
+   "kn": [
+    "ಮಧುರೈ"
+   ],
+   "hi": [
+    "मदुरै"
+   ],
+   "lat": 9.9252,
+   "lon": 78.1198,
+   "state": "Tamil Nadu"
+  },
+  {
+   "en": [
+    "Kochi",
+    "Cochin"
+   ],
+   "kn": [
+    "ಕೊಚ್ಚಿ"
+   ],
+   "hi": [
+    "कोच्चि",
+    "कोचीन"
+   ],
+   "lat": 9.9312,
+   "lon": 76.2673,
+   "state": "Kerala"
+  },
+  {
+   "en": [
+    "Thiruvananthapuram",
+    "Trivandrum"
+   ],
+   "kn": [
+    "ತಿರುವನಂತಪುರ"
+   ],
+   "hi": [
+    "तिरुवनंतपुरम"
+   ],
+   "lat": 8.5241,
+   "lon": 76.9366,
+   "state": "Kerala"
+  },
+  {
+   "en": [
+    "Visakhapatnam",
+    "Vizag"
+   ],
+   "kn": [
+    "ವಿಶಾಖಪಟ್ಟಣಂ"
+   ],
+   "hi": [
+    "विशाखापत्तनम"
+   ],
+   "lat": 17.6868,
+   "lon": 83.2185,
+   "state": "Andhra Pradesh"
+  },
+  {
+   "en": [
+    "Mumbai",
+    "Bombay"
+   ],
+   "kn": [
+    "ಮುಂಬೈ"
+   ],
+   "hi": [
+    "मुंबई"
+   ],
+   "lat": 19.076,
+   "lon": 72.8777,
+   "state": "Maharashtra"
+  },
+  {
+   "en": [
+    "Pune"
+   ],
+   "kn": [
+    "ಪುಣೆ"
+   ],
+   "hi": [
+    "पुणे"
+   ],
+   "lat": 18.5204,
+   "lon": 73.8567,
+   "state": "Maharashtra"
+  },
+  {
+   "en": [
+    "Nagpur"
+   ],
+   "kn": [
+    "ನಾಗಪುರ"
+   ],
+   "hi": [
+    "नागपुर"
+   ],
+   "lat": 21.1458,
+   "lon": 79.0882,
+   "state": "Maharashtra"
+  },
+  {
+   "en": [
+    "Delhi",
+    "New Delhi"
+   ],
+   "kn": [
+    "ದೆಹಲಿ"
+   ],
+   "hi": [
+    "दिल्ली"
+   ],
+   "lat": 28.6139,
+   "lon": 77.209,
+   "state": "Delhi"
+  },
+  {
+   "en": [
+    "Jaipur"
+   ],
+   "kn": [
+    "ಜೈಪುರ"
+   ],
+   "hi": [
+    "जयपुर"
+   ],
+   "lat": 26.9124,
+   "lon": 75.7873,
+   "state": "Rajasthan"
+  },
+  {
+   "en": [
+    "Lucknow"
+   ],
+   "kn": [
+    "ಲಕ್ನೋ"
+   ],
+   "hi": [
+    "लखनऊ"
+   ],
+   "lat": 26.8467,
+   "lon": 80.9462,
+   "state": "Uttar Pradesh"
+  },
+  {
+   "en": [
+    "Bhopal"
+   ],
+   "kn": [
+    "ಭೋಪಾಲ್"
+   ],
+   "hi": [
+    "भोपाल"
+   ],
+   "lat": 23.2599,
+   "lon": 77.4126,
+   "state": "Madhya Pradesh"
+  },
+  {
+   "en": [
+    "Indore"
+   ],
+   "kn": [
+    "ಇಂದೋರ್"
+   ],
+   "hi": [
+    "इंदौर"
+   ],
+   "lat": 22.7196,
+   "lon": 75.8577,
+   "state": "Madhya Pradesh"
+  },
+  {
+   "en": [
+    "Patna"
+   ],
+   "kn": [
+    "ಪಟ್ನಾ"
+   ],
+   "hi": [
+    "पटना"
+   ],
+   "lat": 25.5941,
+   "lon": 85.1376,
+   "state": "Bihar"
+  },
+  {
+   "en": [
+    "Kolkata",
+    "Calcutta"
+   ],
+   "kn": [
+    "ಕೋಲ್ಕತ್ತಾ"
+   ],
+   "hi": [
+    "कोलकाता"
+   ],
+   "lat": 22.5726,
+   "lon": 88.3639,
+   "state": "West Bengal"
+  },
+  {
+   "en": [
+    "Ahmedabad"
+   ],
+   "kn": [
+    "ಅಹಮದಾಬಾದ್"
+   ],
+   "hi": [
+    "अहमदाबाद"
+   ],
+   "lat": 23.0225,
+   "lon": 72.5714,
+   "state": "Gujarat"
+  },
+  {
+   "en": [
+    "Bhubaneswar"
+   ],
+   "kn": [
+    "ಭುವನೇಶ್ವರ"
+   ],
+   "hi": [
+    "भुवनेश्वर"
+   ],
+   "lat": 20.2961,
+   "lon": 85.8245,
+   "state": "Odisha"
+  },
+  {
+   "en": [
+    "Chandigarh"
+   ],
+   "kn": [
+    "ಚಂಡೀಗಢ"
+   ],
+   "hi": [
+    "चंडीगढ़",
+    "चण्डीगढ"
+   ],
+   "lat": 30.7333,
+   "lon": 76.7794,
+   "state": "Chandigarh"
+  }
+ ]
+}

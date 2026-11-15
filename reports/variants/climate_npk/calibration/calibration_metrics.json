@@ -1,0 +1,65 @@
+{
+  "variant": "climate_npk",
+  "features": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "rainfall"
+  ],
+  "selected_model": "random_forest",
+  "selected_method": "isotonic",
+  "selection_rule": "lowest 5-fold CV log loss on the training split among ['sigmoid', 'isotonic']",
+  "training_cv": {
+    "uncalibrated": {
+      "log_loss": 0.05415866897298018,
+      "brier_score": 0.018192676767676767,
+      "ece_top_label_10bins": 0.038490530303030276
+    },
+    "sigmoid": {
+      "log_loss": 0.07316209046493749,
+      "brier_score": 0.014086757053604746,
+      "ece_top_label_10bins": 0.05346533746386951
+    },
+    "isotonic": {
+      "log_loss": 0.019960323194973997,
+      "brier_score": 0.011439181571919775,
+      "ece_top_label_10bins": 0.0035629329952501865
+    }
+  },
+  "test_split": {
+    "uncalibrated": {
+      "accuracy": 0.990909090909091,
+      "precision_macro": 0.991538764266037,
+      "recall_macro": 0.9909090909090907,
+      "f1_macro": 0.9908948561066659,
+      "top3_accuracy": 1.0,
+      "log_loss": 0.048703099133718813,
+      "brier_score": 0.017090858585858584,
+      "ece_top_label_10bins": 0.03196212121212118
+    },
+    "isotonic": {
+      "accuracy": 0.9886363636363636,
+      "precision_macro": 0.9895710350255804,
+      "recall_macro": 0.9886363636363636,
+      "f1_macro": 0.9886121580601682,
+      "top3_accuracy": 1.0,
+      "log_loss": 0.10035442710086405,
+      "brier_score": 0.01645100594030281,
+      "ece_top_label_10bins": 0.004847043328742445
+    }
+  },
+  "base_vs_calibrated_top1_agreement_on_test": 0.9977272727272727,
+  "calibrated_tail_ties_on_test": {
+    "rows_with_zero_prob_at_rank2": 402,
+    "rows_with_zero_prob_at_rank3": 437,
+    "rows_with_exact_tie_rank2_rank3": 402,
+    "n_test": 440
+  },
+  "calibrated_probability_peakedness_on_test": {
+    "share_test_rows_top_prob_above_0.99": 0.9363636363636364,
+    "median_top_prob": 1.0,
+    "median_rank2_prob": 0.0
+  }
+}

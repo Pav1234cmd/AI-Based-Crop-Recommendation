@@ -1,0 +1,7 @@
+{
+  "name": "voice-component-tests",
+  "private": true,
+  "description": "Runs src/voice_component/index.html in a simulated browser (jsdom) with a fake microphone and fake speech synthesis.",
+  "scripts": { "test": "node --test" },
+  "devDependencies": { "jsdom": "^24.0.0" }
+}
