@@ -5,6 +5,19 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 venv/
-# Model binaries are reproducible: run  python -m src.train_models
+# Model binaries are reproducible: run  python -m src.train_models  or  python -m mlops.pipeline.run_pipeline
 models/trained_models/*.joblib
 tests/js/node_modules/
+
+# MLOps generated runtime artifacts, logs, and MLflow local stores
+mlruns/
+mlops/mlruns/
+mlops/mlflow.db
+mlops/logs/
+mlops/artifacts/champion_model.joblib
+mlops/artifacts/processed/
+mlops/reports/eda/*.png
+mlops/reports/training/*.png
+
+# Report & deck build staging outside git
+report_build/
