@@ -67,3 +67,41 @@ def test_call_log_has_latency_and_outcome_but_no_query_parameters(caplog):
     assert [r["outcome"] for r in recs] == ["network", "ok"]
     assert all("latency_ms" in r and r["host"] == "api.openweathermap.org" for r in recs)
     assert "SECRETKEY123" not in caplog.text and "12.97" not in caplog.text
+
+
+# ------------------------------------------------------------------ app -> deployed model service
+VALUES = {"N": 90, "P": 42, "K": 43, "temperature": 20.9, "humidity": 82.0, "ph": 6.5, "rainfall": 202.9}
+
+
+class PostSession:
+    def __init__(self, *outcomes):
+        self.outcomes, self.calls = list(outcomes), 0
+
+    def post(self, url, json=None, timeout=None):
+        self.calls += 1
+        o = self.outcomes.pop(0)
+        if isinstance(o, Exception):
+            raise o
+        return o
+
+
+def test_api_client_is_off_without_env(monkeypatch):
+    from src import api_client
+    monkeypatch.delenv("CROP_API_URL", raising=False)
+    assert api_client.champion_top3(VALUES, session=PostSession()) is None
+
+
+def test_api_client_retries_then_falls_back_to_none(monkeypatch):
+    from src import api_client
+    monkeypatch.setenv("CROP_API_URL", "http://127.0.0.1:9")
+    monkeypatch.setattr(api_client.time, "sleep", lambda s: None)
+    s = PostSession(requests.ConnectionError("down"), requests.Timeout("slow"))
+    assert api_client.champion_top3(VALUES, session=s) is None and s.calls == 2
+
+
+def test_api_client_returns_served_top3(monkeypatch):
+    from src import api_client
+    monkeypatch.setenv("CROP_API_URL", "http://svc")
+    monkeypatch.setattr(api_client.time, "sleep", lambda s: None)
+    s = PostSession(Resp(503, {}), Resp(200, {"top3": [{"crop": "rice", "score": 0.97}], "source": "model"}))
+    assert api_client.champion_top3(VALUES, session=s)["top3"][0]["crop"] == "rice" and s.calls == 2

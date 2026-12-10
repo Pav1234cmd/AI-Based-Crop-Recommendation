@@ -42,6 +42,7 @@ from src.i18n import LANGS, t, translate_kb
 from src.reference_check import check_crop
 from src.ui_simple import render as render_simple
 from src.prediction import RecommenderSet, ModelNotAvailableError
+from src import api_client
 from src.ui_terrace import render_terrace_guide, render_terrace_screen
 from src.ui_garden import render_garden_screen
 from src.ranking import LAND_SLOPES, FarmerProfile, RankingConfigError, area_to_hectares, load_crop_traits, load_weights, rank_candidates
@@ -388,6 +389,7 @@ if st.button(T("btn.recommend"), type="primary", disabled=bool(need)):
         res = REC_SET.recommend(values)                    # picks the richest model the given inputs allow
         res["ranking"] = rank_candidates(res["top_k"], farmer_now, TRAITS, RANK_CFG)
         res["values"] = values
+        res["served"] = api_client.champion_top3(values) if res["variant"] == "full" else None   # only if CROP_API_URL is set
         SS.result = res
     except (InputValidationError, ValueError) as exc:
         SS.result = None
@@ -417,6 +419,9 @@ if res:
         st.caption(T("mode.ignored", items=", ".join(T(f"feature.short.{f}") for f in res["ignored"])))
     st.info(T("note.probability"))
     st.caption(T("res.model_line", model=res["model"], cal=res["calibration"]))
+    if res.get("served"):
+        st.caption("🛰️ " + T("res.served", name=api_client.model_name(),
+                             crops=", ".join(f"{crop_name(t['crop'])} ({t['score']:.1%})" for t in res["served"]["top3"])))
     if res["top_k"][0]["probability"] > 0.99 and res["top_k"][1]["probability"] < 0.01:
         st.caption(T("res.peaked"))
 

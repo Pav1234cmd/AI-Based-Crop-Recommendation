@@ -147,6 +147,7 @@
  "res.prob": "Model probability",
  "note.probability": "Model probability represents how strongly the input resembles the crop classes in the training data. It is NOT a guarantee of farm success or yield.",
  "res.model_line": "Model: {model} with {cal} probability calibration. Ranks are the model's own; probabilities below 0.1% are shown as '<0.1%'. Crops that look tied at that resolution are ordered by the uncalibrated model.",
+ "res.served": "Cross-check from the deployed MLOps model ({name}): {crops}",
  "res.peaked": "The model is very confident in its first crop for these inputs, so ranks 2-3 have near-zero probability. This reflects how cleanly the training data separates the crops, not certainty about your farm.",
  "rk.caption": "A separate, transparent score combining the ML probability with your water, season, preference and land inputs. It is **not** a probability. Weights are configurable domain assumptions (config/ranking_weights.yaml).",
  "rk.col_final": "Final rank",
