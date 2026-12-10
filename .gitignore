@@ -8,3 +8,11 @@ venv/
 # Model binaries are reproducible: run  python -m src.train_models
 models/trained_models/*.joblib
 tests/js/node_modules/
+# MLOps: generated locally / in CI, reproducible from mlops/params.yaml
+mlops/mlflow.db
+mlops/mlruns/
+mlops/model/
+mlops/logs/
+mlops/.monitor/
+*.log
+.ruff_cache/

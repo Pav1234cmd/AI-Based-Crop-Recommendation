@@ -1,0 +1,69 @@
+# Single source of truth for the MLOps pipeline. Every script reads this file; nothing is hard-coded elsewhere.
+seed: 42
+
+data:
+  path: data/crop_recommendation.csv
+  manifest: mlops/data_manifest.json
+  features: [N, P, K, temperature, humidity, ph, rainfall]
+  target: label
+  min_rows: 1000                 # assignment minimum; the real dataset has 2200
+  # Generalisation split: inside every crop the rows are grouped into k-means clusters (standardised features),
+  # and whole clusters are held out. The test set therefore contains feature regions the model never saw for
+  # that crop (extrapolation), not near-copies of training rows.
+  split:
+    method: cluster_disjoint
+    clusters_per_crop: 5
+    test_clusters_per_crop: 1
+    cv_folds: 5                  # StratifiedGroupKFold on the same cluster groups
+
+preprocessing:
+  skew_threshold: 1.0            # |skewness| above this on the TRAINING split -> log1p for linear/distance models
+  scale_for: [logreg, svm, knn]  # algorithms that are sensitive to feature scale
+
+# Candidate models: 5 algorithm families (linear, kernel, instance-based, probabilistic, tree ensembles).
+models:
+  logreg:
+    C: [0.1, 1.0, 10.0]
+  svm:
+    C: [1.0, 10.0]
+  knn:
+    n_neighbors: [5, 15]
+  naive_bayes:
+    var_smoothing: [1.0e-9]
+  random_forest:
+    n_estimators: [300]
+    max_depth: [null, 12]
+  xgboost:
+    n_estimators: [200]
+    max_depth: [4, 6]
+selection_metric: cv_f1_macro    # chosen on training-split CV only; the test split is used once, for the gate
+
+# Quality gate on the held-out (cluster-disjoint) test split. Fixed BEFORE the first training run.
+#  top3_accuracy      : the app shows the farmer 3 crops, so the right crop must almost always be among them
+#  f1_macro           : overall quality across all 22 crops
+#  min_class_recall   : no single crop may be systematically missed
+#  costly_error_rate  : of the test rows whose true crop needs LOW water, the share whose top-1 crop needs HIGH
+#                       water (the farmer would invest in a crop that the site's water cannot support)
+gate:
+  top3_accuracy: 0.95
+  f1_macro: 0.90
+  min_class_recall: 0.70
+  costly_error_rate_max: 0.01
+
+water_classes_file: data/knowledge_base/crop_traits.json
+
+mlflow:
+  tracking_uri: sqlite:///mlops/mlflow.db
+  experiment: crop-recommendation
+  registered_model: crop-recommender
+  alias: champion
+
+export_dir: mlops/model            # model.joblib + model_card.json + reference.json for the API (git-ignored)
+reports_dir: mlops/reports
+
+monitoring:
+  log_path: mlops/logs/requests.jsonl
+  psi_bins: 10
+  psi_alert: 0.25                  # common rule of thumb: <0.1 stable, 0.1-0.25 moderate, >0.25 major shift
+  latency_p95_ms_alert: 250
+  error_rate_alert: 0.05
