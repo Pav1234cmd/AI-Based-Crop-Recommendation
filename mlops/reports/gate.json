@@ -8,13 +8,13 @@
       "passed": true
     },
     "f1_macro": {
-      "value": 0.9654,
+      "value": 0.9948,
       "op": ">=",
       "threshold": 0.9,
       "passed": true
     },
     "min_class_recall": {
-      "value": 0.8182,
+      "value": 0.9091,
       "op": ">=",
       "threshold": 0.7,
       "passed": true
@@ -26,7 +26,7 @@
       "passed": true
     }
   },
-  "run_id": "aebeee7adc22439c8f42af8761627e5a",
-  "git_commit": "aa7d3e432a8750d87df96326b2bbcf2b9fd7e757",
-  "at": "2026-12-10T18:57:35+00:00"
+  "run_id": "fba11c1569b947959c04d4fc2ee50a3e",
+  "git_commit": "06b2444c14b89853cb863ee59a82f4efa6735dd9",
+  "at": "2026-12-10T18:59:05+00:00"
 }

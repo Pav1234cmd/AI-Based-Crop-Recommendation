@@ -199,7 +199,7 @@ def setup_mlflow(params: dict) -> str:
     return name
 
 
-def run(params: dict, register: bool = True) -> int:
+def run(params: dict, register: bool = True, shuffle_labels: bool = False, reports_subdir: str | None = None) -> int:
     t0 = time.time()
     seed, feats, target = params["seed"], params["data"]["features"], params["data"]["target"]
     problems = D.verify_manifest(params)
@@ -211,10 +211,14 @@ def run(params: dict, register: bool = True) -> int:
     classes = list(le.classes_)
     Xtr, Xte = tr[feats].reset_index(drop=True), te[feats].reset_index(drop=True)
     ytr, yte = le.transform(tr[target]), le.transform(te[target])
+    if shuffle_labels:   # failure drill: simulates a broken label join upstream; the gate must stop this model
+        ytr = np.random.default_rng(seed).permutation(ytr)
+        print("[drill] training labels shuffled - this model must FAIL the gate")
     skewed = skewed_columns(Xtr, params["preprocessing"]["skew_threshold"])
     water = water_classes(params)
     dhash, commit = D.data_hash(params), git_commit()
-    reports = p(params["reports_dir"]); fig_dir = reports / "figures"; fig_dir.mkdir(parents=True, exist_ok=True)
+    reports = p(params["reports_dir"]) / reports_subdir if reports_subdir else p(params["reports_dir"])
+    fig_dir = reports / "figures"; fig_dir.mkdir(parents=True, exist_ok=True)
     print(f"[data] {len(df)} rows sha256={dhash[:12]} train={len(tr)} test={len(te)} skewed(yeo-johnson)={skewed}")
 
     setup_mlflow(params)
@@ -222,7 +226,7 @@ def run(params: dict, register: bool = True) -> int:
                    "split": params["data"]["split"]["method"]}
     rows = []
     with mlflow.start_run(run_name=f"pipeline-{utc_now()}") as parent:
-        mlflow.set_tags(common_tags | {"stage": "pipeline"})
+        mlflow.set_tags(common_tags | {"stage": "pipeline", "drill": reports_subdir or "none"})
         mlflow.log_params({"seed": seed, "n_train": len(tr), "n_test": len(te), "skewed_power_transformed": ",".join(skewed),
                            "clusters_per_crop": params["data"]["split"]["clusters_per_crop"],
                            "cv_folds": params["data"]["split"]["cv_folds"]}
@@ -323,13 +327,19 @@ def main(argv=None) -> int:
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-register", action="store_true")
-    ap.add_argument("--algos", help="comma-separated subset of params.models (used to demonstrate a failing gate)")
+    ap.add_argument("--algos", help="comma-separated subset of params.models (experiment only: never registered)")
+    ap.add_argument("--shuffle-labels", action="store_true", help="failure drill: broken labels must fail the gate")
     a = ap.parse_args(argv)
     params = load_params()
+    sub = None
     if a.algos:
         keep = [x.strip() for x in a.algos.split(",")]
         params["models"] = {k: v for k, v in params["models"].items() if k in keep}
-    return run(params, register=not a.no_register)
+        sub = "experiments/algos_" + "_".join(keep)
+    if a.shuffle_labels:
+        sub = "experiments/drill_shuffled_labels"
+    # Only a full, unmodified pipeline run may become the champion.
+    return run(params, register=not a.no_register and sub is None, shuffle_labels=a.shuffle_labels, reports_subdir=sub)
 
 
 if __name__ == "__main__":
