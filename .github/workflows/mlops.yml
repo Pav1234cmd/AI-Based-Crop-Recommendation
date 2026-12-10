@@ -1,0 +1,130 @@
+name: mlops
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PYTHON_VERSION: "3.11.7"
+  MLFLOW_DISABLE_AGENT_HINT: "1"
+
+jobs:
+  pipeline:
+    name: tests, secret scan, lint, pipeline + gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            mlops/requirements-lock.txt
+
+      - name: Install dependencies (app + pinned MLOps stack)
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt -r mlops/requirements-train.txt -c mlops/requirements-lock.txt
+
+      - name: Secret scan (git-tracked files)
+        run: python -m mlops.secret_scan
+
+      - name: Lint (ruff)
+        run: ruff check mlops
+
+      - name: Existing app tests (train the app's models first, as the README says)
+        run: |
+          python -m src.train_models
+          python -m pytest -q -p no:cacheprovider tests
+
+      - name: Data integrity (SHA-256 manifest)
+        run: python -m mlops.data --verify
+
+      - name: Statistical analysis
+        run: python -m mlops.analysis
+
+      - name: Train, track (MLflow), quality gate, register
+        run: python -m mlops.train
+
+      - name: Quality-gate drill (shuffled labels must FAIL the gate)
+        run: |
+          if python -m mlops.train --shuffle-labels; then
+            echo "::error::gate accepted a model trained on shuffled labels"; exit 1
+          fi
+          echo "gate correctly rejected the broken model"
+
+      - name: MLOps tests (data, preprocessing, model gate, API, monitor, secrets, integration)
+        run: python -m pytest -q -p no:cacheprovider mlops/tests
+
+      - name: Upload reports and model card
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mlops-reports
+          path: |
+            mlops/reports
+            mlops/model/model_card.json
+          if-no-files-found: warn
+
+  docker:
+    name: docker build, smoke test, replay + monitor
+    needs: pipeline
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build serve image (build stage re-runs pipeline + gate + tests)
+        run: docker build -f mlops/Dockerfile --target serve --build-arg GIT_COMMIT=${{ github.sha }} -t crop-api:ci .
+
+      - name: Start container and wait for the health check
+        run: |
+          docker run -d --name crop-api -p 8000:8000 crop-api:ci
+          for i in $(seq 1 30); do
+            s=$(docker inspect -f '{{.State.Health.Status}}' crop-api); echo "health: $s"
+            [ "$s" = "healthy" ] && break; sleep 2
+          done
+          [ "$(docker inspect -f '{{.State.Health.Status}}' crop-api)" = "healthy" ]
+          docker inspect -f 'user={{.Config.User}}' crop-api
+
+      - name: Smoke test
+        run: |
+          set -e
+          curl -fsS localhost:8000/health
+          curl -fsS localhost:8000/ready
+          curl -fsS localhost:8000/model | python -c "import json,sys; c=json.load(sys.stdin); assert c['git_commit']=='${{ github.sha }}', c['git_commit']; print('model', c['name'], 'v', c['version'], c['algorithm'])"
+          curl -fsS -X POST localhost:8000/predict -H 'Content-Type: application/json' \
+            -d '{"N":90,"P":42,"K":43,"temperature":20.9,"humidity":82,"ph":6.5,"rainfall":202.9}' | tee /tmp/p.json
+          python -c "import json; b=json.load(open('/tmp/p.json')); assert b['source']=='model' and b['top3'][0]['crop']=='rice'"
+          test "$(curl -s -o /dev/null -w '%{http_code}' -X POST localhost:8000/predict -H 'Content-Type: application/json' -d '{"N":1}')" = 422
+          curl -fsS localhost:8000/metrics | grep crop_api_requests_total
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Replay traffic and monitor (normal must pass, drifted must alert)
+        run: |
+          pip install numpy==2.4.6 pandas==3.1.2 PyYAML==6.0.4
+          mkdir -p mlops/model mlops/logs
+          docker cp crop-api:/app/mlops/model/reference.json mlops/model/reference.json
+          python -m mlops.replay --mode normal --n 300
+          docker cp crop-api:/app/logs/requests.jsonl mlops/logs/requests.jsonl
+          python -m mlops.monitor --last 300 --name ci_normal
+          python -m mlops.replay --mode drifted --n 300
+          docker cp crop-api:/app/logs/requests.jsonl mlops/logs/requests.jsonl
+          if python -m mlops.monitor --last 300 --name ci_drifted; then
+            echo "::error::monitor did not alert on drifted traffic"; exit 1
+          fi
+          echo "monitor correctly alerted on drifted traffic"
+
+      - name: Container logs
+        if: always()
+        run: docker logs crop-api 2>&1 | tail -20
