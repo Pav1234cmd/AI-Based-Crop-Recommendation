@@ -95,7 +95,7 @@ def _query(lat, lon, prop: str, session, timeout: float, attempts: int, retry_wa
     params = {"lat": lat, "lon": lon, "property": [prop], "depth": DEPTHS, "value": "mean"}
     for attempt in range(1, attempts + 1):
         try:
-            return get_json(SOILGRIDS_URL, params, timeout=timeout, session=session)
+            return get_json(SOILGRIDS_URL, params, timeout=timeout, session=session, retries=0)  # retried here
         except HTTPFailure as exc:
             retryable = exc.kind in ("timeout", "network") or (exc.kind == "http_status" and ((exc.status or 0) >= 500 or exc.status == 429))
             if retryable and attempt < attempts:
