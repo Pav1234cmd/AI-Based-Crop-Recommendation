@@ -1,0 +1,123 @@
+{
+  "n_train_rows": 1766,
+  "scale_std_ratio_max_over_min": 75.18,
+  "feature_stds": {
+    "N": 37.151,
+    "P": 32.689,
+    "K": 49.976,
+    "temperature": 5.161,
+    "humidity": 21.872,
+    "ph": 0.736,
+    "rainfall": 55.334
+  },
+  "preprocessing_justifications": [
+    "Feature stds vary by 75.2x (ph=0.74 vs rainfall=55.33); StandardScaler is placed inside sklearn Pipelines for SVM and LogisticRegression.",
+    "All 7 features pass one-way ANOVA across 22 crops at p < 0.01 (min eta^2 > 0.35), so all 7 features are retained.",
+    "P and K show strong positive correlation (r = 0.73); tree/NB/kernel models handle this without dropping agronomic nutrients."
+  ],
+  "anova": [
+    {
+      "feature": "K",
+      "f_statistic": 21436.845701679133,
+      "p_value": 0.0,
+      "eta_squared": 0.9961408907651206,
+      "significant": true
+    },
+    {
+      "feature": "humidity",
+      "f_statistic": 2377.8441192246573,
+      "p_value": 0.0,
+      "eta_squared": 0.9662530383778993,
+      "significant": true
+    },
+    {
+      "feature": "P",
+      "f_statistic": 1499.8289578332776,
+      "p_value": 0.0,
+      "eta_squared": 0.9475337368304062,
+      "significant": true
+    },
+    {
+      "feature": "N",
+      "f_statistic": 741.6993696248737,
+      "p_value": 0.0,
+      "eta_squared": 0.8993053382573825,
+      "significant": true
+    },
+    {
+      "feature": "rainfall",
+      "f_statistic": 486.3689842549826,
+      "p_value": 0.0,
+      "eta_squared": 0.8541531480361741,
+      "significant": true
+    },
+    {
+      "feature": "temperature",
+      "f_statistic": 76.78664857002256,
+      "p_value": 8.688768470183033e-230,
+      "eta_squared": 0.4804141797284233,
+      "significant": true
+    },
+    {
+      "feature": "ph",
+      "f_statistic": 57.66153013291385,
+      "p_value": 3.5297909538774566e-182,
+      "eta_squared": 0.40979233026939055,
+      "significant": true
+    }
+  ],
+  "pearson_p_k_corr": 0.7307,
+  "pca_explained_variance_ratio": [
+    0.2739,
+    0.1803,
+    0.1518,
+    0.145,
+    0.1215,
+    0.0998,
+    0.0277
+  ],
+  "pca_2d_cumulative_variance": 0.4542,
+  "feature_importance": [
+    {
+      "feature": "rainfall",
+      "rf_importance": 0.2253194273436729,
+      "mutual_info": 1.6280061874689657
+    },
+    {
+      "feature": "humidity",
+      "rf_importance": 0.21379134986218717,
+      "mutual_info": 1.7169343685794356
+    },
+    {
+      "feature": "K",
+      "rf_importance": 0.1662783599386777,
+      "mutual_info": 1.6371468412617847
+    },
+    {
+      "feature": "P",
+      "rf_importance": 0.14911919315662683,
+      "mutual_info": 1.300107075165538
+    },
+    {
+      "feature": "N",
+      "rf_importance": 0.10579051827116304,
+      "mutual_info": 1.0103198848014605
+    },
+    {
+      "feature": "temperature",
+      "rf_importance": 0.0840503973536521,
+      "mutual_info": 1.0254273884569387
+    },
+    {
+      "feature": "ph",
+      "rf_importance": 0.05565075407402016,
+      "mutual_info": 0.7124202839540694
+    }
+  ],
+  "plots": {
+    "anova": "D:\\project pav\\crop_recommendation_project\\mlops\\reports\\eda\\anova_f_stats.png",
+    "correlation": "D:\\project pav\\crop_recommendation_project\\mlops\\reports\\eda\\correlation_heatmap.png",
+    "pca": "D:\\project pav\\crop_recommendation_project\\mlops\\reports\\eda\\pca_projection.png",
+    "feature_importance": "D:\\project pav\\crop_recommendation_project\\mlops\\reports\\eda\\feature_importance.png"
+  }
+}
