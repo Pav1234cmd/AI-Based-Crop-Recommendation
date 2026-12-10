@@ -1,8 +1,8 @@
 {
-  "trained_at_utc": "2026-12-10T18:59:05+00:00",
-  "git_commit": "06b2444c14b89853cb863ee59a82f4efa6735dd9",
+  "trained_at_utc": "2026-12-10T19:35:03+00:00",
+  "git_commit": "e10c69a73fabb7ac735dce39baf0d20c5d2bd0de",
   "data_sha256": "808e1d84a544647f1ab2fdae04f434b1842692d6be09eee18a5c2d43eb78d77c",
-  "run_id": "fba11c1569b947959c04d4fc2ee50a3e",
+  "run_id": "51a26fa536ec4e40943dac9b0e3961fa",
   "n_train": 1775,
   "n_test": 425,
   "skewed_power_transformed": [
@@ -185,12 +185,12 @@
       "cv_accuracy": 0.9852471605333151,
       "cv_f1_macro": 0.9889599538694693,
       "cv_top3_accuracy": 1.0,
-      "cv_log_loss": 0.12418084626591445,
+      "cv_log_loss": 0.12418084626591448,
       "cv_min_class_recall": 0.845038961038961,
       "cv_accuracy_std": 0.007611273834976149,
       "cv_f1_macro_std": 0.005568417282602061,
       "cv_top3_accuracy_std": 0.0,
-      "cv_log_loss_std": 0.019774087315481192,
+      "cv_log_loss_std": 0.01977408731548119,
       "cv_min_class_recall_std": 0.08748428971183375
     },
     {

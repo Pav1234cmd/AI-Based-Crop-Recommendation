@@ -1,0 +1,29 @@
+{
+  "requests": 300,
+  "latency_ms": {
+    "p50": 20.1715,
+    "p95": 22.559050000000003,
+    "p99": 30.478709999999932
+  },
+  "error_rate": 0.0,
+  "server_errors": 0,
+  "fallbacks": 0,
+  "invalid_input_rate": 0.0,
+  "psi": {
+    "N": 0.0084,
+    "P": 0.0646,
+    "K": 0.0745,
+    "temperature": 2.07,
+    "humidity": 4.1082,
+    "ph": 0.0312,
+    "rainfall": 3.5107
+  },
+  "alerts": [
+    "input drift on temperature: PSI 2.070 > 0.25",
+    "input drift on humidity: PSI 4.108 > 0.25",
+    "input drift on rainfall: PSI 3.511 > 0.25"
+  ],
+  "generated_utc": "2026-12-10T19:31:26+00:00",
+  "log": "requests.jsonl",
+  "window": 300
+}

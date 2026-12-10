@@ -1,8 +1,8 @@
 {
-  "trained_at_utc": "2026-12-10T18:58:40+00:00",
-  "git_commit": "aa7d3e432a8750d87df96326b2bbcf2b9fd7e757",
+  "trained_at_utc": "2026-12-10T19:34:35+00:00",
+  "git_commit": "e10c69a73fabb7ac735dce39baf0d20c5d2bd0de",
   "data_sha256": "808e1d84a544647f1ab2fdae04f434b1842692d6be09eee18a5c2d43eb78d77c",
-  "run_id": "7d3e624496964ca08757a4ab56a42327",
+  "run_id": "64578f8e7d294e01beea865cb12df58b",
   "n_train": 1775,
   "n_test": 425,
   "skewed_power_transformed": [

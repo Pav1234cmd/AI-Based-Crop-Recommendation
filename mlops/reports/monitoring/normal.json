@@ -1,0 +1,25 @@
+{
+  "requests": 300,
+  "latency_ms": {
+    "p50": 20.1115,
+    "p95": 23.2962,
+    "p99": 24.89740999999999
+  },
+  "error_rate": 0.0,
+  "server_errors": 0,
+  "fallbacks": 0,
+  "invalid_input_rate": 0.02,
+  "psi": {
+    "N": 0.0103,
+    "P": 0.0604,
+    "K": 0.0736,
+    "temperature": 0.0265,
+    "humidity": 0.0454,
+    "ph": 0.0396,
+    "rainfall": 0.0119
+  },
+  "alerts": [],
+  "generated_utc": "2026-12-10T19:31:16+00:00",
+  "log": "requests.jsonl",
+  "window": 300
+}

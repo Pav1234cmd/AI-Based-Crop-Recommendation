@@ -86,12 +86,15 @@ Invalid input -> 422 (and logged). If the model cannot load or raises, `/predict
 median profile of the training data and labels the response `fallback`. Each request is one JSON log line with only
 the 7 numeric inputs - no IP address, location or user agent.
 
-## Monitoring (measured locally, 300 requests each)
+## Monitoring (measured locally against champion v5, 300 requests each)
 
 | Traffic | p50 / p95 / p99 latency | error rate | max PSI | monitor |
 |---|---|---|---|---|
-| normal (dataset rows + noise, 2 % malformed) | 19.3 / 21.0 / 25.0 ms | 0.000 | 0.074 (K) | OK, exit 0 |
-| drifted (temp +6 C, humidity -25, rainfall x0.4) | 19.3 / 21.1 / 24.7 ms | 0.000 | 4.108 (humidity) | 3 drift alerts, exit 1 |
+| normal (dataset rows + noise, 2 % malformed) | 20.1 / 23.3 / 24.9 ms | 0.000 | 0.074 (K) | OK, exit 0 |
+| drifted (temp +6 C, humidity -25, rainfall x0.4) | 20.2 / 22.6 / 30.5 ms | 0.000 | 4.108 (humidity) | 3 drift alerts, exit 1 |
+
+Fallback check (model file deliberately corrupted): `/ready` 503, `/predict` still answers (rice, jute, coffee) with
+`source=fallback`, `crop_api_fallback_total` = 1.
 
 Alert thresholds (params.yaml): PSI > 0.25, p95 > 250 ms, error rate > 5 %.
 
