@@ -12,7 +12,6 @@ import numpy as np
 import pandas as pd
 from sklearn.cluster import KMeans
 from sklearn.preprocessing import StandardScaler
-
 from src.data_preprocessing import clean_dataset, load_dataset, quality_report
 
 from .common import ROOT, load_params, p, sha256_file, utc_now, write_json

@@ -29,8 +29,7 @@ from mlflow.tracking import MlflowClient
 from sklearn.base import clone
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import (accuracy_score, confusion_matrix, f1_score, log_loss, recall_score,
-                             top_k_accuracy_score)
+from sklearn.metrics import accuracy_score, confusion_matrix, f1_score, log_loss, recall_score, top_k_accuracy_score
 from sklearn.model_selection import StratifiedGroupKFold, train_test_split
 from sklearn.naive_bayes import GaussianNB
 from sklearn.neighbors import KNeighborsClassifier
@@ -69,7 +68,7 @@ def candidates(params: dict):
     for algo, grid in params["models"].items():
         keys = list(grid)
         for values in itertools.product(*(grid[k] for k in keys)):
-            yield algo, dict(zip(keys, values))
+            yield algo, dict(zip(keys, values, strict=False))
 
 
 def cand_name(algo: str, hp: dict) -> str:
@@ -91,7 +90,7 @@ def evaluate(y_true: np.ndarray, proba: np.ndarray, classes: list[str], water: d
     rec_present = {classes[i]: float(r) for i, r in enumerate(rec) if present[i]}
     worst = min(rec_present, key=rec_present.get)
     low = np.array([water[classes[t]] == "low" for t in y_true])
-    costly = np.array([water[classes[t]] == "low" and water[classes[q]] == "high" for t, q in zip(y_true, pred)])
+    costly = np.array([water[classes[t]] == "low" and water[classes[q]] == "high" for t, q in zip(y_true, pred, strict=False)])
     return {
         "accuracy": float(accuracy_score(y_true, pred)),
         "f1_macro": float(f1_score(y_true, pred, labels=sorted(set(y_true)), average="macro")),
@@ -257,7 +256,8 @@ def run(params: dict, register: bool = True, shuffle_labels: bool = False, repor
         test = evaluate(yte, proba, classes, water)
 
         # same configuration on a plain random stratified split, for comparison only (shows memorisation vs generalisation)
-        a, b, ya, yb = train_test_split(df[feats], le.transform(df[target]), test_size=len(te) / len(df), stratify=df[target], random_state=seed)
+        a, b, ya, yb = train_test_split(df[feats], le.transform(df[target]), test_size=len(te) / len(df),
+                                        stratify=df[target], random_state=seed)
         rnd = evaluate(yb, clone(champion).fit(a, ya).predict_proba(b), classes, water)
 
         gate = gate_check(test, params["gate"])
@@ -283,7 +283,8 @@ def run(params: dict, register: bool = True, shuffle_labels: bool = False, repor
             if (reports / f).exists():
                 mlflow.log_artifact(str(reports / f), "reports")
 
-        print("[test] " + " ".join(f"{k}={test[k]:.4f}" for k in ("accuracy", "f1_macro", "top3_accuracy", "min_class_recall", "costly_error_rate"))
+        shown = ("accuracy", "f1_macro", "top3_accuracy", "min_class_recall", "costly_error_rate")
+        print("[test] " + " ".join(f"{k}={test[k]:.4f}" for k in shown)
               + f" worst={test['worst_class']}")
         print(f"[random-split, comparison only] f1={rnd['f1_macro']:.4f} top3={rnd['top3_accuracy']:.4f}")
         for k, c in gate["checks"].items():
@@ -307,7 +308,8 @@ def run(params: dict, register: bool = True, shuffle_labels: bool = False, repor
                                    tags={"git_commit": commit, "data_sha256": dhash, "gate": "passed"})
         client.set_registered_model_alias(params["mlflow"]["registered_model"], params["mlflow"]["alias"], mv.version)
         client.update_model_version(params["mlflow"]["registered_model"], mv.version,
-                                    description=f"{best['candidate']}; test f1_macro={test['f1_macro']:.4f}, top3={test['top3_accuracy']:.4f}")
+                                    description=f"{best['candidate']}; test f1_macro={test['f1_macro']:.4f}, "
+                                                f"top3={test['top3_accuracy']:.4f}")
 
         card = {"name": params["mlflow"]["registered_model"], "version": int(mv.version), "alias": params["mlflow"]["alias"],
                 "run_id": parent.info.run_id, "git_commit": commit, "data_sha256": dhash, "trained_at_utc": summary["trained_at_utc"],

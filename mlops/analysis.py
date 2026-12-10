@@ -90,7 +90,7 @@ def analyse(params: dict) -> dict:
     a_tr, a_va, b_tr, b_va = train_test_split(X, y, test_size=0.25, stratify=y, random_state=params["seed"])
     rf = RandomForestClassifier(n_estimators=300, random_state=params["seed"], n_jobs=-1).fit(a_tr, b_tr)
     pi = permutation_importance(rf, a_va, b_va, n_repeats=10, random_state=params["seed"], n_jobs=-1)
-    res["permutation_importance"] = {f: float(m) for f, m in zip(feats, pi.importances_mean)}
+    res["permutation_importance"] = {f: float(m) for f, m in zip(feats, pi.importances_mean, strict=False)}
 
     # ---------------- plots
     fig, ax = plt.subplots(figsize=(6.5, 5.2))

@@ -1,7 +1,7 @@
 """Replay traffic against a running API (standard library only, so it runs anywhere).
 
-    python -m mlops.replay --url http://localhost:8000 --mode normal  --n 300
-    python -m mlops.replay --url http://localhost:8000 --mode drifted --n 300
+    python -m mlops.replay --url http://127.0.0.1:8000 --mode normal  --n 300
+    python -m mlops.replay --url http://127.0.0.1:8000 --mode drifted --n 300
 
 normal  : rows sampled from the real dataset with small measurement noise, plus 2% malformed requests
 drifted : the same rows shifted the way a hotter, drier season would shift them
@@ -54,7 +54,7 @@ def post(url: str, body: dict, timeout: float = 5.0) -> tuple[int, dict]:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--url", default="http://localhost:8000")
+    ap.add_argument("--url", default="http://127.0.0.1:8000")
     ap.add_argument("--mode", choices=["normal", "drifted"], default="normal")
     ap.add_argument("--n", type=int, default=300)
     ap.add_argument("--seed", type=int, default=7)

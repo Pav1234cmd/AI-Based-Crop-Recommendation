@@ -85,14 +85,15 @@ def main(argv=None) -> int:
     ap.add_argument("--log", default=str(p(cfg["log_path"])))
     ap.add_argument("--reference", default=str(p(params["export_dir"]) / "reference.json"))
     ap.add_argument("--last", type=int, default=None, help="only the last N /predict requests")
-    ap.add_argument("--name", default="latest", help="report name: mlops/reports/monitoring/<name>.json")
+    ap.add_argument("--name", default="latest", help="report name: <report-dir>/<name>.json")
+    ap.add_argument("--report-dir", default=str(p(params["reports_dir"]) / "monitoring"))
     a = ap.parse_args(argv)
     reference = json.loads(Path(a.reference).read_text(encoding="utf-8")) if Path(a.reference).exists() else {}
     rows = read_log(Path(a.log), a.last)
     if not rows:
         print(f"no /predict requests in {a.log}"); return 1
     rep = analyse(rows, reference, cfg) | {"generated_utc": utc_now(), "log": Path(a.log).name, "window": a.last}
-    write_json(p(params["reports_dir"]) / "monitoring" / f"{a.name}.json", rep)
+    write_json(Path(a.report_dir) / f"{a.name}.json", rep)
     lat = rep["latency_ms"]
     print(f"requests={rep['requests']}  latency p50={lat['p50']:.1f}ms p95={lat['p95']:.1f}ms p99={lat['p99']:.1f}ms  "
           f"error_rate={rep['error_rate']:.3f} (5xx={rep['server_errors']}, fallback={rep['fallbacks']})  "
