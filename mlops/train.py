@@ -134,10 +134,12 @@ def gate_check(metrics: dict, gate: dict) -> dict:
 # ------------------------------------------------------------------------------------------- reference data
 def reference_stats(X_train: pd.DataFrame, y_train_names: pd.Series, bins: int) -> dict:
     """Saved with the model: decile edges for PSI drift monitoring and per-crop medians for the safe fallback."""
-    ref = {"features": list(X_train.columns), "psi_edges": {}, "train_std": {}, "class_medians": {}}
+    from .monitor import bin_fractions
+    ref = {"features": list(X_train.columns), "psi_edges": {}, "psi_expected": {}, "train_std": {}, "class_medians": {}}
     for f in X_train.columns:
         edges = np.unique(np.quantile(X_train[f], np.linspace(0, 1, bins + 1)))
         ref["psi_edges"][f] = [float(e) for e in edges]
+        ref["psi_expected"][f] = bin_fractions(X_train[f].to_numpy(float), ref["psi_edges"][f])
         ref["train_std"][f] = float(X_train[f].std())
     for crop, g in X_train.groupby(y_train_names):
         ref["class_medians"][str(crop)] = {f: float(g[f].median()) for f in X_train.columns}
