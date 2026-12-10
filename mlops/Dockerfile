@@ -5,7 +5,7 @@
 #   serve : slim runtime with only the API, the exported champion model and its card; runs as a non-root user.
 
 FROM python:3.11.7-slim@sha256:53d6284a40eae6b625f22870f5faba6c54f2a28db9027408f4dee111f1e885a2 AS build
-ENV PIP_NO_CACHE_DIR=1 PYTHONDONTWRITEBYTECODE=1 MLFLOW_DISABLE_AGENT_HINT=1 PYTHONUNBUFFERED=1
+ENV PIP_NO_CACHE_DIR=1 PIP_DEFAULT_TIMEOUT=120 PIP_RETRIES=10 PYTHONDONTWRITEBYTECODE=1 MLFLOW_DISABLE_AGENT_HINT=1 PYTHONUNBUFFERED=1
 WORKDIR /app
 COPY mlops/requirements-serve.txt mlops/requirements-train.txt mlops/requirements-lock.txt mlops/
 RUN pip install -r mlops/requirements-train.txt -c mlops/requirements-lock.txt
@@ -20,7 +20,7 @@ RUN python -m mlops.data --verify \
  && python -m pytest -q -p no:cacheprovider mlops/tests
 
 FROM python:3.11.7-slim@sha256:53d6284a40eae6b625f22870f5faba6c54f2a28db9027408f4dee111f1e885a2 AS serve
-ENV PIP_NO_CACHE_DIR=1 PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
+ENV PIP_NO_CACHE_DIR=1 PIP_DEFAULT_TIMEOUT=120 PIP_RETRIES=10 PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
     MODEL_DIR=/app/mlops/model REQUEST_LOG_PATH=/app/logs/requests.jsonl
 WORKDIR /app
 COPY mlops/requirements-serve.txt mlops/requirements-lock.txt /tmp/
