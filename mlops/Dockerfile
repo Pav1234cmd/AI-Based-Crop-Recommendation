@@ -17,7 +17,9 @@ ENV GIT_COMMIT=${GIT_COMMIT}
 RUN python -m mlops.data --verify \
  && python -m mlops.analysis \
  && python -m mlops.train \
- && python -m pytest -q -p no:cacheprovider mlops/tests
+ && python -m pytest -q -p no:cacheprovider mlops/tests \
+ && python -c "import joblib,sys; m=type(joblib.load('mlops/model/model.joblib')['pipeline'][-1]).__module__; \
+sys.exit('champion needs xgboost: add it to requirements-serve.txt' if m.startswith('xgboost') else 0)"
 
 FROM python:3.11.7-slim@sha256:53d6284a40eae6b625f22870f5faba6c54f2a28db9027408f4dee111f1e885a2 AS serve
 ENV PIP_NO_CACHE_DIR=1 PIP_DEFAULT_TIMEOUT=120 PIP_RETRIES=10 PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \

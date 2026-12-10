@@ -1,5 +1,6 @@
 # Training, tracking, tests and lint (exact pins; full transitive lock in requirements-lock.txt)
 -r requirements-serve.txt
+xgboost==3.2.0
 mlflow==3.18.1
 skops==0.16.0
 matplotlib==3.11.2
