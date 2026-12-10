@@ -45,6 +45,7 @@ from src.prediction import RecommenderSet, ModelNotAvailableError
 from src.ui_terrace import render_terrace_guide, render_terrace_screen
 from src.ui_garden import render_garden_screen
 from src.ranking import LAND_SLOPES, FarmerProfile, RankingConfigError, area_to_hectares, load_crop_traits, load_weights, rank_candidates
+from mlops.serving.client import call_mlops_predict
 
 load_dotenv(C.PROJECT_ROOT / ".env")
 SS = st.session_state
@@ -386,6 +387,10 @@ if st.button(T("btn.recommend"), type="primary", disabled=bool(need)):
         values = {"temperature": SS.temperature, "humidity": SS.humidity, "rainfall": SS.rainfall,       # weather: required
                   "N": n_in, "P": p_in, "K": k_in, "ph": ph_val}                                          # soil: optional
         res = REC_SET.recommend(values)                    # picks the richest model the given inputs allow
+        api_res = call_mlops_predict(values)               # optional FastAPI service with retry & local fallback
+        if api_res and api_res.get("top_k"):
+            res["mlops_api"] = {"model_version": api_res.get("model_version"), "run_id": api_res.get("run_id"),
+                                "fallback_used": api_res.get("fallback_used"), "latency_ms": api_res.get("latency_ms")}
         res["ranking"] = rank_candidates(res["top_k"], farmer_now, TRAITS, RANK_CFG)
         res["values"] = values
         SS.result = res
