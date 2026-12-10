@@ -17,7 +17,7 @@ data:
     cv_folds: 5                  # StratifiedGroupKFold on the same cluster groups
 
 preprocessing:
-  skew_threshold: 1.0            # |skewness| above this on the TRAINING split -> log1p for linear/distance models
+  skew_threshold: 1.0            # |skewness| above this on the TRAINING split -> Yeo-Johnson power transform for linear/distance models
   scale_for: [logreg, svm, knn]  # algorithms that are sensitive to feature scale
 
 # Candidate models: 5 algorithm families (linear, kernel, instance-based, probabilistic, tree ensembles).
