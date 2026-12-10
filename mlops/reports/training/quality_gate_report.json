@@ -1,0 +1,57 @@
+{
+  "winner_candidate": "random_forest_depth10",
+  "winner_family": "tree_ensemble",
+  "winner_run_id": "79e82fe9b85a420c8d4452fe67e9aac0",
+  "gate_passed": true,
+  "failures": [],
+  "thresholds": {
+    "min_accuracy": 0.95,
+    "min_f1_macro": 0.95,
+    "min_top3_accuracy": 0.99,
+    "max_log_loss": 0.25,
+    "min_per_class_recall": 0.8,
+    "costly_classes": [
+      "rice",
+      "jute",
+      "mungbean",
+      "lentil",
+      "maize"
+    ],
+    "min_costly_class_recall": 0.85
+  },
+  "held_out_metrics": {
+    "accuracy": 0.9907834101382489,
+    "f1_macro": 0.9907933946236654,
+    "top3_accuracy": 1.0,
+    "log_loss": 0.10588003158390064,
+    "min_per_class_recall": 0.9,
+    "min_costly_class_recall": 0.9,
+    "per_class_recall": {
+      "apple": 1.0,
+      "banana": 1.0,
+      "blackgram": 1.0,
+      "chickpea": 1.0,
+      "coconut": 1.0,
+      "coffee": 1.0,
+      "cotton": 1.0,
+      "grapes": 1.0,
+      "jute": 1.0,
+      "kidneybeans": 1.0,
+      "lentil": 0.9259259259259259,
+      "maize": 0.9,
+      "mango": 1.0,
+      "mothbeans": 0.9523809523809523,
+      "mungbean": 1.0,
+      "muskmelon": 1.0,
+      "orange": 1.0,
+      "papaya": 1.0,
+      "pigeonpeas": 1.0,
+      "pomegranate": 1.0,
+      "rice": 1.0,
+      "watermelon": 1.0
+    }
+  },
+  "git_commit": "823a5ca97e4cd2878fc1091260b3bd12bcc1113e",
+  "data_sha256": "54a5a6e5408668e668667efc50de2fc867c1b875e0431b4f54dd331b0a109a4e",
+  "evaluated_at_utc": "2026-12-10T18:16:13+00:00"
+}

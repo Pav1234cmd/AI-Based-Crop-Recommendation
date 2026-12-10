@@ -1,0 +1,62 @@
+{
+  "registered_model_name": "crop_recommendation_champion",
+  "alias": "champion",
+  "version": "3",
+  "run_id": "79e82fe9b85a420c8d4452fe67e9aac0",
+  "candidate_name": "random_forest_depth10",
+  "algorithm_family": "tree_ensemble",
+  "git_commit": "823a5ca97e4cd2878fc1091260b3bd12bcc1113e",
+  "data_sha256": "54a5a6e5408668e668667efc50de2fc867c1b875e0431b4f54dd331b0a109a4e",
+  "split_strategy": "stratified_group_microcluster",
+  "n_train": 1766,
+  "n_test": 434,
+  "features": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "classes": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "cv_metrics": {
+    "accuracy_mean": 0.9891197773848989,
+    "f1_macro_mean": 0.9693290246954283,
+    "top3_accuracy_mean": 1.0,
+    "log_loss_mean": 0.1764012871996341
+  },
+  "held_out_metrics": {
+    "accuracy": 0.9907834101382489,
+    "f1_macro": 0.9907933946236654,
+    "top3_accuracy": 1.0,
+    "log_loss": 0.10588003158390064,
+    "min_per_class_recall": 0.9,
+    "min_costly_class_recall": 0.9
+  },
+  "quality_gate_passed": true,
+  "trained_at_utc": "2026-12-10T18:16:14+00:00"
+}
