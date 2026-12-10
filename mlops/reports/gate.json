@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "checks": {
+    "top3_accuracy": {
+      "value": 1.0,
+      "op": ">=",
+      "threshold": 0.95,
+      "passed": true
+    },
+    "f1_macro": {
+      "value": 0.9948,
+      "op": ">=",
+      "threshold": 0.9,
+      "passed": true
+    },
+    "min_class_recall": {
+      "value": 0.9091,
+      "op": ">=",
+      "threshold": 0.7,
+      "passed": true
+    },
+    "costly_error_rate": {
+      "value": 0.0,
+      "op": "<=",
+      "threshold": 0.01,
+      "passed": true
+    }
+  },
+  "run_id": "fd3f20fe9de6442e9f9c84863b01a495",
+  "git_commit": "f7d83e24c1a8342b3b2260f10ef99cdf4cbf97d3",
+  "at": "2026-12-10T18:56:52+00:00"
+}
