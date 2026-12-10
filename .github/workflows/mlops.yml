@@ -125,6 +125,13 @@ jobs:
           fi
           echo "monitor correctly alerted on drifted traffic"
 
+      - name: No client IP addresses in the container output
+        run: |
+          if docker logs crop-api 2>&1 | grep -v 'Uvicorn running on' | grep -E '([0-9]{1,3}\.){3}[0-9]{1,3}:[0-9]+'; then
+            echo "::error::container output contains client IP addresses"; exit 1
+          fi
+          echo "no client IPs in container output"
+
       - name: Container logs
         if: always()
         run: docker logs crop-api 2>&1 | tail -20

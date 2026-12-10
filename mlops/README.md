@@ -59,7 +59,7 @@ python -m mlops.data --verify        # data hash matches the manifest
 python -m mlops.analysis             # stats + plots -> mlops/reports/
 python -m mlops.train                # CV, MLflow, gate, registry; exit 1 if the gate fails
 python -m pytest mlops/tests         # 40 tests
-uvicorn mlops.api:app --port 8000    # http://127.0.0.1:8000/docs
+uvicorn mlops.api:app --port 8000 --no-access-log   # http://127.0.0.1:8000/docs
 mlflow ui --backend-store-uri sqlite:///mlops/mlflow.db   # http://127.0.0.1:5000
 
 # Docker (pipeline + gate run inside the build; API + MLflow UI)
