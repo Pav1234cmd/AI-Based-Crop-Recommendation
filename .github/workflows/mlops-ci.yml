@@ -28,6 +28,9 @@ jobs:
           pip install -r requirements.txt
           pip install -r mlops/requirements-train.txt
 
+      - name: Build baseline app models for existing test suite
+        run: python -m src.train_models --skip-shap
+
       - name: Run existing project tests
         run: pytest tests/ -q
 
