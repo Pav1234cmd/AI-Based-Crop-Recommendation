@@ -1,0 +1,39 @@
+# One-click stack:  docker compose -f mlops/docker-compose.yml up --build
+#   API       http://localhost:8000/docs
+#   MLflow UI http://localhost:5000  (experiment runs + Model Registry produced inside the build stage)
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: mlops/Dockerfile
+      target: serve
+      args:
+        GIT_COMMIT: ${GIT_COMMIT:-unknown}
+    image: crop-api:latest
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: ../.env
+        required: false
+    volumes:
+      - api-logs:/app/logs
+    restart: unless-stopped
+
+  mlflow:
+    build:
+      context: ..
+      dockerfile: mlops/Dockerfile
+      target: build
+      args:
+        GIT_COMMIT: ${GIT_COMMIT:-unknown}
+    image: crop-mlflow:latest
+    command: >
+      mlflow server --host 0.0.0.0 --port 5000
+      --backend-store-uri sqlite:////app/mlops/mlflow.db
+      --default-artifact-root file:///app/mlops/mlruns
+      --allowed-hosts "localhost:*,127.0.0.1:*"
+    ports:
+      - "5000:5000"
+
+volumes:
+  api-logs:

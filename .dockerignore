@@ -1,0 +1,16 @@
+.git
+.venv
+venv
+**/__pycache__
+**/*.pyc
+.pytest_cache
+.ruff_cache
+.env
+mlops/mlflow.db
+mlops/mlruns
+mlops/model
+mlops/logs
+models/trained_models/*.joblib
+notebooks
+tests/js/node_modules
+*.zip
