@@ -1,0 +1,6 @@
+# Byte-identical checkouts on every OS, so the SHA-256 data manifest matches on Windows, Linux CI and Docker
+*.csv text eol=lf
+*.sh text eol=lf
+Dockerfile text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
