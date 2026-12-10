@@ -323,8 +323,13 @@ def main(argv=None) -> int:
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-register", action="store_true")
+    ap.add_argument("--algos", help="comma-separated subset of params.models (used to demonstrate a failing gate)")
     a = ap.parse_args(argv)
-    return run(load_params(), register=not a.no_register)
+    params = load_params()
+    if a.algos:
+        keep = [x.strip() for x in a.algos.split(",")]
+        params["models"] = {k: v for k, v in params["models"].items() if k in keep}
+    return run(params, register=not a.no_register)
 
 
 if __name__ == "__main__":
